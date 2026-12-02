@@ -320,6 +320,9 @@ blocks:
             - {name: Vyasaraja Math, tags: other, side: true, note: 'Through Rajendra Tirtha; Vyasatirtha''s seat (Sosale)'}
       - {name: The eight Ashta Mathas of Udupi, tags: udupi, side: true, note: 'Founded with eight direct disciples to
           serve the Krishna temple; Vadiraja Tirtha of Sodhe Matha is among their best-known later heads'}
+- type: books
+  items:
+  - {book: dvaita-illuminated, note: 'The life and teaching of Raghavendra Tirtha, pontiff in Madhva''s line from 1621 to 1671, who rests at Mantralayam.'}
 - type: sources
   items:
   - {label: Guru Parampara — Sri Sringeri Sharada Peetham (official list), url: 'https://www.sringeri.net/jagadgurus'}

@@ -383,6 +383,9 @@ blocks:
   text: '🎶 Arunachala Kavi''s Tamil <em>Rama Natakam</em> (18th century) follows Kamban closely and is still sung in
     concerts. See the <a href="carnatic.html">Carnatic music page</a>. Rama is also the seventh of the <a href="dashavatara.html">ten
     avatars</a>.'
+- type: books
+  items:
+  - {book: ramayana-three-lenses, note: 'Valmiki, Kamban and Tulsidas read side by side: the same three tellings this map follows from Ayodhya to Lanka.'}
 - type: sources
   items:
   - {label: 'Valmiki Ramayana, Aranya Kanda sarga 74 (Shabari) — translation', url: 'https://sanskritdocuments.org/sites/valmikiramayan/aranya/sarga74/aranya_74_prose.htm'}

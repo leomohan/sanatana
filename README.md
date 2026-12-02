@@ -58,6 +58,7 @@ Each entry under `blocks:` has a `type`:
 | `raga-geometry` | the interactive raga and Adi Talam wheels; the ragas are listed in the YAML (`avaro: reverse` = descent is the ascent reversed) and the page sets `scripts: [raga.js]` |
 | `life-timeline` | Samskaras timeline, grouped by life stage |
 | `story`, `callout`, `counts`, `panel` | text boxes |
+| `books` | "Go deeper": the author's books on this map's subject, just above Sources. Each item is `{book: <id>, note: one line}`; the id, title, cover and leomohan.net link live once under `author_books` in `site.yaml`. Links land on the book's card on leomohan.net (e.g. `spiritual.html#ramayana-through-three-lenses`) |
 | `sources` | the Sources list at the bottom |
 
 ## Shared settings

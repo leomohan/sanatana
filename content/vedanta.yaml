@@ -171,3 +171,7 @@ blocks:
     - {text: 🙏 Bhakti, style: theme}
     - Real difference
     - Theism
+- type: books
+  items:
+  - {book: dvaita-illuminated, note: 'Madhva''s Dvaita through the life and teaching of Sri Raghavendra Swamy, written for modern readers.'}
+  - {book: pancha-bheda, note: 'The five eternal differences at the heart of Dvaita, set beside Advaita and Vishishtadvaita.'}

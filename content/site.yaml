@@ -69,3 +69,50 @@ nav:
   - {file: tamil-literature.html, emoji: 📜, label: Tamil Literature}
   - {file: temples.html, emoji: 🛕, label: Temple Architecture}
   - {file: festivals.html, emoji: 🎆, label: Festival Wheel}
+# --- Books by the author, shown in "Go deeper" blocks (type: books) on matching map pages ---
+# Each link lands on the book's card on leomohan.net (the #anchor is the first six words of the
+# title, lower-case, hyphenated — the rule in leomohan.net's build.py book_anchor()).
+author_books:
+  site: https://www.leomohan.net
+  author: Mohan Krishnamurthy
+  books:
+    ramayana-three-lenses:
+      title: 'Ramayana: Through Three Lenses'
+      cover: assets/images/cover-ramayana-through-three-lenses.jpg
+      page: spiritual.html#ramayana-through-three-lenses
+    cradle-to-pyre:
+      title: "From Cradle to Pyre: The Rituals that Shape a Brahmin's Life"
+      cover: assets/images/cover-from-cradle-to-pyre-the-rituals-that-shape.jpg
+      page: spiritual.html#from-cradle-to-pyre-the-rituals
+    dvaita-illuminated:
+      title: "Dvaita Illuminated: Sri Raghavendra Swamy's Blueprint for Modern Life"
+      cover: assets/images/cover-dvaita-illuminated-sri-raghavendra-swamys-blueprint-for-modern.jpg
+      page: spiritual.html#dvaita-illuminated-sri-raghavendra-swamys-blueprint
+    pancha-bheda:
+      title: 'Pancha Bheda: The Five Fundamentals Truths that Define Our Reality'
+      cover: assets/images/cover-pancha-bheda-the-five-fundamentals-truths-that-define.jpg
+      page: spiritual.html#pancha-bheda-the-five-fundamentals-truths
+    purusha-sukta:
+      title: 'Purusha Sukta: A Reading Without Apology'
+      cover: assets/images/cover-purusha-sukta-a-reading-without-apology.jpg
+      page: spiritual.html#purusha-sukta-a-reading-without-apology
+    sri-suktam:
+      title: 'Sri Suktam for a New Age: Wealth, Wisdom and Inner Abundance'
+      cover: assets/images/cover-sri-suktam-for-a-new-age-wealth-wisdom.jpg
+      page: spiritual.html#sri-suktam-for-a-new-age
+    human-wholeness:
+      title: 'A Map of Human Wholeness: What Chamakam Reveals About Life, Society, and Order'
+      cover: assets/images/cover-a-map-of-human-wholeness.jpg
+      page: spiritual.html#a-map-of-human-wholeness
+    same-problem-twice:
+      title: 'The Same Problem, Twice'
+      cover: assets/images/cover-the-same-problem-twice.jpg
+      page: spiritual.html#the-same-problem-twice
+    mind-breaks:
+      title: 'When the Mind Breaks: Living with the Hanuman Chalisa'
+      cover: assets/images/cover-when-the-mind-breaks.jpg
+      page: spiritual.html#when-the-mind-breaks
+    ancient-hymns:
+      title: "Ancient Hymns: For Today's Mind, Body, and Soul"
+      cover: assets/images/cover-ancient-hymns-for-todays-mind-body-and-soul.jpg
+      page: spiritual.html#ancient-hymns-for-todays-mind-body

@@ -131,3 +131,6 @@ blocks:
     - Avvaiyar
     journey: {label: Pazhamudircholai, sub: Forest}
     map: {lat: 10.08, lng: 78.22, popup: Forest abode · near Madurai}
+- type: books
+  items:
+  - {book: ancient-hymns, note: 'Twenty beloved hymns explained for today, among them the Kanda Sashti Kavacham sung to Muruga.'}

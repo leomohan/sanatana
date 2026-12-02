@@ -107,6 +107,18 @@
 {%- elif b.type == 'counts' %}
 <div class="counts"{% if b.label %} aria-label="{{ b.label }}"{% endif %}>{% for i in b['items'] %}<div><b>{{ i.n }}</b><span>{{ i.label }}</span></div>{% endfor %}</div>
 
+{%- elif b.type == 'books' %}
+<section class="author-books" aria-labelledby="author-books-title">
+  <h2 id="author-books-title">{{ b.title or '📖 Go deeper' }}</h2>
+  <p class="ab-intro">{{ (b.intro or 'Books by ' ~ b.author ~ ', the author of this site, that explore this map further.')|safe }}</p>
+  <div class="ab-grid">{% for it in b.resolved %}
+    <a class="ab-book" href="{{ it.href }}" target="_blank" rel="noopener">
+      <img src="{{ it.cover }}" alt="{{ it.title }} — book cover" width="96" height="144" loading="lazy">
+      <span class="ab-text"><b>{{ it.title }}</b>{% if it.note %}<span>{{ it.note|safe }}</span>{% endif %}<em>See the book &rarr;</em></span>
+    </a>{% endfor %}
+  </div>
+</section>
+
 {%- elif b.type == 'sources' %}
 <section class="sources"><h2>Sources</h2><ul>{% for s in b['items'] %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a></li>{% endfor %}</ul></section>
 

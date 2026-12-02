@@ -565,3 +565,9 @@ blocks:
     - {text: 🧠 Philosophy, style: theme}
 - {type: empty, text: No texts match your search. Try a different keyword or filter.}
 - {type: veda-timeline, title: ⏳ Chronological View, color: veda}
+- type: books
+  items:
+  - {book: purusha-sukta, note: 'Rigveda 10.90 read for its symbolism and philosophy, with the ritual context restored.'}
+  - {book: sri-suktam, note: 'The hymn to Lakshmi from the Rigveda''s appendix (khila), read as a guide to wealth, wisdom and inner abundance.'}
+  - {book: human-wholeness, note: 'The Chamakam of the Krishna Yajurveda, part of Sri Rudram, read as a complete map of human needs.'}
+  - {book: same-problem-twice, note: 'Twelve parallels between the Upanishads (Katha, Mandukya, Taittiriya and more) and modern IT architecture.'}

@@ -234,3 +234,6 @@ blocks:
   - {text: 2-year rotation, style: theme}
   - Udupi Krishna Temple
   - 'Handover: 18 January'
+- type: books
+  items:
+  - {book: pancha-bheda, note: 'Madhvacharya''s doctrine of the five differences: the philosophy the Ashta Mathas of Udupi carry forward.'}

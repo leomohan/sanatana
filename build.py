@@ -297,6 +297,25 @@ def home_groups(site, block):
     return [dict(g, cards=[cards[f] for f in g['pages']], links=[nav[f] for f in g['pages']]) for g in groups]
 
 
+def resolve_books(name, site, blocks):
+    """Fill each `type: books` block from site.yaml's author_books, so a page only names the
+    book id and a one-line note. Stops the build on an unknown id."""
+    ab = site.get('author_books') or {}
+    for b in blocks:
+        if b.get('type') != 'books':
+            continue
+        items = []
+        for it in b.get('items') or []:
+            bk = (ab.get('books') or {}).get(it.get('book'))
+            if not bk:
+                raise SystemExit(f'\n{name}: please fix\n  - books block names unknown book "{it.get("book")}" '
+                                 f'(add it under author_books in site.yaml)')
+            items.append({'title': bk['title'], 'note': it.get('note', ''),
+                          'cover': f"{ab['site']}/{bk['cover']}", 'href': f"{ab['site']}/{bk['page']}"})
+        b['resolved'] = items
+        b.setdefault('author', ab.get('author', ''))
+
+
 def build(names=None):
     site = yaml.safe_load((CONTENT / 'site.yaml').read_text(encoding='utf-8'))
     env = Environment(loader=FileSystemLoader(TEMPLATES), undefined=ChainableUndefined,
@@ -315,6 +334,7 @@ def build(names=None):
         data = yaml.safe_load(path.read_text(encoding='utf-8'))
         page, blocks = data['page'], data['blocks']
         check(path.name, page, blocks)
+        resolve_books(path.name, site, blocks)
         cards = list(all_cards(blocks))
         sites = [{'id': c['id'], 'n': c.get('num') or i + 1, 'name': c['map'].get('name', c['title']), 'sub': c['map']['popup'],
                   'lat': c['map']['lat'], 'lng': c['map']['lng'], 'color': color(c.get('accent') or page.get('primary'))}

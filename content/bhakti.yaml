@@ -621,6 +621,9 @@ blocks:
 - {type: callout, text: '🔗 More on this site: the Tamil beginnings on <a href="an.html">Azhwars &amp; Nayanmars</a>,
     the singer-saints of the south on <a href="carnatic.html">Carnatic Music</a>, Tulsidas beside Valmiki and Kamban
     on the <a href="ramayana.html">Ramayana Journey</a>, and Vyasatirtha''s line on <a href="parampara.html">Guru Parampara</a>.'}
+- type: books
+  items:
+  - {book: mind-breaks, note: 'Living with the Hanuman Chalisa, attributed to Tulsidas: a quiet companion for when the mind will not settle.'}
 - type: sources
   items:
   - {label: Bhakti movement — Wikipedia, url: 'https://en.wikipedia.org/wiki/Bhakti_movement'}

@@ -230,6 +230,22 @@ body.show-native .native{display:inline;}
 .panel{max-width:800px;margin:0 auto;}
 .panel p{font-size:1rem;}
 .panel .chips{margin-top:16px;}
+/* "Go deeper" — books by the author that expand on this map (type: books) */
+.author-books{max-width:900px;margin:48px auto 0;padding:22px 24px;border-radius:16px;
+  background:linear-gradient(160deg,var(--card),var(--card-2));border:1px solid var(--border-strong);
+  border-left:4px solid var(--primary);}
+.author-books h2{font-size:1.15rem;margin-bottom:4px;color:var(--text);}
+.ab-intro{color:var(--muted);font-size:.9rem;margin-bottom:16px;}
+.ab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;}
+.ab-book{display:flex;gap:14px;align-items:flex-start;padding:10px;border-radius:12px;text-decoration:none;
+  color:var(--text);border:1px solid var(--border);transition:border-color .2s,transform .2s;}
+.ab-book:hover,.ab-book:focus-visible{border-color:var(--primary);transform:translateY(-2px);}
+.ab-book:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+.ab-book img{width:72px;height:108px;object-fit:cover;border-radius:6px;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.25);}
+.ab-text{display:flex;flex-direction:column;gap:4px;font-size:.88rem;line-height:1.45;}
+.ab-text b{font-size:.95rem;line-height:1.3;}
+.ab-text span{color:var(--muted);}
+.ab-text em{font-style:normal;font-weight:700;font-size:.82rem;color:var(--primary);margin-top:2px;}
 .sources{max-width:900px;margin:40px auto 0;font-size:.85rem;color:var(--muted);}
 .sources h2{font-size:1rem;color:var(--text);margin-bottom:8px;}
 .sources ul{padding-left:20px;}
