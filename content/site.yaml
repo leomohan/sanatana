@@ -19,7 +19,7 @@ groups:
     emoji: 📜
     label: Texts & philosophy
     intro: The scriptures, the epics and the schools of thought built on them.
-    pages: [veda.html, gita.html, darshanas.html, vedanta.html, shanmata.html, ramayana.html, mahabharata.html, dashavatara.html]
+    pages: [veda.html, gita.html, darshanas.html, vedanta.html, shanmata.html, ramayana.html, mahabharata.html, dashavatara.html, mantras.html]
   - key: saints
     emoji: 🪔
     label: Saints & lineages
@@ -69,6 +69,7 @@ nav:
   - {file: tamil-literature.html, emoji: 📜, label: Tamil Literature}
   - {file: temples.html, emoji: 🛕, label: Temple Architecture}
   - {file: festivals.html, emoji: 🎆, label: Festival Wheel}
+  - {file: mantras.html, emoji: 📿, label: Mantras}
 # --- Books by the author, shown in "Go deeper" blocks (type: books) on matching map pages ---
 # Each link lands on the book's card on leomohan.net (the #anchor is the first six words of the
 # title, lower-case, hyphenated — the rule in leomohan.net's build.py book_anchor()).

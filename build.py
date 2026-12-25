@@ -216,9 +216,12 @@ def structured_data(site, page, cards, pages):
     else:
         pg['headline'] = plain(page.get('h1') or page['title'])
         pg['breadcrumb'] = {'@id': url + '#breadcrumb'}
+        trail = [('Home', base)]
+        if page.get('parent'):  # a page inside a section, e.g. a hymn under mantras.html
+            trail.append((nav_label(site, page['parent']), page_url(site, page['parent'])))
+        trail.append((nav_label(site, page['file']) or plain(page['title']), url))
         graph.append({'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
-            {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': base},
-            {'@type': 'ListItem', 'position': 2, 'name': nav_label(site, page['file']) or plain(page['title']), 'item': url}]})
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(trail)]})
         anchored = [((c['anchor'] if isinstance(c['anchor'], str) else c['id']), plain(c.get('title')))
                     for c in cards if c.get('anchor') and c.get('title')]
         if len(anchored) >= 3:
@@ -322,6 +325,7 @@ def build(names=None):
                       trim_blocks=False, lstrip_blocks=False, autoescape=True)
     env.filters['color'] = color
     env.filters['combine'] = combine
+    env.filters['deva_num'] = lambda n: str(n).translate(str.maketrans('0123456789', '०१२३४५६७८९'))
     env.globals.update(mela=mela, polar=polar, sector=sector, inline_svg=inline_svg, wheel_angle=wheel_angle, wheel_lanes=wheel_lanes)
     tpl = env.get_template('base.html')
     version = hashlib.sha1(b''.join(f.read_bytes() for f in sorted(ASSETS.glob('*.*')))).hexdigest()[:8]
@@ -334,6 +338,8 @@ def build(names=None):
         data = yaml.safe_load(path.read_text(encoding='utf-8'))
         page, blocks = data['page'], data['blocks']
         check(path.name, page, blocks)
+        if page.get('parent') and not nav_label(site, page['parent']):
+            raise SystemExit(f'\n{path.name}: please fix\n  - parent {page["parent"]} is not in the nav list in site.yaml')
         resolve_books(path.name, site, blocks)
         cards = list(all_cards(blocks))
         sites = [{'id': c['id'], 'n': c.get('num') or i + 1, 'name': c['map'].get('name', c['title']), 'sub': c['map']['popup'],

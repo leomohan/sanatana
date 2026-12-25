@@ -1,0 +1,466 @@
+# The hymn text below was extracted by script from the source named in `sources` and is
+# byte-for-byte that text. If you correct a reading, change `deva` and `iast` together.
+page:
+  file: narasimha-ashtakam.html
+  layout: page
+  parent: mantras.html
+  title: Sri Shodasha Bahu Narasimha Ashtakam — Text, Meaning & Practice
+  description: The hymn to sixteen-armed Narasimha by Sri Vijayindra Tirtha, in Devanagari and transliteration, with
+    verse meanings, its story and a 21-day practice.
+  favicon: 🦁
+  search: Search the verses — cakra, fever, Meru…
+  palette:
+    flame: ['#ff9f43', '#e07b1a']
+    ember: ['#ff6b6b', '#c43a3a']
+    violet: ['#c084fc', '#8b45d6']
+    sky: ['#4a9eff', '#1a6fc4']
+  primary: flame
+  gradient: [flame, ember, violet]
+  h1: Sri Shodasha Bahu Narasimha Ashtakam
+  intro: 'A hymn to Narasimha of the sixteen arms, by Sri Vijayindra Tirtha of Kumbakonam. It is built from drumbeats,
+    roars and seed syllables, and eight times it asks the same thing: <em>pātu māṃ nārasiṃhaḥ</em>, may Narasimha protect
+    me.'
+  legend:
+  - label: Sound verses
+    color: flame
+  - label: Verses that describe him
+    color: ember
+  - label: Seed syllables and the uncertain verse
+    color: violet
+  - label: The fruit of recitation
+    color: sky
+  filters:
+  - value: all
+    label: Whole page
+    color: flame
+  - value: sound
+    label: Sound verses
+    color: flame
+  - value: form
+    label: His form
+    color: ember
+  - value: seed
+    label: Verses 7–8
+    color: violet
+  - value: fruit
+    label: The fruit
+    color: sky
+  footer:
+  - 🦁 The text follows Vaidika Vignanam. The meanings are a reading aid, not a commentary.
+  - Practices on this page are modern suggestions and do not replace medical care or a teacher.
+blocks:
+- type: story
+  title: The poisoned offering
+  paragraphs:
+  - Sri Vijayindra Tirtha was a pupil of Vyasatirtha and the parama-guru, the guru's guru, of Sri Raghavendra Swami.
+    He led his matha from Kumbakonam and is credited with 104 works. His dates are disputed. The matha's tradition places
+    him at 1575 to 1614, while the historian B.N.K. Sharma gives 1514 to 1595.
+  - The matha's account says a sorcerer poisoned the naivedya, the food offered to Sri Mula Rama. Vijayindra Tirtha answered
+    by composing this hymn, full of seed syllables, to show the power of the Narasimha mantra. In a version told among
+    devotees, he ate the poisoned food and sang, he was unharmed, and the throat of the Narasimha icon turned dark because
+    the Lord had taken the poison himself.
+  - The icon is older than the hymn. The matha says Sri Vibhudendra Tirtha found it at Ahobila. Fourteen of its hands
+    hold weapons, and the other two tear open Hiranyakashipu, who lies across the Lord's lap. It is still worshipped
+    in the Raghavendra Matha.
+- type: callout
+  text: 'Before you chant: this is a hymn of seed syllables, and the matha speaks of an <strong>eligible</strong> person
+    reciting it with a clean body and mind. Learn the sounds from an elder, a teacher or a good recording first.'
+- type: filters
+- type: journey
+  style: numbers
+- type: verses
+  title: 🦁 The nine verses
+  color: flame
+  intro: Eight verses and a closing verse on the fruit of recitation. Verses 1 to 8 are in the Sragdhara metre, 21 syllables
+    to a line, and verse 9 is in Shardulavikridita, 19 to a line. A few lines are irregular as printed.
+  cards:
+  - id: verse-1
+    anchor: true
+    num: '1'
+    title: The drumbeat
+    subtitle: Verse 1 · Sound verse
+    accent: flame
+    tags: sound
+    deva:
+    - भूखण्डं वारणाण्डं परवरविरटं डम्पडम्पोरुडम्पं
+    - डिं डिं डिं डिं डिडिम्बं दहमपि दहमैः झम्पझम्पैश्चझम्पैः
+    - तुल्यास्तुल्यास्तु तुल्याः धुमधुमधुमकैः कुङ्कुमाङ्कैः कुमाङ्कैः
+    - एतत्ते पूर्णयुक्तमहरहकरहः पातु मां नारसिंहः
+    iast:
+    - bhūkhaṇḍaṃ vāraṇāṇḍaṃ paravaraviraṭaṃ ḍampaḍamporuḍampaṃ
+    - ḍiṃ ḍiṃ ḍiṃ ḍiṃ ḍiḍimbaṃ dahamapi dahamaiḥ jhampajhampaiścajhampaiḥ
+    - tulyāstulyāstu tulyāḥ dhumadhumadhumakaiḥ kuṅkumāṅkaiḥ kumāṅkaiḥ
+    - etatte pūrṇayuktamaharahakarahaḥ pātu māṃ nārasiṃhaḥ
+    meaning: Earth and the great cosmic shell shake with a roar beyond all others. Drums beat <em>ḍam ḍam</em>, <em>ḍiṃ
+      ḍiṃ ḍiṃ ḍiṃ</em>; fire burns; there is leap upon leap and a deep <em>dhuma dhuma</em> booming, all of it reddened
+      as if with kumkuma. Day after day, may Narasimha protect me.
+    words:
+    - [bhūkhaṇḍaṃ, भूखण्डं, a region of the earth]
+    - [ḍiṃ ḍiṃ ḍiṃ ḍiṃ ḍiḍimbaṃ, डिं डिं डिं डिं डिडिम्बं, the beat of the ḍiṇḍima drum]
+    - [jhampajhampaiśca, झम्पझम्पैश्च, and with leap upon leap]
+    - [dhumadhumadhumakaiḥ, धुमधुमधुमकैः, with a deep booming]
+    - [kuṅkumāṅkaiḥ, कुङ्कुमाङ्कैः, 'marked with kumkuma, reddened']
+    - [pātu māṃ nārasiṃhaḥ, पातु मां नारसिंहः, may Narasimha protect me]
+    note: Most of this verse is sound. The English gives the scene it paints; it is not a word-for-word translation.
+  - id: verse-2
+    anchor: true
+    num: '2'
+    title: The garland of fire
+    subtitle: Verse 2 · Sound verse
+    accent: flame
+    tags: sound
+    deva:
+    - भूभृद्भूभृद्भुजङ्गं प्रलयरववरं प्रज्वलज्ज्वालमालं
+    - खर्जर्जं खर्जदुर्जं खिखचखचखचित्खर्जदुर्जर्जयन्तम्
+    - भूभागं भोगभागं गगगगगगनं गर्दमर्त्युग्रगण्डं
+    - स्वच्छं पुच्छं स्वगच्छं स्वजनजननुतः पातु मां नारसिंहः
+    iast:
+    - bhūbhṛdbhūbhṛdbhujaṅgaṃ pralayaravavaraṃ prajvalajjvālamālaṃ
+    - kharjarjaṃ kharjadurjaṃ khikhacakhacakhacitkharjadurjarjayantam
+    - bhūbhāgaṃ bhogabhāgaṃ gagagagagaganaṃ gardamartyugragaṇḍaṃ
+    - svacchaṃ pucchaṃ svagacchaṃ svajanajananutaḥ pātu māṃ nārasiṃhaḥ
+    meaning: His is the great roar of the world's dissolution, and he wears a garland of blazing flame. Mountain on mountain
+      and the serpent below feel it. Harsh, grating cries (<em>kharja kharja, khikha cakha</em>) fill the earth and the
+      sky, whose own name stammers <em>ga-ga-ga-gagana</em>. Fierce of cheek and bright of tail, he is praised by his
+      own people. May Narasimha protect me.
+    words:
+    - [bhūbhṛdbhūbhṛdbhujaṅgaṃ, भूभृद्भूभृद्भुजङ्गं, 'mountain on mountain, and the serpent']
+    - [pralayaravavaraṃ, प्रलयरववरं, of the great roar of dissolution]
+    - [prajvalajjvālamālaṃ, प्रज्वलज्ज्वालमालं, garlanded with blazing flames]
+    - [gagagagagaganaṃ, गगगगगगनं, 'gagana, the sky, with its first sound repeated']
+    - [svacchaṃ pucchaṃ, स्वच्छं पुच्छं, 'a bright, clean tail']
+    - [svajanajananutaḥ, स्वजनजननुतः, praised by his own people]
+  - id: verse-3
+    anchor: true
+    num: '3'
+    title: Fangs like the young moon and the sun
+    subtitle: Verse 3 · Sound verse
+    accent: flame
+    tags: sound
+    deva:
+    - एनाभ्रं गर्जमानं लघुलघुमकरो बालचन्द्रार्कदंष्ट्रो
+    - हेमाम्भोजं सरोजं जटजटजटिलो जाड्यमानस्तुभीतिः
+    - दन्तानां बाधमानां खगटखगटवो भोजजानुस्सुरेन्द्रो
+    - निष्प्रत्यूहं सराजा गहगहगहतः पातु मां नारसिंहः
+    iast:
+    - enābhraṃ garjamānaṃ laghulaghumakaro bālacandrārkadaṃṣṭro
+    - hemāmbhojaṃ sarojaṃ jaṭajaṭajaṭilo jāḍyamānastubhītiḥ
+    - dantānāṃ bādhamānāṃ khagaṭakhagaṭavo bhojajānussurendro
+    - niṣpratyūhaṃ sarājā gahagahagahataḥ pātu māṃ nārasiṃhaḥ
+    meaning: He thunders like a cloud. His fangs shine like the young moon and the sun, and his mane is a tangle of matted
+      locks. He is likened to a golden lotus. His teeth grind with a <em>khagaṭa khagaṭa</em> clatter, and he rumbles
+      <em>gaha gaha</em>, lord of the gods, a king whom nothing can hinder. May Narasimha protect me.
+    words:
+    - [garjamānaṃ, गर्जमानं, thundering]
+    - [bālacandrārkadaṃṣṭro, बालचन्द्रार्कदंष्ट्रो, with fangs like the young moon and the sun]
+    - [hemāmbhojaṃ, हेमाम्भोजं, a golden lotus]
+    - [jaṭajaṭajaṭilo, जटजटजटिलो, 'matted-haired, with jaṭa repeated']
+    - [surendro, सुरेन्द्रो, lord of the gods]
+    - [niṣpratyūhaṃ, निष्प्रत्यूहं, without hindrance]
+    note: Vedadhara's edition opens this verse <em>yenābhraṃ</em>, “by whom the cloud…”. Vignanam and two others print
+      <em>enābhraṃ</em>, as here.
+  - id: verse-4
+    anchor: true
+    num: '4'
+    title: The weapons
+    subtitle: Verse 4 · Descriptive verse
+    accent: ember
+    tags: form
+    deva:
+    - शङ्खं चक्रं च चापं परशुमशमिषुं शूलपाशाङ्कुशास्त्रं
+    - बिभ्रन्तं वज्रखेटं हलमुसलगदाकुन्तमत्युग्रदंष्ट्रम्
+    - ज्वालाकेशं त्रिनेत्रं ज्वलदनलनिभं हारकेयूरभूषं
+    - वन्दे प्रत्येकरूपं परपदनिवसः पातु मां नारसिंहः
+    iast:
+    - śaṅkhaṃ cakraṃ ca cāpaṃ paraśumaśamiṣuṃ śūlapāśāṅkuśāstraṃ
+    - bibhrantaṃ vajrakheṭaṃ halamusalagadākuntamatyugradaṃṣṭram
+    - jvālākeśaṃ trinetraṃ jvaladanalanibhaṃ hārakeyūrabhūṣaṃ
+    - vande pratyekarūpaṃ parapadanivasaḥ pātu māṃ nārasiṃhaḥ
+    meaning: He bears conch, discus and bow, axe and arrow, trident, noose and goad, thunderbolt and shield, plough,
+      pestle, mace and spear. His fangs are fierce, his hair is flame, he has three eyes and glows like a burning fire,
+      and he wears necklace and armlets. I bow to each of his forms. May Narasimha, who dwells in the highest abode,
+      protect me.
+    words:
+    - [śaṅkhaṃ cakraṃ ca cāpaṃ, शङ्खं चक्रं च चापं, 'conch, discus and bow']
+    - [paraśumaśamiṣuṃ, परशुमशमिषुं, axe and arrow (see the note)]
+    - [śūlapāśāṅkuśāstraṃ, शूलपाशाङ्कुशास्त्रं, 'trident, noose and goad as weapons']
+    - [vajrakheṭaṃ, वज्रखेटं, thunderbolt and shield]
+    - [halamusalagadākunta, हलमुसलगदाकुन्त, 'plough, pestle, mace and spear']
+    - [jvālākeśaṃ, ज्वालाकेशं, with hair of flame]
+    - [trinetraṃ, त्रिनेत्रं, three-eyed]
+    - [hārakeyūrabhūṣaṃ, हारकेयूरभूषं, adorned with necklace and armlets]
+    - [parapadanivasaḥ, परपदनिवसः, dwelling in the highest abode]
+    note: 'Fourteen weapons can be counted here, not sixteen. That fits the Raghavendra Matha''s description of the icon:
+      fourteen hands hold weapons and the other two tear open Hiranyakashipu. The printed <em>paraśumaśamiṣuṃ</em> is
+      odd Sanskrit. A change of one vowel, to <em>asim iṣuṃ</em>, would add a sword, but no edition we checked prints
+      it.'
+  - id: verse-5
+    anchor: true
+    num: '5'
+    title: The cosmic body
+    subtitle: Verse 5 · Descriptive verse
+    accent: ember
+    tags: form
+    deva:
+    - पादद्वन्द्वं धरित्रीकटिविपुलतरो मेरुमध्यूढ्वमूरुं
+    - नाभिं ब्रह्माण्डसिन्धुः हृदयमपि भवो भूतविद्वत्समेतः
+    - दुश्चक्राङ्कं स्वबाहुं कुलिशनखमुखं चन्द्रसूर्याग्निनेत्रं
+    - वक्त्रं वह्निस्सुविद्युत्सुरगणविजयः पातु मां नारसिंहः
+    iast:
+    - pādadvandvaṃ dharitrīkaṭivipulataro merumadhyūḍhvamūruṃ
+    - nābhiṃ brahmāṇḍasindhuḥ hṛdayamapi bhavo bhūtavidvatsametaḥ
+    - duścakrāṅkaṃ svabāhuṃ kuliśanakhamukhaṃ candrasūryāgninetraṃ
+    - vaktraṃ vahnissuvidyutsuragaṇavijayaḥ pātu māṃ nārasiṃhaḥ
+    meaning: His two feet are the earth. He is broad at the hip, his thighs are like Mount Meru, and his navel is the
+      ocean of the universe. His heart is Bhava (Shiva), together with the beings and the wise. His arm bears the formidable
+      discus, his claws are tipped like thunderbolts, his eyes are moon, sun and fire, and his mouth is fire and bright
+      lightning. May Narasimha, the victory of the hosts of gods, protect me.
+    words:
+    - [pādadvandvaṃ dharitrī, पादद्वन्द्वं धरित्री, the pair of feet is the earth]
+    - [kaṭivipulataro, कटिविपुलतरो, very broad at the hip]
+    - [nābhiṃ brahmāṇḍasindhuḥ, नाभिं ब्रह्माण्डसिन्धुः, the navel is the ocean of the universe]
+    - [hṛdayamapi bhavo, हृदयमपि भवो, 'and the heart is Bhava, Shiva']
+    - [kuliśanakhamukhaṃ, कुलिशनखमुखं, with claw-tips like thunderbolts]
+    - [candrasūryāgninetraṃ, चन्द्रसूर्याग्निनेत्रं, 'whose eyes are moon, sun and fire']
+    - [vahnissuvidyut, वह्निस्सुविद्युत्, fire and bright lightning]
+    note: The words around <em>merumadhyūḍhvamūruṃ</em> and <em>bhūtavidvatsametaḥ</em> are hard to construe, so treat
+      that part of the meaning as approximate.
+  - id: verse-6
+    anchor: true
+    num: '6'
+    title: The face and the laugh
+    subtitle: Verse 6 · Descriptive verse
+    accent: ember
+    tags: form
+    deva:
+    - नासाग्रं पीनगण्डं परबलमथनं बद्धकेयूरहारं
+    - रौद्रं दंष्ट्राकरालं अमितगुणगणं कोटिसूर्याग्निनेत्रम्
+    - गाम्भीर्यं पिङ्गलाक्षं भ्रुकुटितविमुखं षोडशाधार्धबाहुं
+    - वन्दे भीमाट्टहासं त्रिभुवनविजयः पातु मां नारसिंहः
+    iast:
+    - nāsāgraṃ pīnagaṇḍaṃ parabalamathanaṃ baddhakeyūrahāraṃ
+    - raudraṃ daṃṣṭrākarālaṃ amitaguṇagaṇaṃ koṭisūryāgninetram
+    - gāmbhīryaṃ piṅgalākṣaṃ bhrukuṭitavimukhaṃ ṣoḍaśādhārdhabāhuṃ
+    - vande bhīmāṭṭahāsaṃ tribhuvanavijayaḥ pātu māṃ nārasiṃhaḥ
+    meaning: I bow to him of the full cheeks and prominent nose, who crushes the strength of enemies, who wears armlets
+      and necklace. He is terrible, gaping with fangs, yet a store of measureless virtues. His eyes blaze like ten million
+      suns and fire. He is deep and grave, tawny-eyed, his brow knotted in a frown, and his laugh is a fearful roar.
+      May Narasimha, the victory of the three worlds, protect me.
+    words:
+    - [pīnagaṇḍaṃ, पीनगण्डं, full-cheeked]
+    - [parabalamathanaṃ, परबलमथनं, crushing the strength of enemies]
+    - [daṃṣṭrākarālaṃ, दंष्ट्राकरालं, gaping with fangs]
+    - [amitaguṇagaṇaṃ, अमितगुणगणं, a store of measureless virtues]
+    - [koṭisūryāgninetram, कोटिसूर्याग्निनेत्रम्, with eyes like ten million suns and fire]
+    - [piṅgalākṣaṃ, पिङ्गलाक्षं, tawny-eyed]
+    - [ṣoḍaśādhārdhabāhuṃ, षोडशाधार्धबाहुं, of the arms (see the note)]
+    - [bhīmāṭṭahāsaṃ, भीमाट्टहासं, 'of the fearful, roaring laugh']
+    note: This is the verse that names the arms. The compound <em>ṣoḍaśādhārdhabāhuṃ</em> joins “sixteen” with “half”
+      said twice. Eight arms on each side gives the sixteen of the title, but the wording is unusual.
+  - id: verse-7
+    anchor: true
+    num: '7'
+    title: The hardest verse
+    subtitle: Verse 7 · Uncertain verse
+    accent: violet
+    tags: seed
+    deva:
+    - के के नृसिंहाष्टके नरवरसदृशं देवभीत्वं गृहीत्वा
+    - देवन्द्यो विप्रदण्डं प्रतिवचन पयायाम्यनप्रत्यनैषीः
+    - शापं चापं च खड्गं प्रहसितवदनं चक्रचक्रीचकेन
+    - ओमित्ये दैत्यनादं प्रकचविविदुषा पातु मां नारसिंहः
+    iast:
+    - ke ke nṛsiṃhāṣṭake naravarasadṛśaṃ devabhītvaṃ gṛhītvā
+    - devandyo vipradaṇḍaṃ prativacana payāyāmyanapratyanaiṣīḥ
+    - śāpaṃ cāpaṃ ca khaḍgaṃ prahasitavadanaṃ cakracakrīcakena
+    - omitye daityanādaṃ prakacavividuṣā pātu māṃ nārasiṃhaḥ
+    meaning: Only parts of this verse can be read with confidence. It opens “Who? Who?”, speaks of one like the best
+      of men and of the fear felt by the gods, then of curse, bow and sword, a laughing face, a play on the word <em>cakra</em>,
+      the syllable Om and the cry of the demon. May Narasimha protect me.
+    words:
+    - [ke ke, के के, 'who? who?']
+    - [naravarasadṛśaṃ, नरवरसदृशं, like the best of men]
+    - [śāpaṃ cāpaṃ ca khaḍgaṃ, शापं चापं च खड्गं, 'curse, bow and sword']
+    - [prahasitavadanaṃ, प्रहसितवदनं, with a laughing face]
+    - [daityanādaṃ, दैत्यनादं, the demon's cry]
+    note: Forms such as <em>devandyo</em> and <em>payāyāmyanapratyanaiṣīḥ</em> are not regular Sanskrit as printed, yet
+      the editions we checked all carry them. The text is given exactly as received. Please send corrections if your
+      matha has a commentary.
+  - id: verse-8
+    anchor: true
+    num: '8'
+    title: The seed syllables
+    subtitle: Verse 8 · Seed-syllable verse
+    accent: violet
+    tags: seed
+    deva:
+    - झं झं झं झं झकारं झषझषझषितं जानुदेशं झकारं
+    - हुं हुं हुं हुं हकारं हरित कहहसा यं दिशे वं वकारम्
+    - वं वं वं वं वकारं वदनदलिततं वामपक्षं सुपक्षं
+    - लं लं लं लं लकारं लघुवणविजयः पातु मां नारसिंहः
+    iast:
+    - jhaṃ jhaṃ jhaṃ jhaṃ jhakāraṃ jhaṣajhaṣajhaṣitaṃ jānudeśaṃ jhakāraṃ
+    - huṃ huṃ huṃ huṃ hakāraṃ harita kahahasā yaṃ diśe vaṃ vakāram
+    - vaṃ vaṃ vaṃ vaṃ vakāraṃ vadanadalitataṃ vāmapakṣaṃ supakṣaṃ
+    - laṃ laṃ laṃ laṃ lakāraṃ laghuvaṇavijayaḥ pātu māṃ nārasiṃhaḥ
+    meaning: 'The verse is built on four seed sounds, each repeated and then named: <em>jhaṃ</em>, the letter <em>jha</em>;
+      <em>huṃ</em>, the letter <em>ha</em>; <em>vaṃ</em>, the letter <em>va</em>; <em>laṃ</em>, the letter <em>la</em>.
+      Between them come glimpses of the knee, the face and the two sides of the body. May Narasimha protect me.'
+    words:
+    - [jhakāraṃ, झकारं, the letter jha]
+    - [hakāraṃ, हकारं, the letter ha]
+    - [vakāraṃ, वकारं, the letter va]
+    - [lakāraṃ, लकारं, the letter la]
+    - [jānudeśaṃ, जानुदेशं, the region of the knee]
+    - [vāmapakṣaṃ supakṣaṃ, वामपक्षं सुपक्षं, 'the left side, the good side']
+    note: Seed syllables have no dictionary meaning; the sound is the point. This hymn uses only these four. <em>Hrīṃ</em>,
+      <em>klīṃ</em> and <em>kṣrauṃ</em> do not appear in it.
+  - id: verse-9
+    anchor: true
+    num: '9'
+    title: The fruit of recitation
+    subtitle: Verse 9 · Phala-shruti
+    accent: sky
+    tags: fruit
+    deva:
+    - भूतप्रेतपिशाचयक्षगणशः देशान्तरोच्चाटना
+    - चोरव्याधिमहज्ज्वरं भयहरं शत्रुक्षयं निश्चयम्
+    - सन्ध्याकाले जपतमष्टकमिदं सद्भक्तिपूर्वादिभिः
+    - प्रह्लादेव वरो वरस्तु जयिता सत्पूजितां भूतये
+    iast:
+    - bhūtapretapiśācayakṣagaṇaśaḥ deśāntaroccāṭanā
+    - coravyādhimahajjvaraṃ bhayaharaṃ śatrukṣayaṃ niścayam
+    - sandhyākāle japatamaṣṭakamidaṃ sadbhaktipūrvādibhiḥ
+    - prahlādeva varo varastu jayitā satpūjitāṃ bhūtaye
+    meaning: Hosts of ghosts, spirits, goblins and yakshas are driven away to other lands. Thieves, disease, great fever
+      and fear are removed, and the destruction of enemies is certain. Whoever recites this ashtakam at twilight with
+      true devotion receives a boon as Prahlada did, is victorious, and prospers among the good.
+    words:
+    - [bhūtapretapiśācayakṣagaṇaśaḥ, भूतप्रेतपिशाचयक्षगणशः, 'hosts of ghosts, spirits, goblins and yakshas']
+    - [deśāntaroccāṭanā, देशान्तरोच्चाटना, driving away to other lands]
+    - [coravyādhimahajjvaraṃ, चोरव्याधिमहज्ज्वरं, 'thieves, disease and great fever']
+    - [bhayaharaṃ, भयहरं, removing fear]
+    - [śatrukṣayaṃ niścayam, शत्रुक्षयं निश्चयम्, 'the destruction of enemies, certain']
+    - [sandhyākāle, सन्ध्याकाले, 'at the time of sandhya, twilight']
+    - [sadbhaktipūrvādibhiḥ, सद्भक्तिपूर्वादिभिः, with true devotion first of all]
+    note: An ashtakam has eight verses. This ninth one is the phala-shruti, which states the benefit of reciting the
+      eight.
+- type: recitation
+  title: 📿 The full hymn, for recitation
+  color: ember
+  heading: श्री षोडशबाहु नृसिंहाष्टकम्
+  colophon: इति श्रीविजयीन्द्रतीर्थ कृतं श्री षोडशबाहु नृसिंहाष्टकम् ।
+- type: cards
+  title: 🪔 Living with the hymn
+  color: violet
+  section: practice
+  intro: Seven present-day situations, each tied to a verse. These are our reflections, not part of the tradition's commentary.
+  grid: v3
+  cards:
+  - title: Fear and anxiety
+    icon: 🥁
+    subtitle: Verse 1
+    accent: flame
+    body: The first verse gives the mind a drumbeat to follow in place of the worry.
+    key_teaching:
+      label: Practice
+      text: At dusk, sit upright. Breathe in for four counts, then chant <em>ḍiṃ ḍiṃ ḍiṃ ḍiṃ</em> through a slow out-breath.
+        Go on for three minutes, then recite <a href="#verse-1">verse 1</a> once.
+  - title: Toxic surroundings
+    icon: 🧪
+    subtitle: The story · Verse 9
+    accent: sky
+    body: The story is about poison taken in with food. Much of ours comes through gossip, outrage and the endless scroll.
+    key_teaching:
+      label: Practice
+      text: For one week, ask of whatever you take in, “Does this nourish me or inflame me?” Close the day with <a href="#verse-9">verse
+        9</a> and pick one thing to cut down tomorrow.
+  - title: Illness and recovery
+    icon: 🌿
+    subtitle: Verse 9
+    accent: sky
+    body: Verse 9 names disease and <em>mahājvara</em>, great fever. A hymn can steady you through an illness. It does
+      not treat one, so keep your doctor and your medicines.
+    key_teaching:
+      label: Practice
+      text: Recite <a href="#verse-8">verses 8</a> and <a href="#verse-9">9</a> slowly each morning, before the day gets
+        busy.
+  - title: Conflict
+    icon: 🛡️
+    subtitle: Verses 4 and 6
+    accent: ember
+    body: Verse 6 calls him <em>parabalamathanam</em>, crusher of hostile strength. In a difficult meeting, that strength
+      can mean clarity and not anger.
+    key_teaching:
+      label: Practice
+      text: Beforehand, go through <a href="#verse-4">verse 4</a> in your mind. Let the discus stand for discernment,
+        the conch for clear speech, the shield for boundaries and the noose for restraint.
+  - title: Too many roles
+    icon: ✋
+    subtitle: Verse 4
+    accent: ember
+    body: He holds many things at once and none of them scatters him.
+    key_teaching:
+      label: Exercise
+      text: Draw a figure with sixteen arms. Write a role you carry against each one you need, and beside it the weapon
+        from <a href="#verse-4">verse 4</a> whose quality that role asks for this month.
+  - title: Courage before people
+    icon: ⛰️
+    subtitle: Verse 5
+    accent: ember
+    body: In verse 5 the Lord's body is the universe. Meditating on it makes the problem in front of you smaller.
+    key_teaching:
+      label: Practice
+      text: 'Before you speak in public, stand still for a minute with <a href="#verse-5">verse 5</a>: feet as the earth,
+        thighs as Meru, navel as the ocean, eyes as moon, sun and fire. Then begin.'
+  - title: A wandering mind
+    icon: 🔔
+    subtitle: Verse 8
+    accent: violet
+    body: Whatever you believe about seed syllables, a repeated sound gives the attention somewhere to return to.
+    key_teaching:
+      label: Practice
+      text: At sandhya, repeat <a href="#verse-8">verse 8</a>, counting on your fingers. When the mind drifts, come back
+        to the texture of the sound. End with three slow breaths.
+- type: table
+  title: 🗓️ A 21-day practice
+  color: sky
+  section: practice
+  intro: A gentle way to learn the whole hymn. Verse 9 itself names the time, <em>sandhyākāle</em>, at twilight.
+  columns: [Days, Verses, What to do]
+  rows:
+  - - 1–3
+    - 1 to 3
+    - Learn the sounds. Read slowly with a recording, a few syllables at a time.
+  - [4–9, 1 to 3, Recite once in the morning and once in the evening.]
+  - - 10–15
+    - 4 to 6
+    - Add the verses that describe him. Picture two or three of the fourteen weapons each day.
+  - - 16–18
+    - 7 to 9
+    - Add the last three. Go slowest over verse 7, and give verse 8 its full resonance.
+  - - 19–21
+    - All nine
+    - Recite the whole hymn once at dawn or dusk, then sit in silence for two minutes.
+- type: books
+  items:
+  - book: dvaita-illuminated
+    note: Sri Raghavendra Swamy's teaching, from the same line of gurus as this hymn's author.
+  - book: ancient-hymns
+    note: More hymns read for present-day life.
+- type: sources
+  items:
+  - label: Sri Shodasha Bahu Narasimha Ashtakam (the text used here) — Vaidika Vignanam
+    url: https://vignanam.org/samskritam/sri-shodasha-bahu-narasimha-ashtakam.html
+  - label: Shri Shodashabahu Nrisimhashtakam — Sanskrit Documents
+    url: https://sanskritdocuments.org/doc_vishhnu/nrisimhAShTakam2.pdf
+  - label: Sri Shodasha Bahu Narasimha Ashtakam — Stotra Nidhi
+    url: https://stotranidhi.com/hi/sri-shodasha-bahu-narasimha-ashtakam-in-sanskrit/
+  - label: Shodasha Bahu Narasimha Ashtakam — Vedadhara
+    url: https://www.vedadhara.com/shodasha-bahu-narasimha-ashtakam-lyrics
+  - label: Sri Vijayeendra Teertharu, by Hunsur Sriprasad — Raghavendra Matha
+    url: http://www.gururaghavendra1.org/~srsmutt/param/vijayeendra.htm
+  - label: Vijayindra Tirtha — Wikipedia
+    url: https://en.wikipedia.org/wiki/Vijayindra_Tirtha
+  - label: The dark-throated icon, as told by a devotee — SriHari_Dasa, YouTube
+    url: https://www.youtube.com/watch?v=a4o3k8qnt-k

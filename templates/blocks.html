@@ -86,6 +86,41 @@
 <p class="no-results">{{ b.empty }}</p>
 {%- endif %}
 
+{%- elif b.type == 'verses' %}
+<section class="verses{{ ' wide' if b.grid }}" data-block{{ sect(b) }}>
+  {{ title(b) }}
+  {{ intro(b) }}
+  {%- if b.grid %}<div class="grid {{ b.grid }}">{% endif %}
+  {%- for c in b.cards %}
+  <article class="card verse{{ ' has-corner' if c.num }}" id="{{ c.id }}" data-item{% if c.tags %} data-tags="{{ c.tags }}"{% endif %} style="--accent:{{ c.accent|color }}">
+    {%- if c.num %}<span class="ch-num">{{ c.num }}</span>{% endif %}
+    <h3>{{ c.title }}</h3>
+    <span class="tag">{{ c.subtitle }}</span>
+    <p class="v-deva" lang="sa">{% for l in c.deva %}{{ l }}{% if loop.last %} <span class="v-num">॥{% if c.num %}{{ c.num|deva_num }}॥{% endif %}</span>{% else %}{% if loop.index == (c.danda or 2) %}&nbsp;।{% endif %}<br>{% endif %}{% endfor %}</p>
+    <p class="v-iast" lang="sa-Latn">{% for l in c.iast %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+    <div class="key-teaching"><span class="label">Meaning</span><p>{{ c.meaning|safe }}</p></div>
+    {%- if c.words %}
+    <dl class="v-words">{% for w in c.words %}<div><dt><span lang="sa">{{ w[1] }}</span> <i lang="sa-Latn">{{ w[0] }}</i></dt><dd>{{ w[2] }}</dd></div>{% endfor %}</dl>
+    {%- endif %}
+    {%- if c.note %}<p class="v-note"><b>Note.</b> {{ c.note|safe }}</p>{% endif %}
+  </article>
+  {%- endfor %}
+  {%- if b.grid %}</div>{% endif %}
+</section>
+
+{%- elif b.type == 'recitation' %}
+<section class="verses" data-block{{ sect(b) }}>
+  {{ title(b) }}
+  {{ intro(b) }}
+  <div class="card recitation" lang="sa" style="--accent:{{ b.color|color }}">
+    <p class="v-deva v-head">{{ b.heading }}</p>
+    {%- for c in all_cards if c.deva %}
+    <p class="v-deva">{% for l in c.deva %}{{ l }}{% if loop.last %} <span class="v-num">॥{% if c.num %}{{ c.num|deva_num }}॥{% endif %}</span>{% else %}{% if loop.index == (c.danda or 2) %}&nbsp;।{% endif %}<br>{% endif %}{% endfor %}</p>
+    {%- endfor %}
+    {%- if b.colophon %}<p class="v-deva v-head">{{ b.colophon }}</p>{% endif %}
+  </div>
+</section>
+
 {%- elif b.type == 'journey' %}
 <nav class="journey {{ b.style or 'labels' }}" aria-label="Jump to">
 {%- for c in all_cards if c.anchor %}
@@ -248,7 +283,7 @@
       <{{ h }}>{{ c.title }}</{{ h }}>
       <p>{{ c.text|safe }}</p>
       <div class="meta">{% for m in c.meta %}<span>{{ m }}</span>{% endfor %}</div>
-      <span class="cta">Explore the map <span class="arrow" aria-hidden="true">→</span></span>
+      <span class="cta">{{ c.cta or 'Explore the map' }} <span class="arrow" aria-hidden="true">→</span></span>
     </a>
 {%- endmacro %}
 {%- if b.groups %}

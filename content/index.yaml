@@ -219,3 +219,11 @@ blocks:
     text: The lunar year as a wheel. Twelve months, their bright and dark halves and six seasons, with 28 festivals placed
       on their tithis as the Panchanga reckons them.
     meta: [28 festivals, 6 ritus, Tied to the Panchanga]
+  - title: Mantras
+    accent: '#ff9f43'
+    href: mantras.html
+    emoji: 📿
+    text: Mantras and hymns to read, understand and recite, each with its Sanskrit text, transliteration and meanings. Begin
+      with the Gayatri mantras and the Shodasha Bahu Narasimha Ashtakam.
+    meta: [Gayatri of 16 deities, Sanskrit & IAST, More being added]
+    cta: Open the mantras

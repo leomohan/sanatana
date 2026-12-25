@@ -73,6 +73,9 @@
 
 <div class="controls" role="toolbar" aria-label="Page controls">
   <a class="home-btn" href="index.html" aria-label="Back to the {{ site.name }} home page"><span aria-hidden="true">🏠</span><span class="home-label">Home</span></a>
+  {%- if page.parent %}{% for n in site.nav if n.file == page.parent %}
+  <a class="home-btn" href="{{ n.file }}" aria-label="Back to {{ n.label }}"><span aria-hidden="true">{{ n.emoji }}</span>{{ n.label }}</a>
+  {%- endfor %}{% endif %}
   {%- if page.toggles %}
   <div class="ctrl-group" role="group" aria-label="Show sites">
     {%- for t in page.toggles %}

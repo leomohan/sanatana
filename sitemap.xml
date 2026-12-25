@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sanatanadharma.pages.dev/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sanatanadharma.pages.dev/veda</loc>
@@ -111,5 +111,17 @@
   <url>
     <loc>https://sanatanadharma.pages.dev/festivals</loc>
     <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://sanatanadharma.pages.dev/mantras</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://sanatanadharma.pages.dev/gayatri-mantras</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://sanatanadharma.pages.dev/narasimha-ashtakam</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

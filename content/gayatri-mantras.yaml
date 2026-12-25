@@ -1,0 +1,402 @@
+# Every mantra here was matched word for word against the source named on its card.
+page:
+  file: gayatri-mantras.html
+  layout: page
+  parent: mantras.html
+  title: The Gayatri Mantras — Savitri & Sixteen Deities
+  description: The Savitri Gayatri of the Rigveda and the Gayatris of sixteen deities, in Devanagari and transliteration,
+    with meanings and the source of each.
+  favicon: ☀️
+  search: Search — Hanuman, vakratunda, Veda…
+  palette:
+    sun: ['#f7b731', '#c98a00']
+    flame: ['#ff9f43', '#e07b1a']
+    violet: ['#c084fc', '#8b45d6']
+    sky: ['#4a9eff', '#1a6fc4']
+    teal: ['#2bcbba', '#1a9488']
+  primary: flame
+  gradient: [sun, flame, violet]
+  h1: The Gayatri Mantras
+  intro: One verse of the Rigveda, addressed to the sun god Savitri, gave its metre and its closing prayer to a whole
+    family of mantras. Here are the original and the Gayatris of sixteen deities, each with its source.
+  legend:
+  - label: The Savitri Gayatri
+    color: sun
+  - label: Trimurti
+    color: flame
+  - label: Devi
+    color: violet
+  - label: Avatars
+    color: sky
+  - label: Other deities
+    color: teal
+  filters:
+  - value: all
+    label: All
+    color: flame
+  - value: veda
+    label: In the Veda
+    color: sun
+  - value: trimurti
+    label: Trimurti
+    color: flame
+  - value: devi
+    label: Devi
+    color: violet
+  - value: avatar
+    label: Avatars
+    color: sky
+  - value: other
+    label: Other deities
+    color: teal
+  footer:
+  - ☀️ The meanings are a reading aid, not a commentary.
+  - Wording varies between traditions. Follow the form your teacher gives you.
+blocks:
+- type: story
+  title: What is a Gayatri?
+  paragraphs:
+  - Gayatri is first the name of a Vedic metre, three lines of eight syllables each. One verse in that metre, Rigveda
+    3.62.10, became so revered that people simply call it the Gayatri Mantra. Its older name is the Savitri, after Savitri
+    (Savitr), the sun as the power that sets things in motion.
+  - Other mantras were then shaped on its last words. Each names a deity twice and ends with the same prayer, <em>pracodayāt</em>,
+    “may he, or she, inspire us”. These are the deity Gayatris.
+- type: callout
+  text: 'Before you chant: the Savitri is traditionally received from a teacher at the <a href="samskaras.html">upanayana</a>,
+    though it is now recited very widely. For the deity mantras too, follow the form your own teacher or family uses.'
+- type: filters
+- type: journey
+- type: verses
+  title: ☀️ The original
+  color: sun
+  cards:
+  - id: savitri
+    anchor: true
+    title: The Savitri Gayatri
+    subtitle: Rigveda 3.62.10 · seen by Vishvamitra
+    accent: sun
+    tags: savitri veda
+    deva:
+    - ॐ भूर्भुवः स्वः
+    - तत्सवितुर्वरेण्यं
+    - भर्गो देवस्य धीमहि
+    - धियो यो नः प्रचोदयात्
+    danda: 3
+    iast:
+    - oṃ bhūrbhuvaḥ svaḥ
+    - tatsaviturvareṇyaṃ
+    - bhargo devasya dhīmahi
+    - dhiyo yo naḥ pracodayāt
+    meaning: Om. Earth, air, heaven. We meditate on that adorable radiance of the god Savitri. May he inspire our thoughts.
+    words:
+    - [bhūrbhuvaḥ svaḥ, भूर्भुवः स्वः, 'earth, air and heaven']
+    - [tat, तत्, that]
+    - [savituḥ, सवितुः, 'of Savitri, the impeller, the sun']
+    - [vareṇyaṃ, वरेण्यं, 'most worthy of choice, adorable']
+    - [bhargaḥ, भर्गः, radiance]
+    - [devasya, देवस्य, of the god]
+    - [dhīmahi, धीमहि, we meditate on]
+    - [dhiyaḥ, धियः, 'thoughts, understanding']
+    - [yaḥ, यः, who]
+    - [naḥ, नः, our]
+    - [pracodayāt, प्रचोदयात्, 'may he inspire, set in motion']
+    note: Om and the three vyahritis are not part of the Rigvedic verse. The Taittiriya Aranyaka lays down that they
+      are said before it. As it has come down, the first line has seven syllables, not eight, and scholars restore the
+      metre by reading <em>vareṇiyaṃ</em>. The word list above gives each word in its separate form.
+- type: glance
+  title: 🌍 The three vyahritis
+  color: sun
+  items:
+  - emoji: 🌍
+    name: Bhūḥ · भूः
+    sub: Earth
+    color: teal
+  - emoji: 🌬️
+    name: Bhuvaḥ · भुवः
+    sub: The air between
+    color: sky
+  - emoji: ✨
+    name: Svaḥ · स्वः
+    sub: Heaven
+    color: sun
+- type: pairs
+  title: 🧭 How a deity Gayatri is built
+  color: flame
+  intro: Three verbs carry the mantra. The first two lines name the deity, and the third asks for guidance. The pattern
+    of eight syllables a line is kept loosely, and several lines run a syllable long.
+  items:
+  - title: 1 · vidmahe
+    text: “We know”, or “may we know”. The deity is named by a first title.
+    color: sun
+  - title: 2 · dhīmahi
+    text: “We meditate on”. A second title goes deeper. Scholars of Vedic also read this verb as “may we attain”.
+    color: flame
+  - title: 3 · pracodayāt
+    text: “May he or she inspire”. This is the word taken straight from the Savitri.
+    color: violet
+- type: verses
+  title: 🪔 Trimurti
+  color: flame
+  grid: two
+  cards:
+  - id: brahma
+    anchor: true
+    title: Brahma
+    subtitle: Taittiriya Aranyaka
+    accent: flame
+    tags: trimurti veda
+    deva: [ॐ वेदात्मनाय विद्महे, हिरण्यगर्भाय धीमहि, तन्नो ब्रह्म प्रचोदयात्]
+    iast: [oṃ vedātmanāya vidmahe, hiraṇyagarbhāya dhīmahi, tanno brahma pracodayāt]
+    meaning: We know him whose self is the Veda. We meditate on Hiranyagarbha, the golden womb of creation. May Brahma
+      inspire us.
+    words:
+    - [vedātmanāya, वेदात्मनाय, him whose self is the Veda]
+    - [hiraṇyagarbhāya, हिरण्यगर्भाय, 'the golden womb, source of creation']
+    note: The Aranyaka reads <em>brahma</em>. Many prayer books print <em>brahmā</em>, the name of the god.
+  - id: vishnu
+    anchor: true
+    title: Vishnu
+    subtitle: Taittiriya Aranyaka
+    accent: flame
+    tags: trimurti veda
+    deva: [ॐ नारायणाय विद्महे, वासुदेवाय धीमहि, तन्नो विष्णुः प्रचोदयात्]
+    iast: [oṃ nārāyaṇāya vidmahe, vāsudevāya dhīmahi, tanno viṣṇuḥ pracodayāt]
+    meaning: We know Narayana. We meditate on Vasudeva, who dwells in all. May Vishnu inspire us.
+    words:
+    - [nārāyaṇāya, नारायणाय, 'Narayana, the refuge of beings']
+    - [vāsudevāya, वासुदेवाय, 'Vasudeva, the indwelling Lord']
+  - id: shiva
+    anchor: true
+    title: Shiva
+    subtitle: Taittiriya Aranyaka
+    accent: flame
+    tags: trimurti veda
+    deva: [ॐ तत्पुरुषाय विद्महे, महादेवाय धीमहि, तन्नो रुद्रः प्रचोदयात्]
+    iast: [oṃ tatpuruṣāya vidmahe, mahādevāya dhīmahi, tanno rudraḥ pracodayāt]
+    meaning: We know Tatpurusha, that Supreme Person. We meditate on Mahadeva, the great God. May Rudra inspire us.
+    words:
+    - [tatpuruṣāya, तत्पुरुषाय, that Person; also the name of one of Shiva's five faces]
+    - [mahādevāya, महादेवाय, the great God]
+- type: verses
+  title: 🌺 Devi
+  color: violet
+  grid: pair
+  cards:
+  - id: saraswati
+    anchor: true
+    title: Saraswati
+    subtitle: Later tradition
+    accent: violet
+    tags: devi
+    deva: [ॐ वाग्देव्यै च विद्महे, विरिञ्चिपत्न्यै च धीमहि, तन्नो वाणी प्रचोदयात्]
+    iast: [oṃ vāgdevyai ca vidmahe, viriñcipatnyai ca dhīmahi, tanno vāṇī pracodayāt]
+    meaning: We know the goddess of speech. We meditate on the consort of Virinchi, who is Brahma. May Vani inspire us.
+    words:
+    - [vāgdevyai, वाग्देव्यै, the goddess of speech]
+    - [viriñcipatnyai, विरिञ्चिपत्न्यै, 'the wife of Virinchi, Brahma']
+    - [vāṇī, वाणी, 'Vani, speech, a name of Saraswati']
+  - id: lakshmi
+    anchor: true
+    title: Lakshmi
+    subtitle: Later tradition
+    accent: violet
+    tags: devi
+    deva: [ॐ महादेव्यै च विद्महे, विष्णुपत्न्यै च धीमहि, तन्नो लक्ष्मीः प्रचोदयात्]
+    iast: [oṃ mahādevyai ca vidmahe, viṣṇupatnyai ca dhīmahi, tanno lakṣmīḥ pracodayāt]
+    meaning: We know the great Goddess. We meditate on the consort of Vishnu. May Lakshmi inspire us.
+    words:
+    - [mahādevyai, महादेव्यै, the great Goddess]
+    - [viṣṇupatnyai, विष्णुपत्न्यै, the wife of Vishnu]
+    note: Reciters of the <em>Sri Suktam</em> close with this mantra, printed there as <em>viṣṇupatnī ca</em> in place
+      of <em>viṣṇupatnyai ca</em>.
+  - id: durga
+    anchor: true
+    title: Durga
+    subtitle: Taittiriya Aranyaka
+    accent: violet
+    tags: devi veda
+    deva: [ॐ कात्यायनाय विद्महे, कन्यकुमारि धीमहि, तन्नो दुर्गिः प्रचोदयात्]
+    iast: [oṃ kātyāyanāya vidmahe, kanyakumāri dhīmahi, tanno durgiḥ pracodayāt]
+    meaning: We know her of Katyayana's line. We meditate on the maiden goddess. May Durga inspire us.
+    words:
+    - [kātyāyanāya, कात्यायनाय, of the line of the sage Katyayana]
+    - [kanyakumāri, कन्यकुमारि, the maiden goddess]
+    - [durgiḥ, दुर्गिः, 'Durgi, an old form of Durga']
+    note: 'The Vedic text keeps these unusual forms. A later wording in wide use is <em>girijāyai ca vidmahe, śivapriyāyai
+      ca dhīmahi, tanno durgā pracodayāt</em>: the mountain''s daughter, beloved of Shiva.'
+  - id: kali
+    anchor: true
+    title: Kali
+    subtitle: Later tradition
+    accent: violet
+    tags: devi
+    deva: [ॐ कालिकायै विद्महे, श्मशानवासिन्यै धीमहि, तन्नोऽघोरा प्रचोदयात्]
+    iast: [oṃ kālikāyai vidmahe, śmaśānavāsinyai dhīmahi, tanno'ghorā pracodayāt]
+    meaning: We know Kalika. We meditate on her who dwells in the cremation ground. May Aghora, she who is not terrible,
+      inspire us.
+    words:
+    - [kālikāyai, कालिकायै, 'Kalika, Kali']
+    - [śmaśānavāsinyai, श्मशानवासिन्यै, who dwells in the cremation ground]
+    - [tanno'ghorā, तन्नोऽघोरा, 'tannaḥ + Aghora, “not terrible”, a name of the Goddess']
+- type: verses
+  title: 🐚 Avatars of Vishnu
+  color: sky
+  grid: two
+  intro: See all ten on the <a href="dashavatara.html">Dashavatara map</a>, and the <a href="narasimha-ashtakam.html">Shodasha
+    Bahu Narasimha Ashtakam</a> for a full hymn to Narasimha.
+  cards:
+  - id: narasimha
+    anchor: true
+    title: Narasimha
+    subtitle: Taittiriya Aranyaka
+    accent: sky
+    tags: avatar veda
+    deva: [ॐ वज्रनखाय विद्महे, तीक्ष्णदंष्ट्राय धीमहि, तन्नो नारसिंहः प्रचोदयात्]
+    iast: [oṃ vajranakhāya vidmahe, tīkṣṇadaṃṣṭrāya dhīmahi, tanno nārasiṃhaḥ pracodayāt]
+    meaning: We know him whose claws are thunderbolts. We meditate on him of the sharp fangs. May Narasimha inspire us.
+    words:
+    - [vajranakhāya, वज्रनखाय, whose claws are like the thunderbolt]
+    - [tīkṣṇadaṃṣṭrāya, तीक्ष्णदंष्ट्राय, of the sharp fangs]
+    note: Taittiriya reciters sound the nasal in <em>daṃṣṭra</em> and <em>nārasiṃhaḥ</em> as “gm”, which is why some
+      books print it so.
+  - id: rama
+    anchor: true
+    title: Rama
+    subtitle: Later tradition
+    accent: sky
+    tags: avatar
+    deva: [ॐ दाशरथाय विद्महे, सीतावल्लभाय धीमहि, तन्नो रामः प्रचोदयात्]
+    iast: [oṃ dāśarathāya vidmahe, sītāvallabhāya dhīmahi, tanno rāmaḥ pracodayāt]
+    meaning: We know the son of Dasharatha. We meditate on the beloved of Sita. May Rama inspire us.
+    words:
+    - [dāśarathāya, दाशरथाय, the son of Dasharatha]
+    - [sītāvallabhāya, सीतावल्लभाय, the beloved of Sita]
+  - id: krishna
+    anchor: true
+    title: Krishna
+    subtitle: Later tradition
+    accent: sky
+    tags: avatar
+    deva: [ॐ देवकीनन्दनाय विद्महे, वासुदेवाय धीमहि, तन्नः कृष्णः प्रचोदयात्]
+    iast: [oṃ devakīnandanāya vidmahe, vāsudevāya dhīmahi, tannaḥ kṛṣṇaḥ pracodayāt]
+    meaning: We know the joy of Devaki, her son. We meditate on Vasudeva. May Krishna inspire us.
+    words:
+    - [devakīnandanāya, देवकीनन्दनाय, the son and delight of Devaki]
+    - [vāsudevāya, वासुदेवाय, the son of Vasudeva; the indwelling Lord]
+- type: verses
+  title: 🕉️ Other deities
+  color: teal
+  grid: two
+  cards:
+  - id: ganesha
+    anchor: true
+    title: Ganesha
+    subtitle: Ganapati Atharvashirsha
+    accent: teal
+    tags: other veda
+    deva: [ॐ एकदन्ताय विद्महे, वक्रतुण्डाय धीमहि, तन्नो दन्तिः प्रचोदयात्]
+    iast: [oṃ ekadantāya vidmahe, vakratuṇḍāya dhīmahi, tanno dantiḥ pracodayāt]
+    meaning: We know the one with a single tusk. We meditate on him of the curved trunk. May the tusked one inspire us.
+    words:
+    - [ekadantāya, एकदन्ताय, of the single tusk]
+    - [vakratuṇḍāya, वक्रतुण्डाय, of the curved trunk]
+    - [dantiḥ, दन्तिः, the tusked one]
+    note: The Taittiriya Aranyaka has a sister form that opens <em>tatpuruṣāya vidmahe</em>. The other two lines are
+      the same.
+  - id: murugan
+    anchor: true
+    title: Murugan
+    subtitle: Taittiriya Aranyaka
+    accent: teal
+    tags: other veda
+    deva: [ॐ तत्पुरुषाय विद्महे, महासेनाय धीमहि, तन्नः षण्मुखः प्रचोदयात्]
+    iast: [oṃ tatpuruṣāya vidmahe, mahāsenāya dhīmahi, tannaḥ ṣaṇmukhaḥ pracodayāt]
+    meaning: We know that Supreme Person. We meditate on Mahasena, lord of the great army. May the six-faced one inspire
+      us.
+    words:
+    - [tatpuruṣāya, तत्पुरुषाय, that Supreme Person]
+    - [mahāsenāya, महासेनाय, he of the great army]
+    - [ṣaṇmukhaḥ, षण्मुखः, 'the six-faced one, Shanmukha']
+    note: His six abodes are on the <a href="muruga.html">Arupadai Veedu map</a>.
+  - id: hanuman
+    anchor: true
+    title: Hanuman
+    subtitle: Later tradition
+    accent: teal
+    tags: other
+    deva: [ॐ आञ्जनेयाय विद्महे, वायुपुत्राय धीमहि, तन्नो हनूमान् प्रचोदयात्]
+    iast: [oṃ āñjaneyāya vidmahe, vāyuputrāya dhīmahi, tanno hanūmān pracodayāt]
+    meaning: We know the son of Anjana. We meditate on the son of the Wind. May Hanuman inspire us.
+    words:
+    - [āñjaneyāya, आञ्जनेयाय, the son of Anjana]
+    - [vāyuputrāya, वायुपुत्राय, 'the son of Vayu, the Wind']
+    note: Both spellings, <em>hanūmān</em> and <em>hanumān</em>, are correct.
+  - id: surya
+    anchor: true
+    title: Surya
+    subtitle: Taittiriya Aranyaka
+    accent: teal
+    tags: other veda
+    deva: [ॐ भास्कराय विद्महे, महद्द्युतिकराय धीमहि, तन्नो आदित्यः प्रचोदयात्]
+    iast: [oṃ bhāskarāya vidmahe, mahaddyutikarāya dhīmahi, tanno ādityaḥ pracodayāt]
+    meaning: We know Bhaskara, the maker of light. We meditate on him who makes the great radiance. May Aditya inspire
+      us.
+    words:
+    - [bhāskarāya, भास्कराय, the maker of light]
+    - [mahaddyutikarāya, महद्द्युतिकराय, the maker of great radiance]
+    - [ādityaḥ, आदित्यः, 'Aditya, the Sun']
+  - id: indra
+    anchor: true
+    title: Indra
+    subtitle: Later tradition
+    accent: teal
+    tags: other
+    deva: [ॐ सहस्रनेत्राय विद्महे, वज्रहस्ताय धीमहि, तन्न इन्द्रः प्रचोदयात्]
+    iast: [oṃ sahasranetrāya vidmahe, vajrahastāya dhīmahi, tanna indraḥ pracodayāt]
+    meaning: We know the thousand-eyed one. We meditate on him who holds the thunderbolt. May Indra inspire us.
+    words:
+    - [sahasranetrāya, सहस्रनेत्राय, the thousand-eyed]
+    - [vajrahastāya, वज्रहस्ताय, with the thunderbolt in his hand]
+  - id: hayagriva
+    anchor: true
+    title: Hayagriva
+    subtitle: Later tradition
+    accent: teal
+    tags: other
+    deva: [ॐ वागीश्वराय विद्महे, हयग्रीवाय धीमहि, तन्नो हंसः प्रचोदयात्]
+    iast: [oṃ vāgīśvarāya vidmahe, hayagrīvāya dhīmahi, tanno haṃsaḥ pracodayāt]
+    meaning: We know the lord of speech. We meditate on Hayagriva, the horse-necked form of Vishnu. May the Swan inspire
+      us.
+    words:
+    - [vāgīśvarāya, वागीश्वराय, the lord of speech]
+    - [hayagrīvāya, हयग्रीवाय, the horse-necked one]
+    - [haṃsaḥ, हंसः, 'the swan, a name for the Supreme']
+- type: story
+  title: Where they come from
+  paragraphs:
+  - The Savitri belongs to the third book of the Rigveda, whose seer is Vishvamitra. In the tradition a seer does not
+    write a mantra. He sees it.
+  - It is often said that the deity Gayatris are all later, from the Puranas and Agamas. That is not so. A whole group
+    of them stands in the Taittiriya Aranyaka, in the part known as the Mahanarayana Upanishad. It has Gayatris for Rudra,
+    Ganesha, Nandi, Shanmukha, Garuda, Brahman, Vishnu, Narasimha, Aditya, Agni and Durga. Eight of the sixteen deities
+    on this page are among them.
+  - The rest circulate in later ritual books and prayer collections, usually without a named seer and often in several
+    wordings. Each card says which kind it is.
+- type: books
+  items:
+  - book: sri-suktam
+    note: The hymn whose recitation closes with the Lakshmi Gayatri given here.
+  - book: ancient-hymns
+    note: More hymns read for present-day life.
+- type: sources
+  items:
+  - label: Maha Narayana Upanishad (Taittiriya Aranyaka) — Vaidika Vignanam
+    url: https://vignanam.org/samskritam/maha-narayana-upanishad.html
+  - label: Ganapati Atharva Sheersham — Vaidika Vignanam
+    url: https://vignanam.org/samskritam/ganapati-atharva-sheersham.html
+  - label: Sri Suktam — Vaidika Vignanam
+    url: https://vignanam.org/samskritam/sri-suktam.html
+  - label: Gayatri Mantra-s, a collection of deity Gayatris — Sanskrit Documents
+    url: https://sanskritdocuments.org/doc_z_misc_major_works/gaayatriimantraaH.html
+  - label: Gayatri Mantra (Rigveda 3.62.10, metre and recitation) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Gayatri_Mantra

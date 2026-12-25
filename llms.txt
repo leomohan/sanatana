@@ -34,6 +34,9 @@ Each page is one static HTML page; all of its text, tables and timelines are in 
 - [Tamil Literature — Sangam, Thirukkural and the 18 Siddhars](https://sanatanadharma.pages.dev/tamil-literature): Classical Tamil poetry mapped: the Sangam Eight Anthologies and Ten Idylls, the five landscapes, the Thirukkural and Kilkanakku works, and the 18 Siddhars.
 - [Temple Architecture — Nagara, Dravida and Vesara](https://sanatanadharma.pages.dev/temples): The three classical styles of the Hindu temple, drawn as labelled diagrams, compared part by part and mapped through fourteen landmark temples.
 - [The Festival Wheel — Hindu Festivals Through the Lunar Year](https://sanatanadharma.pages.dev/festivals): A year-round wheel of Hindu festivals set on the Panchanga: twelve lunar months, bright and dark halves and six seasons, each festival placed on its tithi.
+- [Mantras — Sanskrit Text, Transliteration & Meaning](https://sanatanadharma.pages.dev/mantras): Mantras and stotras in Devanagari and transliteration, checked against a named source, with meanings, background and word-by-word notes.
+- [The Gayatri Mantras — Savitri & Sixteen Deities](https://sanatanadharma.pages.dev/gayatri-mantras): The Savitri Gayatri of the Rigveda and the Gayatris of sixteen deities, in Devanagari and transliteration, with meanings and the source of each.
+- [Sri Shodasha Bahu Narasimha Ashtakam — Text, Meaning & Practice](https://sanatanadharma.pages.dev/narasimha-ashtakam): The hymn to sixteen-armed Narasimha by Sri Vijayindra Tirtha, in Devanagari and transliteration, with verse meanings, its story and a 21-day practice.
 
 ## Optional
 

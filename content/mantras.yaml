@@ -1,0 +1,58 @@
+# The Mantras section. To add a hymn: build its page from content/narasimha-ashtakam.yaml
+# (keep `parent: mantras.html`), then add a card here. Only this page goes in site.yaml's nav.
+page:
+  file: mantras.html
+  layout: page
+  title: Mantras — Sanskrit Text, Transliteration & Meaning
+  description: Mantras and stotras in Devanagari and transliteration, checked against a named source, with meanings, background and word-by-word notes.
+  favicon: 📿
+  palette:
+    sun: ['#f7b731', '#c98a00']
+    flame: ['#ff9f43', '#e07b1a']
+    ember: ['#ff6b6b', '#c43a3a']
+    violet: ['#c084fc', '#8b45d6']
+  primary: flame
+  gradient: [flame, ember, violet]
+  h1: Mantras
+  intro: Mantras and hymns to read, understand and recite. Each has its own page with the full Sanskrit text, transliteration, meanings and
+    the sources it was checked against.
+  footer: ['📿 A growing collection of mantras and stotras', Each page names the edition its text follows. Readings differ between traditions.]
+blocks:
+- type: cards
+  title: 📿 Read and recite
+  color: flame
+  grid: two
+  cards:
+  - id: gayatri-mantras
+    title: The Gayatri Mantras
+    corner_icon: ☀️
+    subtitle: Rigveda · Taittiriya Aranyaka · later tradition
+    accent: sun
+    tagline: May he inspire our thoughts.
+    body: The Savitri verse of the Rigveda and the Gayatris of sixteen deities, from Brahma, Vishnu and Shiva to Hanuman and Hayagriva. Each card
+      names the source of its text.
+    facts:
+    - [Deity, 'Savitri, the sun, and sixteen others']
+    - [Mantras, 17]
+    - [Metre, 'Gayatri, three lines of eight syllables']
+    - [On the page, 'Text, transliteration, word meanings and how the mantra is built']
+    chips: [{text: Read the Gayatri mantras →, style: theme-tag, href: gayatri-mantras.html}]
+  - id: narasimha-ashtakam
+    title: Sri Shodasha Bahu Narasimha Ashtakam
+    corner_icon: 🦁
+    subtitle: Sri Vijayindra Tirtha · 16th century
+    accent: flame
+    tagline: May Narasimha protect me.
+    body: The hymn to Narasimha of the sixteen arms, made of drumbeats, roars and seed syllables. The Raghavendra Matha's tradition says it
+      was composed in answer to a poisoned offering.
+    facts:
+    - [Deity, 'Narasimha, fourth of the <a href="dashavatara.html#narasimha">ten avatars</a>']
+    - [Verses, '8, with a closing verse on the fruit of recitation']
+    - [Metre, Sragdhara and Shardulavikridita]
+    - [On the page, 'Text, transliteration, word meanings, story and a 21-day practice']
+    chips: [{text: Read and recite the hymn →, style: theme-tag, href: narasimha-ashtakam.html}]
+- type: story
+  title: Mantra and stotra
+  paragraphs:
+  - A mantra is a sacred sound or formula, often short, and usually received from a teacher. A stotra is a hymn of praise that
+    anyone may read. Some hymns are both, because they carry seed syllables (bija) inside their verses.

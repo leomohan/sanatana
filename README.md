@@ -34,6 +34,12 @@ First time only: `pip install -r requirements.txt` (PyYAML and Jinja2).
 5. Run `python3 build.py`. The new page goes into `sitemap.xml` and `llms.txt` automatically.
 6. Optional: `python3 tools/og_images.py <name>` draws its link-preview image. Without one, the page uses the site image.
 
+## Adding a hymn to Mantras
+
+1. Copy `content/narasimha-ashtakam.yaml` to `content/<name>.yaml`, keep `parent: mantras.html` and replace the content. Take the text from a named edition and list it under `sources`.
+2. Add a card for it in `content/mantras.yaml`.
+3. Run `python3 build.py`. Hymn pages don't go in `nav` or `groups`; the Mantras page is their way in, and `parent` adds the back button and breadcrumb.
+
 The build stops with a plain message if something is off — a colour that isn't in the page's palette, two cards with the same `id`, or a Vedic connection pointing at a card that doesn't exist.
 
 ## Block types
@@ -59,6 +65,8 @@ Each entry under `blocks:` has a `type`:
 | `life-timeline` | Samskaras timeline, grouped by life stage |
 | `story`, `callout`, `counts`, `panel` | text boxes |
 | `books` | "Go deeper": the author's books on this map's subject, just above Sources. Each item is `{book: <id>, note: one line}`; the id, title, cover and leomohan.net link live once under `author_books` in `site.yaml`. Links land on the book's card on leomohan.net (e.g. `spiritual.html#ramayana-through-three-lenses`) |
+| `verses` | a hymn, one card per verse: `deva` and `iast` (lists of lines), `meaning`, `words` (`[iast, devanagari, gloss]`) and an optional `note`. Leave out `num` for single mantras, set `danda: 3` if the half-verse ends on line 3, and add `grid: two` to the block for side-by-side cards |
+| `recitation` | the whole hymn in one block for chanting. It is drawn from the `verses` cards, so the two can never disagree |
 | `sources` | the Sources list at the bottom |
 
 ## Shared settings

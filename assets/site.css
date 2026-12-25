@@ -706,3 +706,28 @@ body.show-native .fig figcaption .native{display:block;}
   .tm-pills::-webkit-scrollbar{display:none;}
   .home-group+.home-group{margin-top:40px;}
 }
+
+/* ---------- Mantras: verse cards and the recitation text ---------- */
+.verses{max-width:900px;}
+.verse{margin-bottom:24px;padding:28px 28px 24px;scroll-margin-top:110px;}
+.verse:hover,.recitation:hover{transform:none;}
+.verses.wide{max-width:1240px;}
+.verses.wide .verse{margin-bottom:0;}
+.card .v-deva{font-family:'Noto Serif Devanagari','Kohinoor Devanagari','Devanagari MT','Sanskrit Text','Nirmala UI','Noto Sans Devanagari',serif;
+  font-size:calc(1.3rem * var(--scale));line-height:2;opacity:1;overflow-wrap:anywhere;}
+.card .v-iast{margin-top:12px;font-style:italic;font-size:calc(1rem * var(--scale));line-height:1.8;color:var(--muted);opacity:1;overflow-wrap:anywhere;}
+.verse .key-teaching{margin-top:18px;}
+.verse .key-teaching p{font-size:calc(.97rem * var(--scale));}
+.v-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px 24px;margin-top:16px;padding-top:16px;border-top:1px dashed var(--border-strong);font-size:calc(.88rem * var(--scale));}
+.v-words dt{color:var(--accent);font-weight:600;overflow-wrap:anywhere;}
+.v-words dt i{color:var(--muted);font-weight:400;}
+.card .v-note{margin-top:16px;font-size:calc(.86rem * var(--scale));color:var(--muted);opacity:1;}
+.recitation{padding:30px 28px;}
+.recitation p+p{margin-top:22px;}
+.v-num{white-space:nowrap;}
+.card .v-head{text-align:center;font-weight:700;color:var(--accent);}
+@media (max-width:600px){
+  .verse,.recitation{padding:24px 18px 20px;}
+  .card .v-deva{font-size:calc(min(1.08rem,4.1vw) * var(--scale));line-height:1.95;overflow-wrap:break-word;}
+  .card .v-iast{font-size:calc(.86rem * var(--scale));}
+}
