@@ -4,17 +4,18 @@ page:
   file: mantras.html
   layout: page
   title: Mantras — Sanskrit Text, Transliteration & Meaning
-  description: Mantras and stotras in Devanagari and transliteration, checked against a named source, with meanings, background and word-by-word notes.
+  description: Mantras and stotras in Devanagari and transliteration, checked against a named source, with meanings, word notes and humble Tamil verse renderings.
   favicon: 📿
   palette:
     sun: ['#f7b731', '#c98a00']
     flame: ['#ff9f43', '#e07b1a']
     ember: ['#ff6b6b', '#c43a3a']
     violet: ['#c084fc', '#8b45d6']
+    sky: ['#4a9eff', '#1a6fc4']
   primary: flame
   gradient: [flame, ember, violet]
   h1: Mantras
-  intro: Mantras and hymns to read, understand and recite. Each has its own page with the full Sanskrit text, transliteration, meanings and
+  intro: Mantras and hymns to read, understand and recite. Each has its own page with the full original text, transliteration, meanings and
     the sources it was checked against.
   footer: ['📿 A growing collection of mantras and stotras', Each page names the edition its text follows. Readings differ between traditions.]
 blocks:
@@ -51,6 +52,60 @@ blocks:
     - [Metre, Sragdhara and Shardulavikridita]
     - [On the page, 'Text, transliteration, word meanings, story and a 21-day practice']
     chips: [{text: Read and recite the hymn →, style: theme-tag, href: narasimha-ashtakam.html}]
+- type: cards
+  title: 🎵 தமிழில் · In Tamil
+  color: ember
+  intro: A humble, sincere attempt to carry the meaning of these hymns into Tamil verse. These are not one-to-one translations, and they do not replace the originals. Each page opens with the Tamil verse, with the original and its meaning below.
+  grid: duo
+  cards:
+  - id: aditya-hrudayam-tamil
+    title: Aditya Hrudayam
+    corner_icon: 🌅
+    subtitle: Valmiki Ramayana · Yuddha Kanda
+    accent: sun
+    tagline: கதிரவன் நெஞ்சம் (ஆதித்ய ஹ்ருதயம்)
+    body: The hymn to the Sun that Agastya taught Rama before he faced Ravana.
+    facts:
+    - [Original, 'Sanskrit']
+    - [Verses, '31']
+    - [Tamil form, 'Viruttam, with a potri litany']
+    chips: [{text: Read it in Tamil →, style: theme-tag, href: aditya-hrudayam-tamil.html}]
+  - id: hanuman-chalisa-tamil
+    title: Hanuman Chalisa
+    corner_icon: 🙏
+    subtitle: Goswami Tulsidas
+    accent: flame
+    tagline: அனுமன் நாற்பது (ஹனுமான் சாலீஸா)
+    body: Forty verses in praise of Hanuman, with a refrain to sing after every two.
+    facts:
+    - [Original, 'Awadhi']
+    - [Verses, '40, with three dohas']
+    - [Tamil form, 'Kanda Sashti Kavacham step']
+    chips: [{text: Read it in Tamil →, style: theme-tag, href: hanuman-chalisa-tamil.html}]
+  - id: narasimha-ashtakam-tamil
+    title: Shodasha Bahu Narasimha Ashtakam
+    corner_icon: 🦁
+    subtitle: Sri Vijayindra Tirtha
+    accent: ember
+    tagline: ஈரெட்டுத் தோள் நரசிங்கன் எட்டுப் பாட்டு (ஷோடச பாஹு நரசிம்ம அஷ்டகம்)
+    body: The hymn of drumbeats and seed syllables, with its sounds kept as they are.
+    facts:
+    - [Original, 'Sanskrit']
+    - [Verses, '9']
+    - [Tamil form, 'Thiruppugazh chandam and viruttam']
+    chips: [{text: Read it in Tamil →, style: theme-tag, href: narasimha-ashtakam-tamil.html}]
+  - id: raghavendra-stotram-tamil
+    title: Sri Raghavendra Stotram
+    corner_icon: 🪔
+    subtitle: Sri Appannacharya
+    accent: sky
+    tagline: ஸ்ரீ ராகவேந்திரர் புகழ்மாலை (ஸ்ரீ ராகவேந்திர ஸ்தோத்திரம்)
+    body: A disciple's hymn to his guru, Sri Raghavendra Swami of Mantralayam.
+    facts:
+    - [Original, 'Sanskrit']
+    - [Verses, '32, with three more verses at the close']
+    - [Tamil form, 'Viruttam and Kanda Sashti Kavacham step']
+    chips: [{text: Read it in Tamil →, style: theme-tag, href: raghavendra-stotram-tamil.html}]
 - type: story
   title: Mantra and stotra
   paragraphs:

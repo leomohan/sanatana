@@ -1,0 +1,603 @@
+# Tamil verse (poem) first, then the original with its Tamil meaning (verses).
+# `src` links a stanza to its source verses; `raw: true` prints source lines without added dandas.
+page:
+  file: aditya-hrudayam-tamil.html
+  layout: page
+  parent: mantras.html
+  title: Aditya Hrudayam in Tamil — Verse & Meaning
+  description: A humble Tamil verse rendering of the Aditya Hrudayam, Agastya's hymn to the Sun in the Ramayana, with the Sanskrit text and its meaning in Tamil.
+  favicon: 🌅
+  search: Search in Tamil or the original…
+  palette:
+    sun:
+    - '#f7b731'
+    - '#c98a00'
+    flame:
+    - '#ff9f43'
+    - '#e07b1a'
+    ember:
+    - '#ff6b6b'
+    - '#c43a3a'
+  primary: sun
+  gradient:
+  - sun
+  - flame
+  - ember
+  h1: Aditya Hrudayam in Tamil
+  intro: <span lang="ta">கதிரவன் நெஞ்சம் (ஆதித்ய ஹ்ருதயம்)</span><br>The hymn to the Sun that the sage Agastya taught Rama on the battlefield.
+  footer:
+  - 🌅 A humble attempt to carry the meaning into Tamil, not a word-for-word translation.
+  - The original text is always the one to recite.
+blocks:
+- type: callout
+  cls: humble
+  text: <span lang="ta">இது ஒரு பணிவான, உளமார்ந்த முயற்சி. சுலோகங்களின் சொல்லுக்குச் சொல்லான மொழிபெயர்ப்பு அல்ல; அவற்றின் கருத்தையும் உணர்வையும் தமிழில் சொல்லும் முயற்சியே. இது மூலத்திற்கு மாற்றாகாது; ஓதுவதற்கு மூல வடிவத்தையே பின்பற்றுங்கள். குறை இருப்பின் பொறுத்தருள்க.</span><br><br>This is a humble, sincere attempt. It is <strong>not a one-to-one translation of the slokas</strong>. It tries to carry their intended meaning and feeling into Tamil verse. It does not replace the original, which remains the text to recite. If anything here falls short, please forgive it. Corrections are welcome.
+- type: story
+  title: On the battlefield
+  paragraphs:
+  - Rama stands tired and anxious before Ravana. The sage Agastya, who has come with the gods to watch the battle, gives him this hymn to the Sun. Rama recites it, his grief leaves him, and he takes up his bow. It comes from the Yuddha Kanda of Valmiki's Ramayana. Follow the story on the <a href="ramayana.html">Ramayana Journey</a>.
+- type: poem
+  title: 🎵 தமிழ்ப் பாடல் · The Tamil verse
+  color: sun
+  fold: open
+  intro: Set in <em>viruttam</em>, with a <em>pōṟṟi</em> litany for the salutations. Familiar Tamil words replace Sanskrit ones where they fit. The metre is still being refined by ear.
+  stanzas:
+  - head: காப்பு
+    lines:
+    - {t: கதிரோன் ஆதித்யன் கருணைக் கடலோனை}
+    - {t: எதிர்பகை மாய்க்கும் இதயம் — மதித்துரைத்த}
+    - {t: அகத்திய முனிமொழியைத் தமிழில் தொகுத்துரைக்க}
+    - {t: மிகுந்தருள் ஆதவனே நீ.}
+    form: நேரிசை வெண்பா
+  - head: நிலைக்களம்
+    lines:
+    - {t: 'போரிடைக் களைத்து மனக்கவ லையுடன் நிற்க,'}
+    - {t: 'பகைவன் ராவணன் எதிரினில் போருக்கு நிற்க,'}
+    - {t: விண்ணோர் புடைசூழ அமர்க்களம் காணவந்த}
+    - {t: அகத்திய முனிவன் ராமனை அணுகிமொ ழிந்தான்.}
+    src: 1–2
+    form: விருத்தம்
+    to: verse-1
+  - head: உபதேசமும் மகிமையும்
+    lines:
+    - {t: '"ராமா ராமா பெருந்தோள் வீர, கேளாய்;'}
+    - {t: பகைவரை வெல்லும் என்றுமுள் மறைபொருள் இது —}
+    - {t: 'ஆதித்ய ஹ்ருதயம் தூயது, பகைமுழு தழிக்கும்,'}
+    - {t: 'வெற்றிதந் தழியா மங்கலம், மிகுநலம் அருளும்;'}
+    - {t: 'எல்லா மங்கலத் திற்கும் மங்கலம், தீவினை'}
+    - {t: 'யாவையும் அழிக்கும், கவலைதுயர் தணிக்கும்,'}
+    - {t: வாழ்நாள் வளர்க்கும் உயர்வே — உதயச்}
+    - {t: செழுங்கதிர் ஞாயிற்றை வழிபடு நாளும்."}
+    src: 3–5
+    form: விருத்தம்
+    to: verse-3
+  - head: '"இவனே எல்லாம்"'
+    lines:
+    - {t: 'கதிர்களு டன்உ தயமாம், விண்ணோர்'}
+    - {t: 'அவுணர் தொழும்ஒளிர் பாஸ்கரனை,', i: true}
+    - {t: உலகிற் கிறையாம் ஞாயிற்றை நீ}
+    - {t: ஒருமன தோடு வழிபடுவாய்;, i: true}
+    - {t: 'எல்லா விண்ணோர் வடிவும் இவனே,'}
+    - {t: 'ஒளிர்கதி ரால்படைத் தளிப்போன்,', i: true}
+    - {t: விண்ணோர் அவுணர் உலகைப் புரக்கும்}
+    - {t: கதிரவன் இவனே அறிந்திடுவாய்., i: true}
+    - {t: அயன்மால் அரன்முரு கன்படைப் பிறையும்}
+    - {t: 'இவனே; விண்ணவர் கோன்செல்வத் தலைவன்,', i: true}
+    - {t: காலன் கூற்றுவன் திங்கள் நீர்க்கிறை என}
+    - {t: எல்லாத் தெய்வமும் இவனே ஆவான்;, i: true}
+    - {t: 'முன்னோர் வசுக்கள் சாத்யர் அசுவினியர்,'}
+    - {t: 'மருத்துக்கள் மனுஎன வடிவெடுத்(து),', i: true}
+    - {t: 'வளி அனல் உயிர்களின் உயிர்ப்பே, பருவம்'}
+    - {t: படைப்போன் ஒளிதரு பகலவனே., i: true}
+    src: 6–9
+    form: விருத்தம்
+    to: verse-6
+  - head: சூரிய நாமாவளி
+    lines:
+    - {t: 'ஆதித்யன் ஈன்றொளிர் ஞாயிறு வானன்,'}
+    - {t: 'ஊட்டுவோன் கதிர்மிகு எறிகதிரோன்,', i: true}
+    - {t: 'பொன்னிறக் கதிரோன் பொன்முளை யோனும்,'}
+    - {t: பகல்செய் பகலவன் இவனே;, i: true}
+    - {t: 'ஆயிரங் கதிருடை பசும்பரி யோனும்,'}
+    - {t: 'ஏழ்பரி எறிகதிர் மிக்கோன்,', i: true}
+    - {t: 'இருள்கலை நலந்தரு வடிவமைப் போனும்,'}
+    - {t: மார்த்தாண்டன் கதிருடை யோனே., i: true}
+    - {t: 'பொன்கரு வோன்குளிர் வெதுப்புவோன்,'}
+    - {t: 'பாஸ்கரன் ரவிதீக் கருவோன்,', i: true}
+    - {t: அதிதிதன் மைந்தன் சங்கன் குளிரை}
+    - {t: அழிப்போன் என்றுல கேத்திடுமே;, i: true}
+    - {t: விண்ணவன் இருள்பிளப் போன்மும்}
+    - {t: 'மறையும் தேர்ந்தோன், பெருமழை யோன்,', i: true}
+    - {t: 'நீருக்கு நண்பன், விந்திய வீதியில்'}
+    - {t: விரைந்திடு பாய்வோன் இவனே., i: true}
+    - {t: 'வெப்பன் ஆழியோன் கூற்றுவன் செந்தழ லோன்,'}
+    - {t: 'எல்லாம் சூடேற் றுவோன், அறிஞன்,', i: true}
+    - {t: 'எவ்வுரு வோன்பே ரொளிசெந் நிறத்தோன்,'}
+    - {t: எல்லாப் பிறப்பின் மூலம் இவனே., i: true}
+    src: 10–14
+    form: விருத்தம் (மிகுதமிழ்)
+    to: verse-10
+  - head: நமஸ்காரங்கள்
+    lines:
+    - {t: விண்மீன் கோள்தாரகைத் தலைவா போற்றி!}
+    - {t: வையம் அனைத்தையும் படைப்போய் போற்றி!}
+    - {t: ஒளிக்கெலாம் ஒளியாம் ஒளியே போற்றி!}
+    - {t: பன்னிரு வடிவாம் ஆதித்யா போற்றி போற்றி!, r: true}
+    - {t: கீழ்த்திசை உதயமலைக் கிறையே போற்றி!}
+    - {t: மேற்றிசை மறைமலைக் கிறையே போற்றி!}
+    - {t: ஒளிக்கணங் களின்தலைவா போற்றி!}
+    - {t: பகற்பொழு தினுக்கிறையே போற்றி போற்றி!, r: true}
+    - {t: வெற்றிவடி வானவனே போற்றி!}
+    - {t: வெற்றிநலம் அருள்பவனே போற்றி!}
+    - {t: பசும்பரி பூண்டவனே போற்றி!}
+    - {t: ஆயிரங் கதிரோன் ஆதித்யா போற்றி போற்றி!, r: true}
+    - {t: வெஞ்சின வீரனுக்கே போற்றி!}
+    - {t: விரைந்திடு பாய்பரியோய் போற்றி!}
+    - {t: தாமரை மலர்விப்போய் போற்றி!}
+    - {t: மார்த்தாண்ட வடிவோய் போற்றி போற்றி!, r: true}
+    src: 15–18
+    form: போற்றித் தொகை
+    to: verse-15
+  - head: நமஸ்காரங்கள் (தொடர்ச்சி)
+    lines:
+    - {t: அயன்அரன் மால்க்கும் இறையே போற்றி!}
+    - {t: ஞாயிற் றொளிசெறி வடிவே போற்றி!}
+    - {t: ஒளிர்ந்தனைத் தையும்உண் பவனே போற்றி!}
+    - {t: வெங்கண் அரன்வடி வோய்நினக் கே போற்றி போற்றி!, r: true}
+    - {t: இருள்அழிப் போய்குளிர் அழிப்போய் போற்றி!}
+    - {t: பகைவரை அழிப்போய் அளவிலி போற்றி!}
+    - {t: நன்றிகெட்டோர் அழிக்கும் இறையே போற்றி!}
+    - {t: ஒளிக்கணத் தலைவா நினக்கே போற்றி போற்றி!, r: true}
+    - {t: உருக்கிய பொன்னொளி யானாய் போற்றி!}
+    - {t: அனல்வடி வானவ னேநீ போற்றி!}
+    - {t: உலகைப் படைத்தமைப் போய்நீ போற்றி!}
+    - {t: இருளழித் தொளிர்உல குக்குச் சான்றே போற்றி போற்றி!, r: true}
+    src: 19–21
+    form: போற்றித் தொகை
+    to: verse-19
+  - head: சூரியனின் அண்டச் செயல்
+    lines:
+    - {t: 'படைப்பை அழிப்போன் இவனே, மீண்டும்'}
+    - {t: படைத்திடும் இறையும் இவனே;, i: true}
+    - {t: 'கதிரால் நீருறிஞ்(சி) வெப்பம் தந்(து),'}
+    - {t: மழையையும் பொழிவோன் இவனே;, i: true}
+    - {t: 'உயிர்உறங் கையிலும் விழித்தி ருப்போன்,'}
+    - {t: 'உயிர்களில் நிலைபெற் றுள்ளோன்,', i: true}
+    - {t: தீவேள்வி யும்அதன் பயனும்}
+    - {t: இவனே என்றுணர் நெஞ்சே., i: true}
+    - {t: 'மறையும் வேள்வியும் வேள்விப் பயனும்,'}
+    - {t: உலகில் நிகழும் செயல்யா வும்;, i: true}
+    - {t: யாவும் இந்த ரவிஇறை யேஎன}
+    - {t: அறிந்துகொள் ஐயம் இலதே., i: true}
+    src: 22–24
+    form: விருத்தம்
+    to: verse-22
+  - head: பலஶ்ருதி
+    lines:
+    - {t: 'இடர்துயர் காட்டச் சம்பய மெதிலும்,'}
+    - {t: இவனைப் புகழ்ந்திடும் மனிதன் எவனும், i: true}
+    - {t: துவளா(து) உய்வான் ராகவ; விண்ணோர்க்}
+    - {t: கிறையை உலகிற் கரசனை, i: true}
+    - {t: ஒருமன தோடு வழிபடு; மும்முறை}
+    - {t: இதைஓ தியிடப் போர்வெற்றி உனதே., i: true}
+    src: 25–26
+    form: விருத்தம்
+    to: verse-25
+  - head: போர் மீள்தலும் நிறைவும்
+    lines:
+    - {t: '"இக்கண மேபெருந் தோளாய் ராவணனை'}
+    - {t: 'நீஅழிப் பாய்"என் றுரைத்(து),', i: true}
+    - {t: வந்தவழி யேமுனி அகத்தியன் மீண்டான்;}
+    - {t: இதைக்கேட்ட பேரொளி ராகவன், i: true}
+    - {t: 'துயர்நீங்கி மகிழ்ந்துகூர்ந் தமனதில் தாங்கி,'}
+    - {t: கதிரவனை நோக்கிஓ தியே, i: true}
+    - {t: 'பேருவகை அடைந்(து),மும் முறைநீ ருண்(டு),'}
+    - {t: தூயனாய் வில்லைஎ டுத்தனன்., i: true}
+    - {t: ராவணனைக் கண்டு மகிழ்மன தோடு}
+    - {t: போருக்(கு) வந்தான்; அவனை அழிக்கத், i: true}
+    - {t: தன்முழு முயற்சி யையும்திண் ணமுறச்}
+    - {t: செலுத்தினன் ரகுகுல வீரன்;, i: true}
+    - {t: 'அப்போ(து) கதிரவன் ராமனை நோக்கி,'}
+    - {t: 'மகிழ்மன தோடு களிப்புற்(று),', i: true}
+    - {t: இரவுலா வரும்அவு ணரரசன் அழிவை}
+    - {t: 'அறிந்(து),விண் ணவர்நடு நின்று —', i: true}
+    - {t: '"விரைக!" எனும்சொல் மொழிந்தனன் அன்றே.'}
+    src: 27–31
+    form: விருத்தம்
+    to: verse-27
+- type: verses
+  title: 📜 மூலமும் பொருளும் · The original and its meaning
+  color: flame
+  fold: closed
+  grid: duo
+  meaning_label: பொருள்
+  meaning_lang: ta
+  intro: Open this part to see each verse of the original with its meaning in plain Tamil. All 31 verses were checked against the Vaidika Vignanam edition. Known variant readings exist, such as <em>rucaye</em> and <em>ravaye</em> in verse 21.
+  cards:
+  - id: verse-1
+    anchor: false
+    title: செய்யுள் 1
+    accent: sun
+    raw: true
+    deva:
+    - ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम्
+    - रावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम्
+    iast:
+    - tato yuddhapariśrāntaṃ samare cintayā sthitam
+    - rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam
+    meaning: போரில் களைத்து, கவலையுடன் நின்ற ராமனை; எதிரில் போருக்கு வந்து நின்ற ராவணனையும் கண்ட அவ்வேளையில் —
+    heading: நிலைக்களம் — The battlefield frame
+  - id: verse-2
+    anchor: false
+    title: செய்யுள் 2
+    accent: sun
+    raw: true
+    deva:
+    - दैवतैश्च समागम्य द्रष्टुमभ्यागतो रणम्
+    - उपागम्याब्रवीद्रामं अगस्त्यो भगवानृषिः
+    iast:
+    - daivataiś ca samāgamya draṣṭum abhyāgato raṇam
+    - upāgamyābravīd rāmaṃ agastyo bhagavān ṛṣiḥ
+    meaning: 'போரைக் காணத் தேவர்களுடன் வந்திருந்த பகவான் அகஸ்திய முனிவர், ராமனை அணுகிக் கூறினார்:'
+  - id: verse-3
+    anchor: false
+    title: செய்யுள் 3
+    accent: sun
+    raw: true
+    deva:
+    - राम राम महाबाहो शृणु गुह्यं सनातनम्
+    - येन सर्वानरीन्वत्स समरे विजयिष्यसि
+    iast:
+    - rāma rāma mahābāho śṛṇu guhyaṃ sanātanam
+    - yena sarvān arīn vatsa samare vijayiṣyasi
+    meaning: '"ராமா, ராமா, பெருந்தோள் வீரா! எந்த ரகசியத்தால் போரில் எல்லாப் பகைவரையும் வெல்வாயோ, அந்த சநாதன (என்றுமுள்ள) ரகசியத்தைக் கேள், மகனே.'
+    heading: அகஸ்தியரின் உபதேசமும் மகிமையும்
+  - id: verse-4
+    anchor: false
+    title: செய்யுள் 4
+    accent: sun
+    raw: true
+    deva:
+    - आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम्
+    - जयावहं जपेन्नित्यं अक्षय्यं परमं शिवम्
+    iast:
+    - ādityahṛdayaṃ puṇyaṃ sarvaśatruvināśanam
+    - jayāvahaṃ japennityaṃ akṣayyaṃ paramaṃ śivam
+    meaning: ஆதித்ய ஹ்ருதயம் எனும் இப்புண்ணிய ஸ்தோத்திரம் எல்லாப் பகைவரையும் அழிப்பது; வெற்றியைத் தருவது; நாள்தோறும் ஜபிக்கத் தக்கது; அழிவற்றது; மேலான மங்கலம் தருவது.
+  - id: verse-5
+    anchor: false
+    title: செய்யுள் 5
+    accent: sun
+    raw: true
+    deva:
+    - सर्वमङ्गलमाङ्गल्यं सर्वपापप्रणाशनम्
+    - चिन्ताशोकप्रशमनं आयुर्वर्धनमुत्तमम्
+    iast:
+    - sarvamaṅgalamāṅgalyaṃ sarvapāpapraṇāśanam
+    - cintāśokapraśamanaṃ āyurvardhanam uttamam
+    meaning: எல்லா மங்கலங்களுக்கும் மங்கலமானது; எல்லாப் பாவங்களையும் அழிப்பது; கவலையையும் துயரத்தையும் தணிப்பது; ஆயுளை வளர்க்கும் உத்தமமானது.
+  - id: verse-6
+    anchor: false
+    title: செய்யுள் 6
+    accent: sun
+    raw: true
+    deva:
+    - रश्मिमन्तं समुद्यन्तं देवासुरनमस्कृतम्
+    - पूजयस्व विवस्वन्तं भास्करं भुवनेश्वरम्
+    iast:
+    - raśmimantaṃ samudyantaṃ devāsuranamaskṛtam
+    - pūjayasva vivasvantaṃ bhāskaraṃ bhuvaneśvaram
+    meaning: கிரணங்களுடன் உதயமாகும், தேவர்–அசுரர் இருவராலும் வணங்கப்படும், ஒளிவீசும், உலகிற்கு ஈசனாம் விவஸ்வானை (சூரியனை) வழிபடு.
+    heading: சூரியனை வழிபடு — அவரே எல்லாத் தெய்வமும்
+  - id: verse-7
+    anchor: false
+    title: செய்யுள் 7
+    accent: sun
+    raw: true
+    deva:
+    - सर्वदेवात्मको ह्येष तेजस्वी रश्मिभावनः
+    - एष देवासुरगणान्लोकान्पाति गभस्तिभिः
+    iast:
+    - sarvadevātmako hyeṣa tejasvī raśmibhāvanaḥ
+    - eṣa devāsuragaṇān lokān pāti gabhastibhiḥ
+    meaning: இவரே எல்லா தேவர்களின் வடிவானவர்; ஒளிமிக்கவர்; தம் கிரணங்களால் படைத்தளிப்பவர்; தன் கதிர்களால் தேவ–அசுர கணங்களையும் உலகங்களையும் காப்பவர்.
+  - id: verse-8
+    anchor: false
+    title: செய்யுள் 8
+    accent: sun
+    raw: true
+    deva:
+    - एष ब्रह्मा च विष्णुश्च शिवः स्कन्दः प्रजापतिः
+    - महेन्द्रो धनदः कालो यमः सोमो ह्यपां पतिः
+    iast:
+    - eṣa brahmā ca viṣṇuśca śivaḥ skandaḥ prajāpatiḥ
+    - mahendro dhanadaḥ kālo yamaḥ somo hyapāṃ patiḥ
+    meaning: இவரே பிரம்மன், விஷ்ணு, சிவன், ஸ்கந்தன், பிரஜாபதி; மகேந்திரன், குபேரன், காலன், யமன், சந்திரன், நீருக்கதிபதியாம் வருணன் — யாவும் இவரே.
+  - id: verse-9
+    anchor: false
+    title: செய்யுள் 9
+    accent: sun
+    raw: true
+    deva:
+    - पितरो वसवः साध्या ह्यश्विनौ मरुतो मनुः
+    - वायुर्वह्निः प्रजाप्राण ऋतुकर्ता प्रभाकरः
+    iast:
+    - pitaro vasavaḥ sādhyā hyaśvinau maruto manuḥ
+    - vāyurvahniḥ prajāprāṇa ṛtukartā prabhākaraḥ
+    meaning: பித்ருக்கள், வசுக்கள், சாத்யர்கள், அசுவினி தேவர்கள், மருத்துக்கள், மனு; வாயு, அக்னி, உயிர்களின் பிராணன், பருவங்களை உண்டாக்குபவர், ஒளியைத் தருபவர் — யாவும் இவரே.
+  - id: verse-10
+    anchor: false
+    title: செய்யுள் 10
+    accent: sun
+    raw: true
+    deva:
+    - आदित्यः सविता सूर्यः खगः पूषा गभस्तिमान्
+    - सुवर्णसदृशो भानुः हिरण्यरेता दिवाकरः
+    iast:
+    - ādityaḥ savitā sūryaḥ khagaḥ pūṣā gabhastimān
+    - suvarṇasadṛśo bhānuḥ hiraṇyaretā divākaraḥ
+    meaning: ஆதித்யன், சவிதா, சூரியன், வானில் செல்பவன், பூஷா, கதிர்மிக்கவன்; பொன்னிற ஒளியன், ஹிரண்யரேதஸ், பகலை உண்டாக்கும் திவாகரன் —
+  - id: verse-11
+    anchor: false
+    title: செய்யுள் 11
+    accent: sun
+    raw: true
+    deva:
+    - हरिदश्वः सहस्रार्चिः सप्तसप्तिर्मरीचिमान्
+    - तिमिरोन्मथनः शम्भुस्त्वष्टा मार्ताण्डकोऽंशुमान्
+    iast:
+    - haridaśvaḥ sahasrārciḥ saptasaptirmarīcimān
+    - timironmathanaḥ śambhus tvaṣṭā mārtāṇḍako'ṃśumān
+    meaning: பசுங்குதிரைகளை உடையவன், ஆயிரம் கதிர்களன், ஏழு பரிகளன், மரீசிகளன்; இருளைக் கலைப்பவன், ஷம்பு, த்வஷ்டா, மார்த்தாண்டன், அம்சுமான் —
+  - id: verse-12
+    anchor: false
+    title: செய்யுள் 12
+    accent: sun
+    raw: true
+    deva:
+    - हिरण्यगर्भः शिशिरस्तपनो भास्करो रविः
+    - अग्निगर्भोऽदितेः पुत्रः शङ्खः शिशिरनाशनः
+    iast:
+    - hiraṇyagarbhaḥ śiśiras tapano bhāskaro raviḥ
+    - agnigarbho'diteḥ putraḥ śaṅkhaḥ śiśiranāśanaḥ
+    meaning: ஹிரண்யகர்ப்பன், குளிர்தருபவன், வெப்பம் தருபவன், பாஸ்கரன், ரவி; அக்னியைத் தன்னுள் கொண்டவன், அதிதியின் மகன், சங்கன், பனியை அழிப்பவன் —
+  - id: verse-13
+    anchor: false
+    title: செய்யுள் 13
+    accent: sun
+    raw: true
+    deva:
+    - व्योमनाथस्तमोभेदी ऋग्यजुस्सामपारगः
+    - घनवृष्टिरपां मित्रो विन्ध्यवीथीप्लवङ्गमः
+    iast:
+    - vyomanāthas tamobhedī ṛgyajussāmapāragaḥ
+    - ghanavṛṣṭirapāṃ mitro vindhyavīthīplavaṅgamaḥ
+    meaning: வானத்தின் தலைவன், இருளைப் பிளப்பவன், ரிக்–யஜுர்–சாம வேதங்களில் வல்லவன்; பெருமழை பொழிபவன், நீருக்கு நண்பன், விந்திய வீதியில் விரைந்து செல்பவன் —
+  - id: verse-14
+    anchor: false
+    title: செய்யுள் 14
+    accent: sun
+    raw: true
+    deva:
+    - आतपी मण्डली मृत्युः पिङ्गलः सर्वतापनः
+    - कविर्विश्वो महातेजाः रक्तः सर्वभवोद्भवः
+    iast:
+    - ātapī maṇḍalī mṛtyuḥ piṅgalaḥ sarvatāpanaḥ
+    - kavirviśvo mahātejāḥ raktaḥ sarvabhavodbhavaḥ
+    meaning: வெப்பம் தருபவன், மண்டல வடிவினன், (தீயோர்க்கு) மரணமானவன், பிங்கல நிறத்தன், அனைத்தையும் சூடேற்றுபவன்; ஞானி, விசுவரூபன், பேரொளியன், செந்நிறத்தன், எல்லாப் பிறப்பிற்கும் மூலகாரணன் —
+  - id: verse-15
+    anchor: false
+    title: செய்யுள் 15
+    accent: sun
+    raw: true
+    deva:
+    - नक्षत्रग्रहताराणामधिपो विश्वभावनः
+    - तेजसामपि तेजस्वी द्वादशात्मन्नमोऽस्तु ते
+    iast:
+    - nakṣatragrahatārāṇām adhipo viśvabhāvanaḥ
+    - tejasām api tejasvī dvādaśātman namo'stu te
+    meaning: நட்சத்திரம், கிரகம், தாரகைகளின் அதிபதி; உலகைப் படைத்துக் காப்பவன்; ஒளிகளுக்கெல்லாம் ஒளியானவன்; பன்னிரு வடிவினனே, உனக்கு வணக்கம்.
+    heading: நமஸ்காரங்கள் — The salutations
+  - id: verse-16
+    anchor: false
+    title: செய்யுள் 16
+    accent: sun
+    raw: true
+    deva:
+    - नमः पूर्वाय गिरये पश्चिमायाद्रये नमः
+    - ज्योतिर्गणानां पतये दिनाधिपतये नमः
+    iast:
+    - namaḥ pūrvāya giraye paścimāyādraye namaḥ
+    - jyotirgaṇānāṃ pataye dinādhipataye namaḥ
+    meaning: கீழ்திசை உதயமலைக்கு வணக்கம்; மேற்கு அஸ்தமனமலைக்கு வணக்கம்; ஒளிக்கூட்டங்களின் தலைவனுக்கு வணக்கம்; பகலின் அதிபதிக்கு வணக்கம்.
+  - id: verse-17
+    anchor: false
+    title: செய்யுள் 17
+    accent: sun
+    raw: true
+    deva:
+    - जयाय जयभद्राय हर्यश्वाय नमो नमः
+    - नमो नमः सहस्रांशो आदित्याय नमो नमः
+    iast:
+    - jayāya jayabhadrāya haryaśvāya namo namaḥ
+    - namo namaḥ sahasrāṃśo ādityāya namo namaḥ
+    meaning: வெற்றி வடிவினனுக்கு, வெற்றி–நலம் அருள்வோனுக்கு, பசும்பரி உடையோனுக்கு வணக்கம் வணக்கம்; ஆயிரம் கதிர்களனே, ஆதித்யனே, உனக்கு மீண்டும் மீண்டும் வணக்கம்.
+  - id: verse-18
+    anchor: false
+    title: செய்யுள் 18
+    accent: sun
+    raw: true
+    deva:
+    - नम उग्राय वीराय सारङ्गाय नमो नमः
+    - नमः पद्मप्रबोधाय मार्ताण्डाय नमो नमः
+    iast:
+    - nama ugrāya vīrāya sāraṅgāya namo namaḥ
+    - namaḥ padmaprabodhāya mārtāṇḍāya namo namaḥ
+    meaning: உக்கிரமானவனுக்கு, வீரனுக்கு, விரைந்து செல்வோனுக்கு வணக்கம் வணக்கம்; தாமரையை மலர்விப்பவனுக்கு, மார்த்தாண்டனுக்கு வணக்கம் வணக்கம்.
+  - id: verse-19
+    anchor: false
+    title: செய்யுள் 19
+    accent: sun
+    raw: true
+    deva:
+    - ब्रह्मेशानाच्युतेशाय सूर्यायादित्यवर्चसे
+    - भास्वते सर्वभक्षाय रौद्राय वपुषे नमः
+    iast:
+    - brahmeśānācyuteśāya sūryāyādityavarcase
+    - bhāsvate sarvabhakṣāya raudrāya vapuṣe namaḥ
+    meaning: பிரம்மன்–ஈசன்–அச்யுதன் ஆகியோர்க்கும் ஈசனானவனுக்கு, சூரியனுக்கு, ஆதித்ய ஒளியனுக்கு; ஒளிர்பவன், (இறுதியில்) அனைத்தையும் விழுங்குபவன், ருத்திர வடிவினன் — அத்திருமேனிக்கு வணக்கம்.
+  - id: verse-20
+    anchor: false
+    title: செய்யுள் 20
+    accent: sun
+    raw: true
+    deva:
+    - तमोघ्नाय हिमघ्नाय शत्रुघ्नायामितात्मने
+    - कृतघ्नघ्नाय देवाय ज्योतिषां पतये नमः
+    iast:
+    - tamoghnāya himaghnāya śatrughnāyāmitātmane
+    - kṛtaghnaghnāya devāya jyotiṣāṃ pataye namaḥ
+    meaning: இருளை அழிப்பவனுக்கு, குளிரை அழிப்பவனுக்கு, பகைவரை அழிப்பவனுக்கு, அளவற்ற ஆன்மாவினனுக்கு; நன்றிகெட்டோரை அழிப்பவனுக்கு, தேவனுக்கு, ஒளிகளின் தலைவனுக்கு வணக்கம்.
+  - id: verse-21
+    anchor: false
+    title: செய்யுள் 21
+    accent: sun
+    raw: true
+    deva:
+    - तप्तचामीकराभाय वह्नये विश्वकर्मणे
+    - नमस्तमोऽभिनिघ्नाय रुचये लोकसाक्षिणे
+    iast:
+    - taptacāmīkarābhāya vahnaye viśvakarmaṇe
+    - namas tamo'bhinighnāya rucaye lokasākṣiṇe
+    meaning: உருக்கிய பொன்னின் ஒளிபோன்றவனுக்கு, அக்னி வடிவினனுக்கு, விசுவகர்மனுக்கு; இருளை முற்றிலும் அழிப்பவனுக்கு, ஒளிமயமானவனுக்கு, உலகிற்குச் சாட்சியானவனுக்கு வணக்கம்.
+  - id: verse-22
+    anchor: false
+    title: செய்யுள் 22
+    accent: sun
+    raw: true
+    deva:
+    - नाशयत्येष वै भूतं तदेव सृजति प्रभुः
+    - पायत्येष तपत्येष वर्षत्येष गभस्तिभिः
+    iast:
+    - nāśayaty eṣa vai bhūtaṃ tad eva sṛjati prabhuḥ
+    - pāyaty eṣa tapaty eṣa varṣaty eṣa gabhastibhiḥ
+    meaning: இப்பிரபு படைப்புகளை அழிக்கிறார்; அவற்றை மீண்டும் படைக்கிறார்; தன் கதிர்களால் இவரே (நீரை) உறிஞ்சுகிறார், வெப்பம் தருகிறார், மழை பொழிகிறார்.
+    heading: சூரியனின் அண்டச் செயல்பாடு
+  - id: verse-23
+    anchor: false
+    title: செய்யுள் 23
+    accent: sun
+    raw: true
+    deva:
+    - एष सुप्तेषु जागर्ति भूतेषु परिनिष्ठितः
+    - एष एवाग्निहोत्रं च फलं चैवाग्निहोत्रिणाम्
+    iast:
+    - eṣa supteṣu jāgarti bhūteṣu pariniṣṭhitaḥ
+    - eṣa evāgnihotraṃ ca phalaṃ caivāgnihotriṇām
+    meaning: உயிர்கள் உறங்கும்போதும் இவர் விழித்திருக்கிறார்; எல்லா உயிர்களிலும் நிலைபெற்றிருக்கிறார்; இவரே அக்னிஹோத்திரமும், அதைச் செய்வோரின் பயனும் ஆவார்.
+  - id: verse-24
+    anchor: false
+    title: செய்யுள் 24
+    accent: sun
+    raw: true
+    deva:
+    - वेदाश्च क्रतवश्चैव क्रतूनां फलमेव च
+    - यानि कृत्यानि लोकेषु सर्व एष रविः प्रभुः
+    iast:
+    - vedāś ca kratavaś caiva kratūnāṃ phalam eva ca
+    - yāni kṛtyāni lokeṣu sarva eṣa raviḥ prabhuḥ
+    meaning: வேதங்களும், யாகங்களும், யாகங்களின் பயனும்; உலகில் நடக்கும் எல்லாச் செயல்களும் — அனைத்தும் இந்த ரவி பிரபுவே.
+  - id: verse-25
+    anchor: false
+    title: செய்யுள் 25
+    accent: sun
+    raw: true
+    deva:
+    - एनमापत्सु कृच्छ्रेषु कान्तारेषु भयेषु च
+    - कीर्तयन्पुरुषः कश्चिन्नावसीदति राघव
+    iast:
+    - enam āpatsu kṛcchreṣu kāntāreṣu bhayeṣu ca
+    - kīrtayan puruṣaḥ kaścin nāvasīdati rāghava
+    meaning: ராகவா! இடர்களிலும், துன்பங்களிலும், காடுகளிலும், அச்சங்களிலும் — இவரைப் புகழ்ந்து போற்றும் எந்த மனிதனும் துவளமாட்டான்.
+    heading: பலஶ்ருதி — The fruit of recitation
+  - id: verse-26
+    anchor: false
+    title: செய்யுள் 26
+    accent: sun
+    raw: true
+    deva:
+    - पूजयस्वैनमेकाग्रो देवदेवं जगत्पतिम्
+    - एतत्त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यसि
+    iast:
+    - pūjayasvainam ekāgro devadevaṃ jagatpatim
+    - etat triguṇitaṃ japtvā yuddheṣu vijayiṣyasi
+    meaning: தேவர்க்குத் தேவனாம், உலகிற்குத் தலைவனாம் இவரை ஒருமனத்துடன் வழிபடு; இதை மும்முறை ஜபித்தால் போர்களில் வெற்றி பெறுவாய்.
+  - id: verse-27
+    anchor: false
+    title: செய்யுள் 27
+    accent: sun
+    raw: true
+    deva:
+    - अस्मिन्क्षणे महाबाहो रावणं त्वं वधिष्यसि
+    - एवमुक्त्वा तदागस्त्यो जगाम च यथागतम्
+    iast:
+    - asmin kṣaṇe mahābāho rāvaṇaṃ tvaṃ vadhiṣyasi
+    - evam uktvā tadāgastyo jagāma ca yathāgatam
+    meaning: '''பெருந்தோள் வீரா! இக்கணமே நீ ராவணனைக் கொல்வாய்'' — எனக் கூறி, அகஸ்தியர் வந்த வழியே திரும்பிச் சென்றார்.'
+    heading: நிறைவு — The battle rejoined
+  - id: verse-28
+    anchor: false
+    title: செய்யுள் 28
+    accent: sun
+    raw: true
+    deva:
+    - एतच्छ्रुत्वा महातेजा नष्टशोकोऽभवत्तदा
+    - धारयामास सुप्रीतो राघवः प्रयतात्मवान्
+    iast:
+    - etac chrutvā mahātejā naṣṭaśoko'bhavat tadā
+    - dhārayāmāsa suprīto rāghavaḥ prayatātmavān
+    meaning: இதைக் கேட்ட பேரொளி மிக்க ராகவன், அப்போது துயர் நீங்கப் பெற்றான்; மிக மகிழ்ந்து, கூர்ந்த கவனத்துடன் இதை இதயத்தில் தாங்கினான்.
+  - id: verse-29
+    anchor: false
+    title: செய்யுள் 29
+    accent: sun
+    raw: true
+    deva:
+    - आदित्यं प्रेक्ष्य जप्त्वा तु परं हर्षमवाप्तवान्
+    - त्रिराचम्य शुचिर्भूत्वा धनुरादाय वीर्यवान्
+    iast:
+    - ādityaṃ prekṣya japtvā tu paraṃ harṣam avāptavān
+    - trirācamya śucir bhūtvā dhanurādāya vīryavān
+    meaning: சூரியனை நோக்கி இதை ஜபித்து மிகுந்த மகிழ்ச்சி அடைந்தான்; மும்முறை ஆசமனம் செய்து தூய்மையடைந்து, வீரமிக்க அவன் வில்லை எடுத்தான்.
+  - id: verse-30
+    anchor: false
+    title: செய்யுள் 30
+    accent: sun
+    raw: true
+    deva:
+    - रावणं प्रेक्ष्य हृष्टात्मा युद्धाय समुपागमत्
+    - सर्वयत्नेन महता वधे तस्य धृतोऽभवत्
+    iast:
+    - rāvaṇaṃ prekṣya hṛṣṭātmā yuddhāya samupāgamat
+    - sarvayatnena mahatā vadhe tasya dhṛto'bhavat
+    meaning: ராவணனைக் கண்டு மகிழ்ந்த மனத்துடன் போருக்கு வந்தான்; அவனை அழிப்பதில் தன் பேர்முயற்சி அனைத்தையும் திடமாகச் செலுத்தினான்.
+  - id: verse-31
+    anchor: false
+    title: செய்யுள் 31
+    accent: sun
+    raw: true
+    deva:
+    - अथ रविरवदन्निरीक्ष्य रामं मुदितमनाः परमं प्रहृष्यमाणः
+    - निशिचरपतिसङ्क्षयं विदित्वा सुरगणमध्यगतो वचस्त्वरेति
+    iast:
+    - atha raviravadan nirīkṣya rāmaṃ muditamanāḥ paramaṃ prahṛṣyamāṇaḥ
+    - niśicarapatisaṅkṣayaṃ viditvā suragaṇamadhyagato vacas tvareti
+    meaning: அப்போது சூரியன், ராமனை நோக்கி மிக மகிழ்ந்த மனத்துடன், களிப்புற்று; இரவுலாவரும் ராக்ஷச அரசன் (ராவணன்) அழிவு நெருங்கியதை அறிந்து, தேவர் கூட்டத்தின் நடுவே நின்று, "விரைவாய்!" எனும் சொல்லைக் கூறினான்.
+- type: books
+  items:
+  - book: ramayana-three-lenses
+    note: The epic this hymn belongs to, told by Valmiki, Kamban and Tulsidas.
+- type: sources
+  items:
+  - label: Aditya Hrudayam — Vaidika Vignanam
+    url: https://vignanam.org/samskritam/aditya-hrudayam.html

@@ -65,7 +65,8 @@ Each entry under `blocks:` has a `type`:
 | `life-timeline` | Samskaras timeline, grouped by life stage |
 | `story`, `callout`, `counts`, `panel` | text boxes |
 | `books` | "Go deeper": the author's books on this map's subject, just above Sources. Each item is `{book: <id>, note: one line}`; the id, title, cover and leomohan.net link live once under `author_books` in `site.yaml`. Links land on the book's card on leomohan.net (e.g. `spiritual.html#ramayana-through-three-lenses`) |
-| `verses` | a hymn, one card per verse: `deva` and `iast` (lists of lines), `meaning`, `words` (`[iast, devanagari, gloss]`) and an optional `note`. Leave out `num` for single mantras, set `danda: 3` if the half-verse ends on line 3, and add `grid: two` to the block for side-by-side cards |
+| `verses` | a hymn, one card per verse: `deva` and `iast` (lists of lines), `meaning`, `words` (`[iast, devanagari, gloss]`) and an optional `note`. Leave out `num` for single mantras, set `danda: 3` if the half-verse ends on line 3, and add `grid: two` to the block for side-by-side cards. `fold: open` or `fold: closed` makes a `verses` or `poem` block collapsible |
+| `poem` | a verse rendering in another language: `stanzas`, each with `head`, optional `sub`, `form`, `src` and `to` (id of the source verse), and `lines` (`t` text, `i` indented, `r` refrain) |
 | `recitation` | the whole hymn in one block for chanting. It is drawn from the `verses` cards, so the two can never disagree |
 | `sources` | the Sources list at the bottom |
 

@@ -65,6 +65,8 @@ blocks:
 - type: callout
   text: 'Before you chant: this is a hymn of seed syllables, and the matha speaks of an <strong>eligible</strong> person
     reciting it with a clean body and mind. Learn the sounds from an elder, a teacher or a good recording first.'
+- type: callout
+  text: '<span lang="ta">தமிழில் படிக்க</span>: a humble <a href="narasimha-ashtakam-tamil.html">Tamil verse rendering of this hymn</a>.'
 - type: filters
 - type: journey
   style: numbers

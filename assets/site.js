@@ -306,6 +306,20 @@
     window.addEventListener('resize', fit); window.addEventListener('load', fit); fit();
   }
 
+  /* ---------- Collapsible sections: open them for a link inside, or while searching ---------- */
+  function initFold(){
+    if(!$('.fold')) return;
+    function reveal(id){
+      var t = id && document.getElementById(id), d = t && t.closest('.fold');
+      if(!d) return;
+      d.open = true; setTimeout(function(){ t.scrollIntoView(); }, 0);
+      t.classList.add('flash'); setTimeout(function(){ t.classList.remove('flash'); }, 1600);
+    }
+    $$('a[href^="#"]').forEach(function(a){ a.addEventListener('click', function(){ reveal(a.getAttribute('href').slice(1)); }); });
+    onFilter.push(function(F, q){ if(q) $$('.fold').forEach(function(d){ d.open = true; }); });
+    reveal(decodeURIComponent(location.hash.slice(1)));
+  }
+
   /* ---------- BOOT — each feature isolated so one failure can't blank the page ---------- */
   safe('theme', initTheme);
   safe('size', initSize);
@@ -313,6 +327,7 @@
   safe('map', initMap);
   safe('geo map', initGeoMap);
   safe('filters', initFilters);
+  safe('fold', initFold);
   safe('veda', initVeda);
   safe('toolbar', initFit);
 })();

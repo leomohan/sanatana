@@ -180,7 +180,7 @@ blocks:
 - type: verses
   title: 🌺 Devi
   color: violet
-  grid: pair
+  grid: duo
   cards:
   - id: saraswati
     anchor: true

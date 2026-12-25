@@ -136,6 +136,7 @@ section{margin:50px auto;max-width:1240px;}
 .grid.v2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
 .grid.v3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
 .grid.v4{grid-template-columns:repeat(auto-fit,minmax(225px,1fr));}
+.grid.duo{grid-template-columns:repeat(2,minmax(0,1fr));}
 .grid.two{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));}
 .grid.pair{grid-template-columns:repeat(2,minmax(0,1fr));}
 
@@ -537,7 +538,7 @@ body.show-native .ft-node .native{display:block;}
   .lifespans{padding-right:16px;}
   .ls-axis span:nth-child(even){display:none;}
   .mela-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
-  .grid.pair{grid-template-columns:1fr;}
+  .grid.pair,.grid.duo{grid-template-columns:1fr;}
   .mela-corner,.mela-head{display:none;}
   .mela-chakra{grid-column:1 / -1;flex-direction:row;gap:10px;align-items:baseline;}
   .ft-node{width:140px;}
@@ -730,4 +731,35 @@ body.show-native .fig figcaption .native{display:block;}
   .verse,.recitation{padding:24px 18px 20px;}
   .card .v-deva{font-size:calc(min(1.08rem,4.1vw) * var(--scale));line-height:1.95;overflow-wrap:break-word;}
   .card .v-iast{font-size:calc(.86rem * var(--scale));}
+}
+
+/* ---------- Tamil renderings: collapsible sections and the poem ---------- */
+.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;margin-bottom:18px;padding:14px 18px;border-radius:14px;background:var(--card);border:1px solid var(--border-strong);}
+.fold>summary::-webkit-details-marker{display:none;}
+.fold>summary::after{content:"+";font-size:1.5rem;font-weight:700;line-height:1;color:var(--primary);flex-shrink:0;}
+.fold[open]>summary::after{content:"−";}
+.fold>summary:hover{border-color:var(--primary);}
+.fold>summary:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+.fold>summary .section-title{margin:0;flex:1;}
+.fold>summary .section-title::after{display:none;}
+.callout.humble{padding:18px 22px;text-align:left;font-size:calc(.95rem * var(--scale));line-height:1.75;}
+.v-group{grid-column:1/-1;font-size:1.05rem;color:var(--primary);margin:14px 0 2px;}
+.poem{padding:30px 32px;}
+.poem:hover{transform:none;}
+.stanza+.stanza{margin-top:26px;padding-top:24px;border-top:1px dashed var(--border-strong);}
+.stanza.hidden{display:none;}
+.st-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:10px;font-size:.82rem;color:var(--muted);}
+.st-head b{color:var(--accent);font-size:.92rem;}
+.st-head i{font-style:normal;padding:1px 9px;border-radius:20px;background:var(--chip-bg);border:1px solid var(--chip-border);font-size:.74rem;}
+.st-head a{margin-left:auto;color:var(--muted);font-size:.78rem;}
+.st-head a:hover{color:var(--accent);}
+.card.poem p{font-size:calc(1.12rem * var(--scale));line-height:1.95;opacity:1;margin:0;}
+.pl{display:block;padding-left:1.4em;text-indent:-1.4em;}
+.pl.in{padding-left:3.4em;}
+.pl.refrain{font-weight:700;color:var(--accent);padding-left:3.4em;}
+@media (max-width:600px){
+  .poem{padding:24px 18px;}
+  .card.poem p{font-size:calc(1rem * var(--scale));}
+  .pl.in,.pl.refrain{padding-left:2.4em;}
+  .st-head a{margin-left:0;}
 }

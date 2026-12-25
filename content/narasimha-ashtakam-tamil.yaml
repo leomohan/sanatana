@@ -1,0 +1,339 @@
+# Tamil verse (poem) first, then the original with its Tamil meaning (verses).
+# `src` links a stanza to its source verses; `raw: true` prints source lines without added dandas.
+page:
+  file: narasimha-ashtakam-tamil.html
+  layout: page
+  parent: mantras.html
+  title: Shodasha Bahu Narasimha Ashtakam in Tamil — Verse & Meaning
+  description: A humble Tamil verse rendering of the hymn to sixteen-armed Narasimha by Sri Vijayindra Tirtha, with the Sanskrit text and its meaning in Tamil.
+  favicon: 🦁
+  search: Search in Tamil or the original…
+  palette:
+    ember:
+    - '#ff6b6b'
+    - '#c43a3a'
+    flame:
+    - '#ff9f43'
+    - '#e07b1a'
+    violet:
+    - '#c084fc'
+    - '#8b45d6'
+  primary: ember
+  gradient:
+  - ember
+  - flame
+  - violet
+  h1: Shodasha Bahu Narasimha Ashtakam in Tamil
+  intro: <span lang="ta">ஈரெட்டுத் தோள் நரசிங்கன் எட்டுப் பாட்டு (ஷோடச பாஹு நரசிம்ம அஷ்டகம்)</span><br>The hymn of drumbeats, roars and seed syllables by Sri Vijayindra Tirtha.
+  footer:
+  - 🦁 A humble attempt to carry the meaning into Tamil, not a word-for-word translation.
+  - The original text is always the one to recite.
+blocks:
+- type: callout
+  cls: humble
+  text: <span lang="ta">இது ஒரு பணிவான, உளமார்ந்த முயற்சி. சுலோகங்களின் சொல்லுக்குச் சொல்லான மொழிபெயர்ப்பு அல்ல; அவற்றின் கருத்தையும் உணர்வையும் தமிழில் சொல்லும் முயற்சியே. இது மூலத்திற்கு மாற்றாகாது; ஓதுவதற்கு மூல வடிவத்தையே பின்பற்றுங்கள். குறை இருப்பின் பொறுத்தருள்க.</span><br><br>This is a humble, sincere attempt. It is <strong>not a one-to-one translation of the slokas</strong>. It tries to carry their intended meaning and feeling into Tamil verse. It does not replace the original, which remains the text to recite. If anything here falls short, please forgive it. Corrections are welcome.
+- type: story
+  title: A hymn made of sound
+  paragraphs:
+  - 'Much of this hymn is sound: drums, thunder and seed syllables (bija). The Tamil keeps those sounds as they are and tries to carry the feeling around them. Verses 5 and 7 are unclear in the Sanskrit itself, so the Tamil there is only approximate.'
+  - The story of the hymn, word meanings and a 21-day practice are on the <a href="narasimha-ashtakam.html">main page of the Ashtakam</a>.
+- type: callout
+  text: By tradition a hymn of seed syllables is recited with proper observance. Please learn the original from a teacher or an elder.
+- type: poem
+  title: 🎵 தமிழ்ப் பாடல் · The Tamil verse
+  color: ember
+  fold: open
+  intro: The sound verses move to the <em>chandam</em> of the Thiruppugazh, and the descriptive ones are in <em>viruttam</em>. The refrain is <em lang="ta">காப்பாய் நரசிம்மா!</em> The metre is still being refined by ear.
+  stanzas:
+  - head: காப்பு
+    lines:
+    - {t: தூணில் அரியாய்த் தோன்றி அயன்வரங்கொள்}
+    - {t: நாணிலி இரணியனை உகிர்கிழித்(து) — அறம்நிலைநாட்}
+    - {t: 'டியசிங்கம் ஆரருள் காக்க, விசயீந்'}
+    - {t: திரன்மொழிந்த நற்கவசம் இது.}
+    form: நேரிசை வெண்பா
+  - head: செய்யுள் ௧
+    lines:
+    - {t: டம்ப டம்ப டம் — டிடிம் பம்மெனும்}
+    - {t: 'உம்பர் அண்டமும் மண்ணும் அதிர்ந்திட,', i: true}
+    - {t: 'ஜம்ப ஜம்பென எரிசுடர் வீசிட,'}
+    - {t: 'தும்தும் என்றிடி போல்முழக் கம்செய,', i: true}
+    - {t: குங்கு மம்பூ சியசெந் நிறத்தினில்}
+    - {t: மங்க லத்திரு மேனி மிளிர்ந்தவன் —, i: true}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    src: '1'
+    form: சந்தம் (பேரிகை நடை)
+    to: verse-1
+  - head: செய்யுள் ௨
+    lines:
+    - {t: கர்ஜ கர்ஜென — கிகசக சகசெனப்}
+    - {t: 'பல்நெரித் தார்த்திடும் கோரமு ழக்கமொடு,', i: true}
+    - {t: கக்க கக்கென முழங்கிப் பிரளயப்}
+    - {t: பெருமிரைச் சல்லையொத் தேயெழு பேருரு;, i: true}
+    - {t: 'சுடர்விட் டெரிதழல் மாலைபு னைந்தவன்,'}
+    - {t: 'கடுங்கதுப் புடையவன், தூயன், தொழுநர்தம்', i: true}
+    - {t: துதியேற் கும்அரி —, i: true}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    src: '2'
+    form: சந்தம் (பிரளய முழக்க நடை)
+    to: verse-2
+  - head: செய்யுள் ௩
+    lines:
+    - {t: 'கார்முகில் நிறத்தன் — கர்ஜனை புரிபவன்,'}
+    - {t: சீர்இளம் பிறைஞாயி றொப்பொளிர் கோரப்பல்;, i: true}
+    - {t: 'ஜட ஜடவென விரிசடை மயிரினன்,'}
+    - {t: அடல்பகை நடுங்கிட விழிபுரள் கனலவன்;, i: true}
+    - {t: 'கஹ கஹ எனநகைத் துறுமிடும் அரசன்,'}
+    - {t: தடையிலா மணிஅரி —, i: true}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    src: '3'
+    form: சந்தம் (உறுமல் நடை)
+    to: verse-3
+  - head: செய்யுள் ௪
+    lines:
+    - {t: சங்கம் சக்கரம் வில்மழு அம்புசூ லம்பாசம்}
+    - {t: 'அங்குசம் வஜ்ரம் கேடகம் கலப்பையுலக் கைகதை,'}
+    - {t: குந்தமும் ஏந்திக் கோரப் பற்களொடு முக்கண்}
+    - {t: கொழுந்துவிட் டெரியனல் நிகர்ஒளி வீசிடவே;}
+    - {t: 'சடைமுடி ஜுவாலை, மாலைதோள் வளையணிந்(து)'}
+    - {t: ஒவ்வொரு வடிவையும் தொழுகின்றேன் — பரமபதம்}
+    - {t: 'தங்கும் அப்பதினா றுகரத் தரியே,'}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    sub: பதினாறு கரமும் படைக்கலனும் — மையம்
+    src: '4'
+    form: வீர விருத்தம்
+    to: verse-4
+  - head: செய்யுள் ௫
+    lines:
+    - {t: 'பாதம் இரண்டும் புவியாய், இடைபரந் தகன்று,'}
+    - {t: 'மேருவாய்த் தொடைகள், தொப்புள் அண்டக்கடல் தாங்கும்;'}
+    - {t: 'சோதி மதிஞாயிறு அனல்விழி, முகமும் அனல்,'}
+    - {t: 'வச்சிர நகமுனை, ஆழி வடிவுடை யோன்;'}
+    - {t: பூதலம் முதலா அண்டம் யாவையும் மெய்யாய்க்}
+    - {t: 'கொண்ட விராடுரு, தேவர்கணம் வென்றிட'}
+    - {t: அருளும் வீரஅரி —}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    sub: விராட் வடிவம்
+    src: '5'
+    form: வீர விருத்தம்
+    to: verse-5
+  - head: செய்யுள் ௬
+    lines:
+    - {t: 'உயர்மூக்கு, பருத்தகன்னம், பகைப்படை மடங்க'}
+    - {t: 'நொறுக்குவோன், தோள்வளை மாலைபு னைந்தவன்,'}
+    - {t: 'கொடியபற் கோரம், அளவிலா நற்குணக் குவை,'}
+    - {t: 'கோடிஞாயி றனல்விழி, கம்பீர மூர்த்தி;'}
+    - {t: 'பிங்கலக் கண், சுளித்தபுரு வம், பதினாறு'}
+    - {t: 'திண்தோள், பயங்கர அட்டகா சம்செய்வோன் —'}
+    - {t: 'மூவுல கும்வெல்லும் அவ்வரியை வணங்கி,'}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    sub: கோர வடிவமும் பதினாறு தோளும்
+    src: '6'
+    form: வீர விருத்தம்
+    to: verse-6
+  - head: செய்யுள் ௭
+    lines:
+    - {t: '"யார்யார்?" எனச்சிங்க முகத்தொடு நரஉருவாய்த்'}
+    - {t: 'தோன்றி, அசுரற் கிறையச்சம் விளைத்த வனாய்;'}
+    - {t: 'சாபமும் வில்வாளும் ஏந்தி, நகைமுகத்'}
+    - {t: தோடுசக் கரம்சுழற் றியசெங் கரத்தன்;}
+    - {t: '"ஓம்"என முழங்கி இரணியனை எதிர்கொண்ட'}
+    - {t: வீரன் நரஹரியை —}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    sub: அசுரனை எதிர்கொள்ளல் — பொருள் தோராயம்
+    src: '7'
+    form: வீர விருத்தம்
+    to: verse-7
+  - head: செய்யுள் ௮
+    lines:
+    - {t: 'ஜம் ஜம் ஜம் ஜமெனும் ஜகா ரம்முழங்(கு),'}
+    - {t: ஜஷஜஷ என்றெழு முழக்கம் நிறைந்திட;, i: true}
+    - {t: 'ஹும் ஹும் ஹும் ஹுமெனும் ஹகா ரம்திசைதொறும்,'}
+    - {t: வம் வம் வம் வமெனும் வகா ரம்பரவிட;, i: true}
+    - {t: 'லம் லம் லம் லமெனும் லகா ரம்ஒலித்திட,'}
+    - {t: வெல்லும் வீரன் அருள்திரு மேனியன் —, i: true}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    src: '8'
+    form: சந்தம் (பீஜாக்ஷர நடை)
+    to: verse-8
+  - head: செய்யுள் ௯
+    lines:
+    - {t: பூத ப்ரேத பிசாச யக்ஷரைத்}
+    - {t: 'தேசம் விட்டுத் துரத்தி விரட்டியே,', i: true}
+    - {t: சோர ரோகம் கடுஞ்சுர பயமெலாம்}
+    - {t: 'மாற்றி, மாற்றலர் நிச்சயம் மாய்த்திடும்;', i: true}
+    - {t: அந்திப் போதினில் அன்பொடு ஓதிடின்}
+    - {t: 'எந்தை பிரகலா தன்வரம் ஏய்ப்பவே,', i: true}
+    - {t: வெற்றி நல்லியல் வாழ்வருள் அஷ்டகம் —}
+    - {t: காப்பாய் நரசிம்மா!, r: true}
+    src: '9'
+    form: சந்தம் (பலஸ்துதி நடை)
+    to: verse-9
+- type: verses
+  title: 📜 மூலமும் பொருளும் · The original and its meaning
+  color: flame
+  fold: closed
+  grid: duo
+  meaning_label: பொருள்
+  meaning_lang: ta
+  intro: Open this part to see each verse of the original with its meaning in plain Tamil. The Sanskrit is the same Vaidika Vignanam text used on the main page.
+  cards:
+  - id: verse-1
+    anchor: false
+    title: செய்யுள் 1
+    accent: ember
+    raw: true
+    deva:
+    - भूखण्डं वारणाण्डं परवरविरटं डम्पडम्पोरुडम्पं
+    - डिं डिं डिं डिं डिडिम्बं दहमपि दहमैः झम्पझम्पैश्चझम्पैः
+    - तुल्यास्तुल्यास्तु तुल्याः धुमधुमधुमकैः कुङ्कुमाङ्कैः कुमाङ्कैः
+    - एतत्ते पूर्णयुक्तमहरहकरहः पातु मां नारसिंहः
+    iast:
+    - bhūkhaṇḍaṃ vāraṇāṇḍaṃ paravaraviraṭaṃ ḍampaḍamporuḍampaṃ
+    - ḍiṃ ḍiṃ ḍiṃ ḍiṃ ḍiḍimbaṃ dahamapi dahamaiḥ jhampajhampaiścajhampaiḥ
+    - tulyāstulyāstu tulyāḥ dhumadhumadhumakaiḥ kuṅkumāṅkaiḥ kumāṅkaiḥ
+    - etatte pūrṇayuktamaharahakarahaḥ pātu māṃ nārasiṃhaḥ
+    meaning: பூமண்டலமும் அண்டகோளமும் அதிர, மேலான பேரிரைச்சலோடு — "டம்ப டம்ப", "டிம் டிம் டிம் டிம் டிடிம்பம்" என முழங்கும் பேரிகை (டமருக) ஒலியுடன்; "ஜம்ப ஜம்ப" என எரித்தெரித்து, "துமு துமு" என வெடிக்கும் ஓசையுடன்; குங்குமம் பூசியது போல் செந்நிறம் தோய்ந்த திருமேனியுடன் தோன்றும் நரசிம்மன் என்னைக் காப்பானாக. (இச்செய்யுள் பெரும்பாலும் ஒலிச்சித்திரம் — முழக்கம், எரிச்சல், அதிர்வு.)
+    subtitle: ஒலி–மயம் — பேரிகை முழக்கமும் பேரிரைச்சலும்
+  - id: verse-2
+    anchor: false
+    title: செய்யுள் 2
+    accent: ember
+    raw: true
+    deva:
+    - भूभृद्भूभृद्भुजङ्गं प्रलयरववरं प्रज्वलज्ज्वालमालं
+    - खर्जर्जं खर्जदुर्जं खिखचखचखचित्खर्जदुर्जर्जयन्तम्
+    - भूभागं भोगभागं गगगगगगनं गर्दमर्त्युग्रगण्डं
+    - स्वच्छं पुच्छं स्वगच्छं स्वजनजननुतः पातु मां नारसिंहः
+    iast:
+    - bhūbhṛdbhūbhṛdbhujaṅgaṃ pralayaravavaraṃ prajvalajjvālamālaṃ
+    - kharjarjaṃ kharjadurjaṃ khikhacakhacakhacitkharjadurjarjayantam
+    - bhūbhāgaṃ bhogabhāgaṃ gagagagagaganaṃ gardamartyugragaṇḍaṃ
+    - svacchaṃ pucchaṃ svagacchaṃ svajanajananutaḥ pātu māṃ nārasiṃhaḥ
+    meaning: பிரளய காலத்தின் பேரிரைச்சலை ஒத்தவன்; சுடர்விட்டு எரியும் தீ-மாலை சூழ்ந்தவன்; "கர்ஜ கர்ஜ", "கிக சகசக" எனப் பல் நெரித்து உரப்பும் கோர ஒலியுடன், "கக கக" என முழங்கி, மிக உக்கிரமான கதுப்புகளுடன் விளங்குபவன்; தூயவன்; தன் அடியாரால் போற்றப்படுபவன் — அந்த நரசிம்மன் என்னைக் காப்பானாக.
+    subtitle: ஒலி–மயம் — பிரளய முழக்கமும் தீ-மாலையும்
+  - id: verse-3
+    anchor: false
+    title: செய்யுள் 3
+    accent: ember
+    raw: true
+    deva:
+    - एनाभ्रं गर्जमानं लघुलघुमकरो बालचन्द्रार्कदंष्ट्रो
+    - हेमाम्भोजं सरोजं जटजटजटिलो जाड्यमानस्तुभीतिः
+    - दन्तानां बाधमानां खगटखगटवो भोजजानुस्सुरेन्द्रो
+    - निष्प्रत्यूहं सराजा गहगहगहतः पातु मां नारसिंहः
+    iast:
+    - enābhraṃ garjamānaṃ laghulaghumakaro bālacandrārkadaṃṣṭro
+    - hemāmbhojaṃ sarojaṃ jaṭajaṭajaṭilo jāḍyamānastubhītiḥ
+    - dantānāṃ bādhamānāṃ khagaṭakhagaṭavo bhojajānussurendro
+    - niṣpratyūhaṃ sarājā gahagahagahataḥ pātu māṃ nārasiṃhaḥ
+    meaning: கார்மேகம் போல் இருண்டு முழங்குபவன்; பொற்றாமரைக்கு ஒப்பானவன்; இளம்பிறையும் சூரியனும் போன்று ஒளிரும் கோரப் பற்களை உடையவன்; "ஜட ஜட" என விரிந்த பிடரிமயிர் (சடை) கொண்டவன்; பகைவரை நடுங்கச் செய்பவன்; "கஹ கஹ" என உறுமிச் சிரிக்கும், தடையற்ற அரசன் — அந்த நரசிம்மன் என்னைக் காப்பானாக.
+    subtitle: கிட்டத்தட்ட ஒலி–மயம் — பற்களும் சடையும் உறுமலும்
+  - id: verse-4
+    anchor: false
+    title: செய்யுள் 4
+    accent: ember
+    raw: true
+    deva:
+    - शङ्खं चक्रं च चापं परशुमशमिषुं शूलपाशाङ्कुशास्त्रं
+    - बिभ्रन्तं वज्रखेटं हलमुसलगदाकुन्तमत्युग्रदंष्ट्रम्
+    - ज्वालाकेशं त्रिनेत्रं ज्वलदनलनिभं हारकेयूरभूषं
+    - वन्दे प्रत्येकरूपं परपदनिवसः पातु मां नारसिंहः
+    iast:
+    - śaṅkhaṃ cakraṃ ca cāpaṃ paraśumaśamiṣuṃ śūlapāśāṅkuśāstraṃ
+    - bibhrantaṃ vajrakheṭaṃ halamusalagadākuntamatyugradaṃṣṭram
+    - jvālākeśaṃ trinetraṃ jvaladanalanibhaṃ hārakeyūrabhūṣaṃ
+    - vande pratyekarūpaṃ parapadanivasaḥ pātu māṃ nārasiṃhaḥ
+    meaning: சங்கு, சக்கரம், வில், மழு, அம்பு, சூலம், பாசம் (கயிறு), அங்குசம் — இப்படைக்கலன்களையும்; வஜ்ராயுதம், கேடயம், கலப்பை, உலக்கை, கதை, குந்தம் (ஈட்டி) — ஆகியவற்றையும் ஏந்தி, மிக உக்கிரமான கோரப் பற்களுடன்; தீ-ஜுவாலை போன்ற சடைமுடி, முக்கண், எரியும் அனல் போன்ற ஒளி, மாலையும் தோள்வளையும் அணிந்து விளங்கும்; அவ்வொவ்வொரு வடிவையும் நான் வணங்குகிறேன் — பரமபதத்தில் உறையும் அந்த நரசிம்மன் என்னைக் காப்பானாக.
+    subtitle: விவரணை — ஏந்திய படைக்கலன்கள்; இதுவே ஸ்தோத்திரத்தின் மையம்
+  - id: verse-5
+    anchor: false
+    title: செய்யுள் 5
+    accent: ember
+    raw: true
+    deva:
+    - पादद्वन्द्वं धरित्रीकटिविपुलतरो मेरुमध्यूढ्वमूरुं
+    - नाभिं ब्रह्माण्डसिन्धुः हृदयमपि भवो भूतविद्वत्समेतः
+    - दुश्चक्राङ्कं स्वबाहुं कुलिशनखमुखं चन्द्रसूर्याग्निनेत्रं
+    - वक्त्रं वह्निस्सुविद्युत्सुरगणविजयः पातु मां नारसिंहः
+    iast:
+    - pādadvandvaṃ dharitrīkaṭivipulataro merumadhyūḍhvamūruṃ
+    - nābhiṃ brahmāṇḍasindhuḥ hṛdayamapi bhavo bhūtavidvatsametaḥ
+    - duścakrāṅkaṃ svabāhuṃ kuliśanakhamukhaṃ candrasūryāgninetraṃ
+    - vaktraṃ vahnissuvidyutsuragaṇavijayaḥ pātu māṃ nārasiṃhaḥ
+    meaning: இரு பாதங்களும் பூமியாக, இடை விரிந்ததாக, தொடைகள் மேருமலையாக, தொப்புள் அண்டங்களைத் தாங்கும் கடலாக, இதயம் பவனாக (சிவனாக), கரம் சக்கரம் ஏந்தியதாக, கண்கள் சந்திரன்–சூரியன்–அக்னியாக, முகம் நெருப்பாக — அண்டம் முழுவதையும் திருமேனியாகக் கொண்டவன்; வச்சிரம் போன்ற நகமுனைகளுடையவன்; தேவர் கணங்களுக்கு வெற்றியாய் விளங்குபவன் — அந்த நரசிம்மன் என்னைக் காப்பானாக. (நடுப்பகுதிச் சில சொற்றொடர்கள் தெளிவற்றவை — பொருள் தோராயம்.)
+    subtitle: விராட் வடிவம் — அண்டமே திருமேனி
+  - id: verse-6
+    anchor: false
+    title: செய்யுள் 6
+    accent: ember
+    raw: true
+    deva:
+    - नासाग्रं पीनगण्डं परबलमथनं बद्धकेयूरहारं
+    - रौद्रं दंष्ट्राकरालं अमितगुणगणं कोटिसूर्याग्निनेत्रम्
+    - गाम्भीर्यं पिङ्गलाक्षं भ्रुकुटितविमुखं षोडशाधार्धबाहुं
+    - वन्दे भीमाट्टहासं त्रिभुवनविजयः पातु मां नारसिंहः
+    iast:
+    - nāsāgraṃ pīnagaṇḍaṃ parabalamathanaṃ baddhakeyūrahāraṃ
+    - raudraṃ daṃṣṭrākarālaṃ amitaguṇagaṇaṃ koṭisūryāgninetram
+    - gāmbhīryaṃ piṅgalākṣaṃ bhrukuṭitavimukhaṃ ṣoḍaśādhārdhabāhuṃ
+    - vande bhīmāṭṭahāsaṃ tribhuvanavijayaḥ pātu māṃ nārasiṃhaḥ
+    meaning: உயர்ந்த மூக்கு, பருத்த கதுப்புகள்; பகைப் படைகளை அழிப்பவன்; தோள்வளையும் மாலையும் அணிந்தவன்; கோரமானவன், பயங்கரப் பற்களால் அச்சம் தருபவன்; அளவற்ற நற்குணக் குவியல் உடையவன்; கோடி சூரியர்களும் அனலும் போன்ற கண்களையுடையவன்; கம்பீரமானவன்; பிங்கல (செந்தழல்) நிற விழிகள், சுளித்த புருவம், பதினாறு தோள்கள் உடையவன்; பயங்கர அட்டகாசம் செய்பவனை நான் வணங்குகிறேன் — மூவுலகையும் வெல்லும் அந்த நரசிம்மன் என்னைக் காப்பானாக.
+    subtitle: விவரணை — கோர வடிவமும் பதினாறு தோள்களும்
+  - id: verse-7
+    anchor: false
+    title: செய்யுள் 7
+    accent: ember
+    raw: true
+    deva:
+    - के के नृसिंहाष्टके नरवरसदृशं देवभीत्वं गृहीत्वा
+    - देवन्द्यो विप्रदण्डं प्रतिवचन पयायाम्यनप्रत्यनैषीः
+    - शापं चापं च खड्गं प्रहसितवदनं चक्रचक्रीचकेन
+    - ओमित्ये दैत्यनादं प्रकचविविदुषा पातु मां नारसिंहः
+    iast:
+    - ke ke nṛsiṃhāṣṭake naravarasadṛśaṃ devabhītvaṃ gṛhītvā
+    - devandyo vipradaṇḍaṃ prativacana payāyāmyanapratyanaiṣīḥ
+    - śāpaṃ cāpaṃ ca khaḍgaṃ prahasitavadanaṃ cakracakrīcakena
+    - omitye daityanādaṃ prakacavividuṣā pātu māṃ nārasiṃhaḥ
+    meaning: '"யார், யார்?" என நரசிம்மனாய், நரரில் சிறந்த (மனித) வடிவை ஒத்துத் தோன்றி, (இரணியனுக்குத்) தெய்வ அச்சத்தை உண்டாக்கி; தண்டித்து; சாபம், வில், வாள் ஏந்தி, சிரித்த முகத்துடன் சக்கரம் சுழற்றி; "ஓம்" எனும் முழக்கத்தால் அசுரனை எதிர்கொண்ட அந்த நரசிம்மன் என்னைக் காப்பானாக. (இச்செய்யுளின் பல சொற்கள் மூலத்திலேயே மயக்கமானவை.)'
+    subtitle: விவரணை — ஆனால் மூலத்தில் தெளிவற்றது; பொருள் தோராயம்
+  - id: verse-8
+    anchor: false
+    title: செய்யுள் 8
+    accent: ember
+    raw: true
+    deva:
+    - झं झं झं झं झकारं झषझषझषितं जानुदेशं झकारं
+    - हुं हुं हुं हुं हकारं हरित कहहसा यं दिशे वं वकारम्
+    - वं वं वं वं वकारं वदनदलिततं वामपक्षं सुपक्षं
+    - लं लं लं लं लकारं लघुवणविजयः पातु मां नारसिंहः
+    iast:
+    - jhaṃ jhaṃ jhaṃ jhaṃ jhakāraṃ jhaṣajhaṣajhaṣitaṃ jānudeśaṃ jhakāraṃ
+    - huṃ huṃ huṃ huṃ hakāraṃ harita kahahasā yaṃ diśe vaṃ vakāram
+    - vaṃ vaṃ vaṃ vaṃ vakāraṃ vadanadalitataṃ vāmapakṣaṃ supakṣaṃ
+    - laṃ laṃ laṃ laṃ lakāraṃ laghuvaṇavijayaḥ pātu māṃ nārasiṃhaḥ
+    meaning: '"ஜம் ஜம் ஜம் ஜம்" எனும் ஜகாரம், "ஹும் ஹும் ஹும் ஹும்" எனும் ஹகாரம், "வம் வம் வம் வம்" எனும் வகாரம், "லம் லம் லம் லம்" எனும் லகாரம் — இந்த வித்தெழுத்துகள் திசைகள்தோறும் ஒலிக்க, பகையை வெல்லும் அந்த நரசிம்மன் என்னைக் காப்பானாக. (இச்செய்யுள் முழுதும் பீஜாக்ஷரங்கள்; இதற்குச் சொற்பொருள் இல்லை — ஒலியே பொருள்.)'
+    subtitle: தூய பீஜாக்ஷர மந்திரம் — சொற்பொருள் அன்று, ஒலிசக்தி
+  - id: verse-9
+    anchor: false
+    title: செய்யுள் 9
+    accent: ember
+    raw: true
+    deva:
+    - भूतप्रेतपिशाचयक्षगणशः देशान्तरोच्चाटना
+    - चोरव्याधिमहज्ज्वरं भयहरं शत्रुक्षयं निश्चयम्
+    - सन्ध्याकाले जपतमष्टकमिदं सद्भक्तिपूर्वादिभिः
+    - प्रह्लादेव वरो वरस्तु जयिता सत्पूजितां भूतये
+    iast:
+    - bhūtapretapiśācayakṣagaṇaśaḥ deśāntaroccāṭanā
+    - coravyādhimahajjvaraṃ bhayaharaṃ śatrukṣayaṃ niścayam
+    - sandhyākāle japatamaṣṭakamidaṃ sadbhaktipūrvādibhiḥ
+    - prahlādeva varo varastu jayitā satpūjitāṃ bhūtaye
+    meaning: பூதம், பிரேதம், பிசாசு, யக்ஷ கணங்களை (விரட்டி), தேசம்விட்டுத் துரத்தி; திருடர், நோய், கடும் ஜுரம், அச்சம் ஆகியவற்றைப் போக்கி; பகைவரை நிச்சயம் அழிக்கும் இந்த அஷ்டகத்தை, அந்திப் பொழுதில் நல்ல பக்தியுடன் எவர் ஓதுகிறாரோ — பிரகலாதனுக்கு வரம் அருளியது போல் அவர்க்கும் வரம் அருளப்படும்; அவர் வெற்றி பெற்று, நல்லோரால் போற்றப்பட்டு, செழிப்புறுவார்.
+    subtitle: பலஸ்துதி
+- type: sources
+  items:
+  - label: Sri Shodasha Bahu Narasimha Ashtakam — Vaidika Vignanam
+    url: https://vignanam.org/samskritam/sri-shodasha-bahu-narasimha-ashtakam.html
+  - label: Sri Vijayeendra Teertharu — Raghavendra Matha
+    url: http://www.gururaghavendra1.org/~srsmutt/param/vijayeendra.htm
