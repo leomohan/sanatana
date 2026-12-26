@@ -10,6 +10,7 @@ content/        one YAML file per page — all the words, dates, colours and map
   _template.yaml  a commented starter for a new page
 templates/      page layout (base.html) and reusable blocks (blocks.html)
 assets/         site.css and site.js, shared by every page
+                views.css and view.js, the mobile and tablet layouts
 build.py        turns content + templates into the .html files
 *.html          the generated pages — publish these as-is
 ```
@@ -73,6 +74,16 @@ Each entry under `blocks:` has a `type`:
 ## Shared settings
 
 Theme (light/dark), text size and the Sanskrit/Tamil toggle are saved once (a page can rename its toggle with `native_label:`, as the Bhakti page does for its many scripts) for the whole site, so a choice made on one page carries to every other page.
+
+## Mobile, tablet and desktop views
+
+`site.css` is the desktop layout. `views.css` holds the mobile and tablet layouts, and every layout rule in it is scoped to `html[data-view="mobile"]` or `html[data-view="tablet"]`, so changing it cannot affect the desktop version.
+
+`view.js` picks the view. By default it follows the device: up to 640px wide is mobile, up to 1024px is tablet, anything wider is desktop. The switch at the top of the home page overrides that for every page. Picking the view the device would get anyway goes back to automatic.
+
+If a sentence only makes sense in one layout ("scroll horizontally"), wrap it: `<span class="v-wide">…</span><span class="v-mobile">…</span>`. This works in fields that accept HTML.
+
+The copyright line in the footer is `copyright:` in `content/site.yaml`.
 
 ## Search engines, link previews and AI assistants
 

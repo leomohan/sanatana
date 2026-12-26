@@ -23,7 +23,8 @@
 <meta name="twitter:description" content="Carnatic music&#39;s composers on one timeline, the Trinity of Tiruvarur, and all 72 melakarta ragas laid out by their swaras.">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sanatanadharma.pages.dev/#website","url":"https://sanatanadharma.pages.dev/","name":"Sanatana","description":"Interactive visual maps of Hindu literature, philosophy, saints, temples and festivals.","inLanguage":"en"},{"@type":"WebPage","@id":"https://sanatanadharma.pages.dev/carnatic#webpage","url":"https://sanatanadharma.pages.dev/carnatic","name":"Carnatic Music — The Trinity, the Composers and the 72 Melakartas","description":"Carnatic music's composers on one timeline, the Trinity of Tiruvarur, and all 72 melakarta ragas laid out by their swaras.","inLanguage":"en","isPartOf":{"@id":"https://sanatanadharma.pages.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://sanatanadharma.pages.dev/assets/og/carnatic.jpg","width":1200,"height":630},"headline":"Carnatic Music","breadcrumb":{"@id":"https://sanatanadharma.pages.dev/carnatic#breadcrumb"},"mainEntity":{"@type":"ItemList","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"name":"Tyagaraja","url":"https://sanatanadharma.pages.dev/carnatic#tyagaraja"},{"@type":"ListItem","position":2,"name":"Muthuswami Dikshitar","url":"https://sanatanadharma.pages.dev/carnatic#dikshitar"},{"@type":"ListItem","position":3,"name":"Syama Sastri","url":"https://sanatanadharma.pages.dev/carnatic#syama-sastri"},{"@type":"ListItem","position":4,"name":"Annamacharya","url":"https://sanatanadharma.pages.dev/carnatic#annamacharya"},{"@type":"ListItem","position":5,"name":"Purandara Dasa","url":"https://sanatanadharma.pages.dev/carnatic#purandara"},{"@type":"ListItem","position":6,"name":"Kshetrayya","url":"https://sanatanadharma.pages.dev/carnatic#kshetrayya"},{"@type":"ListItem","position":7,"name":"Arunachala Kavi","url":"https://sanatanadharma.pages.dev/carnatic#arunachala"},{"@type":"ListItem","position":8,"name":"Swathi Thirunal","url":"https://sanatanadharma.pages.dev/carnatic#swathi"},{"@type":"ListItem","position":9,"name":"Gopalakrishna Bharati","url":"https://sanatanadharma.pages.dev/carnatic#gk-bharati"},{"@type":"ListItem","position":10,"name":"Papanasam Sivan","url":"https://sanatanadharma.pages.dev/carnatic#papanasam"},{"@type":"ListItem","position":11,"name":"M. Balamuralikrishna","url":"https://sanatanadharma.pages.dev/carnatic#balamurali"}]}},{"@type":"BreadcrumbList","@id":"https://sanatanadharma.pages.dev/carnatic#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sanatanadharma.pages.dev/"},{"@type":"ListItem","position":2,"name":"Carnatic Music","item":"https://sanatanadharma.pages.dev/carnatic"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎶</text></svg>">
-<link rel="stylesheet" href="assets/site.css?v=b9087623">
+<link rel="stylesheet" href="assets/site.css?v=861629c8">
+<link rel="stylesheet" href="assets/views.css?v=861629c8">
 <style>:root,[data-theme="dark"]{--music:#ff9f43; --pioneer:#26de81; --trinity:#f7b731; --later:#4a9eff; --mela:#a55eea;} [data-theme="light"]{--music:#d9771a; --pioneer:#1e9e5c; --trinity:#b7861b; --later:#1a6fc4; --mela:#7b3fc4;} :root{--primary:var(--music); --grad-h:linear-gradient(90deg,var(--pioneer),var(--trinity),var(--later),var(--mela)); --grad-v:linear-gradient(var(--pioneer),var(--trinity),var(--later),var(--mela));}</style>
 <script>
   /* Apply saved theme and text size before the page paints (shared across the whole site). */
@@ -33,9 +34,10 @@
     var sizes = [0.85, 1, 1.15, 1.3, 1.5]; if(s !== null && sizes[+s]) document.documentElement.style.setProperty('--scale', sizes[+s]);
   })();
 </script>
+<script src="assets/view.js?v=861629c8"></script>
 </head>
 <body>
-<div class="controls" role="toolbar" aria-label="Page controls">
+<div class="controls has-tools" role="toolbar" aria-label="Page controls">
   <a class="home-btn" href="index.html" aria-label="Back to the Sanatana home page"><span aria-hidden="true">🏠</span><span class="home-label">Home</span></a>
   <div class="search-wrap">
     <span aria-hidden="true">🔍</span>
@@ -46,6 +48,7 @@
     <span class="size-val" id="sizeVal">100%</span>
     <button class="ctrl-btn size-btn" id="sizeUp" aria-label="Increase text size">A+</button>
   </div>
+  <button class="ctrl-btn tools-btn" id="toolsBtn" type="button" aria-expanded="false" aria-label="Reading settings: language, text size and theme">Aa</button>
   <button class="ctrl-btn theme-toggle" id="themeToggle" aria-label="Toggle theme" aria-pressed="false">
     <span class="toggle-track"><span class="toggle-knob" id="knob">🌙</span></span>
     <span id="toggleLabel">Light</span>
@@ -201,7 +204,7 @@
 <div class="callout">🔢 <strong>The number is in the name.</strong> Each name encodes its own number by the <em>katapayadi</em> system, which gives every consonant a digit. Take the first two syllables, read the digits, and reverse them. <em>Ha-ri</em>kambhoji gives 8 and 2, so 28. <em>Me-cha</em>kalyani gives 5 and 6, so 65. The scheme of 72 was worked out by Venkatamakhin in the 17th century. The names used today, with complete scales, were standardised after him and are associated with Govindacharya.</div>
 <section class="mela" data-block id="melakartas" style="--accent:var(--mela)">
   <h2 class="section-title" style="color:var(--mela)">The 72 Melakartas</h2>
-  <p class="section-intro">Rows are the twelve chakras and columns the Da–Ni pairs. Every scale in a row shares Ri, Ga and Ma; every scale in a column shares Da and Ni. ★ marks a few you will hear often; hover over one to see why. ▶ opens the scale in Raga Geometry.</p>
+  <p class="section-intro">Rows are the twelve chakras and columns the Da–Ni pairs. Every scale in a row shares Ri, Ga and Ma; every scale in a column shares Da and Ni. ★ marks a few you will hear often; <span class="v-wide">hover over one to see why</span><span class="v-mobile">the reason is under its name</span>. ▶ opens the scale in Raga Geometry.</p>
   <h3 class="mela-half">Shuddha Madhyama (M1) · Melakartas 1–36</h3>
   <div class="mela-grid">
     <div class="mela-corner" aria-hidden="true">R · G ↓ &nbsp; D · N →</div><div class="mela-head" aria-hidden="true">D1 N1</div><div class="mela-head" aria-hidden="true">D1 N2</div><div class="mela-head" aria-hidden="true">D1 N3</div><div class="mela-head" aria-hidden="true">D2 N2</div><div class="mela-head" aria-hidden="true">D2 N3</div><div class="mela-head" aria-hidden="true">D3 N3</div>
@@ -331,7 +334,8 @@
     <a href="mantras.html"><span aria-hidden="true">📿</span>Mantras</a>
   </nav>
   <p class="site-copy">🕉️ Sanatana — visual maps of Hindu literature, philosophy and saints</p>
+  <p class="site-copyright">© 2026 | Mohan Krishnamurthy</p>
 </footer>
-<script src="assets/site.js?v=b9087623"></script>
+<script src="assets/site.js?v=861629c8"></script>
 </body>
 </html>

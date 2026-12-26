@@ -4,6 +4,7 @@
      sanatana-theme      'dark' | 'light'
      sanatana-size-idx   text size step (0–4)
      sanatana-native     '1' to show Sanskrit / Tamil names
+     sanatana-view       'mobile' | 'tablet' | 'desktop' (see view.js; absent = automatic)
    Each feature below only runs if its elements are on the page.
    ===================================================================== */
 (function(){
@@ -57,13 +58,114 @@
     apply(store('sanatana-native') === '1');
   }
 
+  /* ---------- MOBILE & TABLET VIEWS (layout is in views.css, the choice in view.js) ---------- */
+  function view(){ return root.getAttribute('data-view') || 'desktop'; }
+
+  /* Mobile / Tablet / Desktop switch on the home page */
+  function initViewSwitch(){
+    var btns = $$('[data-view-choice]'), V = window.SANATANA_VIEW; if(!btns.length || !V) return;
+    function mark(){ btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-view-choice') === view())); }); }
+    btns.forEach(function(b){ b.addEventListener('click', function(){ V.set(b.getAttribute('data-view-choice')); window.scrollTo(0, 0); }); });
+    document.addEventListener('sanatana:view', mark); mark();
+  }
+
+  /* "Aa" opens language, text size and theme, which the mobile toolbar folds away */
+  function initTools(){
+    var btn = $('#toolsBtn'), bar = $('.controls'); if(!btn) return;
+    function set(open){ bar.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); }
+    btn.addEventListener('click', function(){ set(!bar.classList.contains('open')); });
+    document.addEventListener('click', function(e){ if(!e.target.closest('.controls')) set(false); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') set(false); });
+  }
+
+  /* Copy each column heading onto its cells, so a stacked table row still says what each value is.
+     The roles keep it a table for screen readers once CSS stops laying it out as one. */
+  function initTables(){
+    $$('.compare, .data-table').forEach(function(t){
+      var heads = $$('thead th', t);
+      t.setAttribute('role', 'table');
+      $$('thead, tbody', t).forEach(function(g){ g.setAttribute('role', 'rowgroup'); });
+      heads.forEach(function(h){ h.setAttribute('role', 'columnheader'); });
+      $$('tr', t).forEach(function(r){
+        r.setAttribute('role', 'row');
+        if(r.parentNode.tagName === 'THEAD') return;
+        Array.prototype.forEach.call(r.children, function(c, i){
+          c.setAttribute('role', c.tagName === 'TH' ? 'rowheader' : 'cell');
+          if(!heads[i]) return;
+          c.setAttribute('data-label', heads[i].textContent);
+          var accent = heads[i].style.getPropertyValue('--accent'); if(accent) c.style.setProperty('--accent', accent);
+        });
+      });
+    });
+  }
+
+  /* Enlarge button for the detailed drawings: full screen, zoomable, scroll to move around */
+  function initZoom(){
+    var levels = [1, 1.5, 2, 3], open = null;
+    $$('.fwheel-wrap, .fig').forEach(function(box){
+      var svg = $('svg', box); if(!svg) return;
+      var at = 0, y = 0, pane = document.createElement('div'), bar = document.createElement('div'), show = document.createElement('button');
+      pane.className = 'zoom-pane'; svg.parentNode.insertBefore(pane, svg); pane.appendChild(svg);
+      show.type = 'button'; show.className = 'zoom-open'; show.textContent = '⤢ Enlarge';
+      bar.className = 'zoom-bar';
+      bar.innerHTML = '<button type="button" aria-label="Zoom out">−</button><button type="button" aria-label="Zoom in">+</button><button type="button">✕ Close</button>';
+      pane.parentNode.insertBefore(bar, pane); pane.parentNode.insertBefore(show, pane.nextSibling);
+      var b = bar.children;
+      function zoom(i){
+        var cx = (pane.scrollLeft + pane.clientWidth / 2) / pane.scrollWidth, cy = (pane.scrollTop + pane.clientHeight / 2) / pane.scrollHeight;
+        at = Math.max(0, Math.min(levels.length - 1, i)); svg.style.width = levels[at] * 100 + '%';
+        pane.scrollLeft = cx * pane.scrollWidth - pane.clientWidth / 2; pane.scrollTop = cy * pane.scrollHeight - pane.clientHeight / 2;
+        b[0].disabled = at === 0; b[1].disabled = at === levels.length - 1;
+      }
+      function close(){
+        if(open !== close) return; open = null;
+        box.classList.remove('zoomed'); root.classList.remove('zoom-lock'); svg.style.width = '';
+        box.removeAttribute('role'); box.removeAttribute('aria-modal'); box.removeAttribute('aria-label');
+        window.scrollTo({ top: y, behavior: 'instant' }); show.focus({ preventScroll: true });
+      }
+      show.addEventListener('click', function(){
+        y = window.scrollY; open = close;
+        box.classList.add('zoomed'); root.classList.add('zoom-lock');
+        box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', svg.getAttribute('aria-label') || 'Drawing');
+        zoom(2); b[2].focus();
+      });
+      b[0].addEventListener('click', function(){ zoom(at - 1); });
+      b[1].addEventListener('click', function(){ zoom(at + 1); });
+      b[2].addEventListener('click', close);
+      svg.addEventListener('click', function(e){ if(e.target.closest('a')) close(); });   /* a dot on the wheel jumps to its card */
+      box.addEventListener('keydown', function(e){
+        if(open !== close || e.key !== 'Tab') return;
+        var f = $$('.zoom-bar button:not(:disabled), svg a', box), first = f[0], last = f[f.length - 1];
+        if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+        else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+      });
+    });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && open) open(); });
+    document.addEventListener('sanatana:view', function(){ if(open && view() !== 'mobile') open(); });
+  }
+
+  /* On a touch screen a full-width map swallows the swipe meant to scroll the page.
+     One finger scrolls past it until "Move map" is pressed; pinch and the +/− buttons always work. */
+  function touchMap(){ return view() !== 'desktop' && window.matchMedia('(pointer: coarse)').matches; }
+  function addMoveButton(m, el){
+    if(!touchMap()) return;
+    var b = document.createElement('button'), on = false;
+    b.type = 'button'; b.className = 'map-move'; b.textContent = '✋ Move map'; b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', function(){
+      on = !on; m.dragging[on ? 'enable' : 'disable']();
+      b.textContent = on ? '✓ Done moving' : '✋ Move map'; b.setAttribute('aria-pressed', String(on));
+    });
+    el.appendChild(b); L.DomEvent.disableClickPropagation(b);
+  }
+
   /* ---------- MAP (circuit pages) ---------- */
   var map = null, markers = {}, route = null;
   function initMap(){
     var el = $('#map'), data = window.SANATANA_SITES;
     if(!el || !data || el.classList.contains('tall')) return;
     if(typeof L === 'undefined'){ el.innerHTML = '<p style="padding:20px;color:var(--muted)">The map could not load. The sites are listed below.</p>'; return; }
-    map = L.map(el, { scrollWheelZoom: false });
+    map = L.map(el, { scrollWheelZoom: false, dragging: !touchMap() });
+    addMoveButton(map, el);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
     data.forEach(function(s){
@@ -107,7 +209,8 @@
     if(!el || !groups) return;
     var counter = $('#counter');
     if(typeof L === 'undefined'){ el.innerHTML = '<p style="padding:20px;color:var(--muted)">The map could not load.</p>'; return; }
-    var gmap = L.map(el, { center: [20.5, 78.5], zoom: 5, scrollWheelZoom: true });
+    var gmap = L.map(el, { center: [20.5, 78.5], zoom: view() === 'mobile' ? 4 : 5, scrollWheelZoom: true, dragging: !touchMap() });
+    addMoveButton(gmap, el);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18,
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(gmap);
     var all = [];
@@ -324,6 +427,10 @@
   safe('theme', initTheme);
   safe('size', initSize);
   safe('lang', initLang);
+  safe('view switch', initViewSwitch);
+  safe('tools', initTools);
+  safe('tables', initTables);
+  safe('zoom', initZoom);
   safe('map', initMap);
   safe('geo map', initGeoMap);
   safe('filters', initFilters);

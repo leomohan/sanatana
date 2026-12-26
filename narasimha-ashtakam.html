@@ -23,7 +23,8 @@
 <meta name="twitter:description" content="The hymn to sixteen-armed Narasimha by Sri Vijayindra Tirtha, in Devanagari and transliteration, with verse meanings, its story and a 21-day practice.">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sanatanadharma.pages.dev/#website","url":"https://sanatanadharma.pages.dev/","name":"Sanatana","description":"Interactive visual maps of Hindu literature, philosophy, saints, temples and festivals.","inLanguage":"en"},{"@type":"WebPage","@id":"https://sanatanadharma.pages.dev/narasimha-ashtakam#webpage","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam","name":"Sri Shodasha Bahu Narasimha Ashtakam — Text, Meaning & Practice","description":"The hymn to sixteen-armed Narasimha by Sri Vijayindra Tirtha, in Devanagari and transliteration, with verse meanings, its story and a 21-day practice.","inLanguage":"en","isPartOf":{"@id":"https://sanatanadharma.pages.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://sanatanadharma.pages.dev/assets/og/narasimha-ashtakam.jpg","width":1200,"height":630},"headline":"Sri Shodasha Bahu Narasimha Ashtakam","breadcrumb":{"@id":"https://sanatanadharma.pages.dev/narasimha-ashtakam#breadcrumb"},"mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"name":"The drumbeat","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-1"},{"@type":"ListItem","position":2,"name":"The garland of fire","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-2"},{"@type":"ListItem","position":3,"name":"Fangs like the young moon and the sun","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-3"},{"@type":"ListItem","position":4,"name":"The weapons","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-4"},{"@type":"ListItem","position":5,"name":"The cosmic body","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-5"},{"@type":"ListItem","position":6,"name":"The face and the laugh","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-6"},{"@type":"ListItem","position":7,"name":"The hardest verse","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-7"},{"@type":"ListItem","position":8,"name":"The seed syllables","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-8"},{"@type":"ListItem","position":9,"name":"The fruit of recitation","url":"https://sanatanadharma.pages.dev/narasimha-ashtakam#verse-9"}]}},{"@type":"BreadcrumbList","@id":"https://sanatanadharma.pages.dev/narasimha-ashtakam#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sanatanadharma.pages.dev/"},{"@type":"ListItem","position":2,"name":"Mantras","item":"https://sanatanadharma.pages.dev/mantras"},{"@type":"ListItem","position":3,"name":"Sri Shodasha Bahu Narasimha Ashtakam — Text, Meaning & Practice","item":"https://sanatanadharma.pages.dev/narasimha-ashtakam"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>">
-<link rel="stylesheet" href="assets/site.css?v=b9087623">
+<link rel="stylesheet" href="assets/site.css?v=861629c8">
+<link rel="stylesheet" href="assets/views.css?v=861629c8">
 <style>:root,[data-theme="dark"]{--flame:#ff9f43; --ember:#ff6b6b; --violet:#c084fc; --sky:#4a9eff;} [data-theme="light"]{--flame:#e07b1a; --ember:#c43a3a; --violet:#8b45d6; --sky:#1a6fc4;} :root{--primary:var(--flame); --grad-h:linear-gradient(90deg,var(--flame),var(--ember),var(--violet)); --grad-v:linear-gradient(var(--flame),var(--ember),var(--violet));}</style>
 <script>
   /* Apply saved theme and text size before the page paints (shared across the whole site). */
@@ -33,11 +34,12 @@
     var sizes = [0.85, 1, 1.15, 1.3, 1.5]; if(s !== null && sizes[+s]) document.documentElement.style.setProperty('--scale', sizes[+s]);
   })();
 </script>
+<script src="assets/view.js?v=861629c8"></script>
 </head>
 <body>
-<div class="controls" role="toolbar" aria-label="Page controls">
+<div class="controls has-tools" role="toolbar" aria-label="Page controls">
   <a class="home-btn" href="index.html" aria-label="Back to the Sanatana home page"><span aria-hidden="true">🏠</span><span class="home-label">Home</span></a>
-  <a class="home-btn" href="mantras.html" aria-label="Back to Mantras"><span aria-hidden="true">📿</span>Mantras</a>
+  <a class="home-btn" href="mantras.html" aria-label="Back to Mantras"><span aria-hidden="true">📿</span><span class="parent-label">Mantras</span></a>
   <div class="search-wrap">
     <span aria-hidden="true">🔍</span>
     <input type="search" id="searchInput" placeholder="Search the verses — cakra, fever, Meru…" aria-label="Search">
@@ -47,6 +49,7 @@
     <span class="size-val" id="sizeVal">100%</span>
     <button class="ctrl-btn size-btn" id="sizeUp" aria-label="Increase text size">A+</button>
   </div>
+  <button class="ctrl-btn tools-btn" id="toolsBtn" type="button" aria-expanded="false" aria-label="Reading settings: language, text size and theme">Aa</button>
   <button class="ctrl-btn theme-toggle" id="themeToggle" aria-label="Toggle theme" aria-pressed="false">
     <span class="toggle-track"><span class="toggle-knob" id="knob">🌙</span></span>
     <span id="toggleLabel">Light</span>
@@ -237,7 +240,8 @@
     <a href="mantras.html"><span aria-hidden="true">📿</span>Mantras</a>
   </nav>
   <p class="site-copy">🕉️ Sanatana — visual maps of Hindu literature, philosophy and saints</p>
+  <p class="site-copyright">© 2026 | Mohan Krishnamurthy</p>
 </footer>
-<script src="assets/site.js?v=b9087623"></script>
+<script src="assets/site.js?v=861629c8"></script>
 </body>
 </html>

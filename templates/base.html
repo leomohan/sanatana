@@ -45,6 +45,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@{{ site.leaflet_version }}/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 {%- endif %}
 <link rel="stylesheet" href="assets/site.css?v={{ asset_version }}">
+<link rel="stylesheet" href="assets/views.css?v={{ asset_version }}">
 <style>{{ palette_css|safe }}</style>
 <script>
   /* Apply saved theme and text size before the page paints (shared across the whole site). */
@@ -54,9 +55,16 @@
     var sizes = [0.85, 1, 1.15, 1.3, 1.5]; if(s !== null && sizes[+s]) document.documentElement.style.setProperty('--scale', sizes[+s]);
   })();
 </script>
+<script src="assets/view.js?v={{ asset_version }}"></script>
 </head>
 {%- if page.layout == 'home' %}
 <body class="home">
+
+<div class="view-switch" role="group" aria-label="Page layout">
+  <button type="button" data-view-choice="mobile" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4.5" y="1.5" width="7" height="13" rx="1.5"/><path d="M7.2 12.4h1.6"/></svg>Mobile</button>
+  <button type="button" data-view-choice="tablet" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="1.5" width="11" height="13" rx="1.5"/><path d="M7.2 12.4h1.6"/></svg>Tablet</button>
+  <button type="button" data-view-choice="desktop" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="8.5" rx="1.2"/><path d="M8 11v2.5M5 13.5h6"/></svg>Desktop</button>
+</div>
 
 <button class="home-theme" id="themeToggle" aria-label="Toggle light and dark theme" aria-pressed="false">
   <span class="toggle-track"><span class="toggle-knob" id="knob">🌙</span></span>
@@ -71,10 +79,10 @@
 {%- else %}
 <body>
 
-<div class="controls" role="toolbar" aria-label="Page controls">
+<div class="controls{{ ' has-tools' if page.search or page.native }}" role="toolbar" aria-label="Page controls">
   <a class="home-btn" href="index.html" aria-label="Back to the {{ site.name }} home page"><span aria-hidden="true">🏠</span><span class="home-label">Home</span></a>
   {%- if page.parent %}{% for n in site.nav if n.file == page.parent %}
-  <a class="home-btn" href="{{ n.file }}" aria-label="Back to {{ n.label }}"><span aria-hidden="true">{{ n.emoji }}</span>{{ n.label }}</a>
+  <a class="home-btn" href="{{ n.file }}" aria-label="Back to {{ n.label }}"><span aria-hidden="true">{{ n.emoji }}</span><span class="parent-label">{{ n.label }}</span></a>
   {%- endfor %}{% endif %}
   {%- if page.toggles %}
   <div class="ctrl-group" role="group" aria-label="Show sites">
@@ -107,6 +115,9 @@
     <span class="size-val" id="sizeVal">100%</span>
     <button class="ctrl-btn size-btn" id="sizeUp" aria-label="Increase text size">A+</button>
   </div>
+  {%- endif %}
+  {%- if page.search or page.native %}
+  <button class="ctrl-btn tools-btn" id="toolsBtn" type="button" aria-expanded="false" aria-label="Reading settings: language, text size and theme">Aa</button>
   {%- endif %}
   <button class="ctrl-btn theme-toggle" id="themeToggle" aria-label="Toggle theme" aria-pressed="false">
     <span class="toggle-track"><span class="toggle-knob" id="knob">🌙</span></span>
@@ -148,6 +159,9 @@
   </nav>
   {%- if page.layout != 'home' %}
   <p class="site-copy">🕉️ {{ site.name }} — {{ site.tagline }}</p>
+  {%- endif %}
+  {%- if site.copyright %}
+  <p class="site-copyright">{{ site.copyright }}</p>
   {%- endif %}
 </footer>
 {%- if uses_map %}

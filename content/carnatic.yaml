@@ -221,7 +221,7 @@ blocks:
   anchor: melakartas
   title: The 72 Melakartas
   intro: Rows are the twelve chakras and columns the Da–Ni pairs. Every scale in a row shares Ri, Ga and Ma; every
-    scale in a column shares Da and Ni. ★ marks a few you will hear often; hover over one to see why. ▶ opens the scale in Raga Geometry.
+    scale in a column shares Da and Ni. ★ marks a few you will hear often; <span class="v-wide">hover over one to see why</span><span class="v-mobile">the reason is under its name</span>. ▶ opens the scale in Raga Geometry.
   color: mela
   halves: ['Shuddha Madhyama (M1) · Melakartas 1–36', 'Prati Madhyama (M2) · Melakartas 37–72']
   chakras: [Indu, Netra, Agni, Veda, Bana, Rutu, Rishi, Vasu, Brahma, Disi, Rudra, Aditya]
