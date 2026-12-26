@@ -75,6 +75,8 @@ Each entry under `blocks:` has a `type`:
 
 Theme (light/dark), text size and the Sanskrit/Tamil toggle are saved once (a page can rename its toggle with `native_label:`, as the Bhakti page does for its many scripts) for the whole site, so a choice made on one page carries to every other page.
 
+Text size works by scaling the root font size, so give text sizes in `rem` and everything follows A− / A+. The toolbar is the exception: its sizes are divided by `--scale` so the buttons stay put.
+
 ## Mobile, tablet and desktop views
 
 `site.css` is the desktop layout. `views.css` holds the mobile and tablet layouts, and every layout rule in it is scoped to `html[data-view="mobile"]` or `html[data-view="tablet"]`, so changing it cannot affect the desktop version.
