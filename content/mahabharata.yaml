@@ -18,7 +18,7 @@ page:
   primary: kuru
   h1: The Mahabharata Family Tree
   intro: 'Seven generations of the Kuru house, from King Shantanu to Janamejaya, who heard the whole story told at
-    his snake sacrifice. Generations run left to right. Choose a house to highlight it, or search a name. Below the
+    his snake sacrifice. <span class="v-wide">Generations run left to right.</span><span class="v-mobile">Each generation is indented under the last.</span> Choose a house to highlight it, or search a name. Below the
     tree are the families that married in and the people who drove the story.'
   legend:
   - {label: Kuru elders, color: kuru}

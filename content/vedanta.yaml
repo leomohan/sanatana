@@ -41,7 +41,7 @@ blocks:
 - type: compare
   title: ⚖️ Side-by-Side Comparison
   color: vishishtadvaita
-  intro: Scroll horizontally to see all three columns. The filter chips above can narrow the table to a single school.
+  intro: <span class="v-wide">Scroll horizontally to see all three columns.</span><span class="v-mobile">Each box below compares one point.</span> The filter chips above can narrow the table to a single school.
   corner: Criterion
   columns:
   - {key: advaita, label: Advaita, color: advaita}

@@ -1,0 +1,273 @@
+/* =====================================================================
+   Sanatana — mobile and tablet layouts.
+   site.css is the desktop layout. Every layout rule here is scoped to
+   html[data-view="mobile"] or html[data-view="tablet"] (set by view.js), so
+   nothing in this file can change how the desktop version looks.
+   ===================================================================== */
+
+/* ---------- The switch on the home page (all views) ---------- */
+.view-switch{display:none;}
+html[data-view] .view-switch{
+  position:absolute;top:20px;left:50%;transform:translateX(-50%);z-index:90;
+  display:flex;gap:2px;padding:4px;border-radius:50px;
+  background:var(--card);border:1px solid var(--border-strong);box-shadow:var(--shadow);
+}
+.view-switch button{
+  display:flex;align-items:center;gap:6px;min-height:34px;padding:5px 13px;border:0;border-radius:40px;
+  background:transparent;color:var(--muted);font-family:inherit;font-size:.82rem;font-weight:600;cursor:pointer;white-space:nowrap;
+}
+.view-switch button:hover{color:var(--text);}
+.view-switch button:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+.view-switch button[aria-pressed="true"]{background:var(--chip-bg);color:var(--primary);box-shadow:inset 0 0 0 1px var(--border-strong);}
+.view-switch svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;flex-shrink:0;}
+
+.site-copyright{margin-top:6px;font-size:.78rem;color:var(--muted);text-align:center;}
+
+/* Controls that only the mobile and tablet views use */
+.tools-btn,.zoom-open,.zoom-bar,.v-mobile{display:none;}
+html[data-view="mobile"] .v-wide{display:none;}
+html[data-view="mobile"] .v-mobile{display:inline;}
+.map-move{
+  position:absolute;right:10px;top:10px;z-index:1000;min-height:40px;padding:8px 14px;border-radius:40px;
+  background:var(--card);color:var(--text);border:1px solid var(--border-strong);box-shadow:var(--shadow);
+  font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+}
+.map-move[aria-pressed="true"]{background:var(--primary);color:#fff;}
+
+/* ---------- Mobile or tablet chosen on a bigger screen: a centred column ---------- */
+html[data-view="mobile"],html[data-view="tablet"]{background:var(--bg);}
+html[data-view="mobile"] body.home,html[data-view="tablet"] body.home{position:relative;}
+html[data-view="mobile"] .home-theme,html[data-view="tablet"] .home-theme{position:absolute;}
+@media (min-width:641px) and (min-height:500px){
+  html[data-view="mobile"] body,html[data-view="mobile"] .controls{max-width:430px;margin-left:auto;margin-right:auto;}
+  html[data-view="mobile"] body{box-shadow:0 0 0 1px var(--border-strong);}
+}
+@media (min-width:1025px){
+  html[data-view="tablet"] body,html[data-view="tablet"] .controls{max-width:820px;margin-left:auto;margin-right:auto;}
+  html[data-view="tablet"] body{box-shadow:0 0 0 1px var(--border-strong);}
+}
+
+/* =====================================================================
+   TABLET
+   ===================================================================== */
+html[data-view="tablet"] .rg-main{grid-template-columns:1fr;}
+html[data-view="tablet"] .chrono::before{left:18px;}
+html[data-view="tablet"] .tl-item{width:100%;left:0;text-align:left;padding-left:48px;padding-right:10px;}
+html[data-view="tablet"] .tl-item::after{left:10px;right:auto;}
+html[data-view="tablet"] .controls{gap:8px;}
+html[data-view="tablet"] .controls #toggleLabel{display:none;}
+html[data-view="tablet"] .search-wrap{flex:1 1 150px;order:0;}
+
+/* =====================================================================
+   MOBILE
+   ===================================================================== */
+html[data-view="mobile"]{scroll-padding-top:74px;-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+html[data-view="mobile"] body{padding:72px 16px 48px;overflow-wrap:break-word;}
+html[data-view="mobile"] section{margin:34px auto;}
+html[data-view="mobile"] .section-title{font-size:1.25rem;margin-bottom:14px;}
+html[data-view="mobile"] .section-intro{margin-bottom:16px;}
+html[data-view="mobile"] header{margin-bottom:24px;}
+html[data-view="mobile"] header h1{font-size:1.65rem;line-height:1.25;}
+html[data-view="mobile"] header p{font-size:1rem;}
+html[data-view="mobile"] .legend{gap:8px 14px;margin-top:16px;}
+html[data-view="mobile"] .verse{scroll-margin-top:0;}
+
+/* ---------- Toolbar: one row; "Aa" opens the reading settings ---------- */
+html[data-view="mobile"] .controls{gap:8px;padding:8px 12px;}
+html[data-view="mobile"] .home-btn{min-height:44px;padding:7px 13px;}
+html[data-view="mobile"] .home-btn .home-label,html[data-view="mobile"] .has-tools .parent-label{display:none;}
+html[data-view="mobile"] .controls .ctrl-btn{min-height:36px;padding:6px 11px;font-size:.85rem;}
+html[data-view="mobile"] .search-wrap{order:0;flex:1 1 100px;max-width:none;min-width:0;min-height:44px;padding:4px 12px;}
+html[data-view="mobile"] .search-wrap input{font-size:16px;}   /* below 16px, iPhones zoom the page on focus */
+html[data-view="mobile"] .controls .tools-btn{display:flex;justify-content:center;order:1;margin-left:auto;min-width:44px;min-height:44px;padding:0 10px;font-size:1rem;font-weight:800;background:var(--card);border:1px solid var(--border-strong);}
+html[data-view="mobile"] .tools-btn[aria-expanded="true"]{color:var(--primary);border-color:var(--primary);}
+html[data-view="mobile"] .has-tools .lang-toggle,
+html[data-view="mobile"] .has-tools .ctrl-group:has(.size-btn),
+html[data-view="mobile"] .has-tools .theme-toggle{display:none;}
+html[data-view="mobile"] .has-tools.open .lang-toggle,
+html[data-view="mobile"] .has-tools.open .ctrl-group:has(.size-btn),
+html[data-view="mobile"] .has-tools.open .theme-toggle{display:flex;order:3;}
+html[data-view="mobile"] .has-tools.open::after{content:"";order:2;flex:1 0 100%;height:0;}
+html[data-view="mobile"] .controls:not(.has-tools) .theme-toggle{margin-left:auto;}
+html[data-view="mobile"] .controls .ctrl-group:has(#viewMap,[data-group-filter]){order:4;flex:1 0 100%;}
+html[data-view="mobile"] .controls .ctrl-group:has(#viewMap,[data-group-filter]) .ctrl-btn{flex:1 1 auto;justify-content:center;}
+html[data-view="mobile"] .controls .size-btn{width:36px;padding:0;}
+html[data-view="mobile"] .controls #toggleLabel{display:none;}
+
+/* ---------- Strips that scroll sideways instead of piling up ---------- */
+html[data-view="mobile"] .filters{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -16px 22px;padding:4px 16px;}
+html[data-view="mobile"] .filters::-webkit-scrollbar{display:none;}
+html[data-view="mobile"] .filter-chip{flex-shrink:0;min-height:40px;}
+html[data-view="mobile"] .journey.labels{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:10px;}
+html[data-view="mobile"] .journey.labels::-webkit-scrollbar{display:none;}
+html[data-view="mobile"] .journey.labels a{flex-shrink:0;min-width:96px;font-size:.78rem;}
+html[data-view="mobile"] .journey.numbers{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:8px;padding:12px;margin-bottom:26px;}
+html[data-view="mobile"] .journey.numbers a{width:auto;height:42px;font-size:.85rem;}
+
+/* ---------- Cards ---------- */
+html[data-view="mobile"] .grid,
+html[data-view="mobile"] .large-cards .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;}
+html[data-view="mobile"] .card,
+html[data-view="mobile"] .large-cards .card{padding:20px 18px 18px;border-radius:16px;}
+html[data-view="mobile"] .card p,
+html[data-view="mobile"] .large-cards .card p{font-size:.97rem;}
+html[data-view="mobile"] .fact{grid-template-columns:88px minmax(0,1fr);font-size:.9rem;}
+html[data-view="mobile"] .map-link{min-height:40px;padding:8px 14px;font-size:.82rem;}
+html[data-view="mobile"] .story,html[data-view="mobile"] .author-books{padding:18px;}
+html[data-view="mobile"] .ab-grid{grid-template-columns:1fr;}
+html[data-view="mobile"] .pairs,html[data-view="mobile"] .geo-list{grid-template-columns:minmax(0,1fr);}
+html[data-view="mobile"] .counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+html[data-view="mobile"] .counts div{min-width:0;}
+html[data-view="mobile"] .glance{grid-template-columns:repeat(2,minmax(0,1fr));}
+html[data-view="mobile"] .numgrid{grid-template-columns:repeat(2,minmax(0,1fr));}
+html[data-view="mobile"] .verse,html[data-view="mobile"] .recitation,html[data-view="mobile"] .card.poem{padding:22px 16px 18px;}
+html[data-view="mobile"] .card .v-deva{font-size:calc(1rem * var(--scale));line-height:1.95;overflow-wrap:break-word;}
+html[data-view="mobile"] .card .v-iast{font-size:calc(.86rem * var(--scale));}
+html[data-view="mobile"] .card.poem p{font-size:calc(1rem * var(--scale));}
+html[data-view="mobile"] .pl.in,html[data-view="mobile"] .pl.refrain{padding-left:2.4em;}
+html[data-view="mobile"] .st-head a{margin-left:0;}
+
+/* ---------- Tables: each row becomes a card, each cell carries its column name ---------- */
+html[data-view="mobile"] .compare-scroll,
+html[data-view="mobile"] .table-wrap{overflow:visible;background:none;border:0;border-radius:0;box-shadow:none;}
+html[data-view="mobile"] .compare,html[data-view="mobile"] .data-table{display:block;min-width:0 !important;font-size:.95rem;}
+html[data-view="mobile"] .compare thead,html[data-view="mobile"] .data-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+html[data-view="mobile"] .compare tbody,html[data-view="mobile"] .data-table tbody{display:grid;gap:14px;}
+html[data-view="mobile"] .compare tbody tr:not(.hidden),
+html[data-view="mobile"] .data-table tbody tr:not(.hidden){display:block;background:var(--card);border:1px solid var(--border-strong);border-radius:16px;overflow:hidden;}
+html[data-view="mobile"] .data-table tr.hidden{display:none;}
+html[data-view="mobile"] .compare tbody th{display:block;position:static;padding:11px 16px;white-space:normal;font-size:.85rem;color:var(--text);border-right:0;border-bottom:1px solid var(--border-strong);}
+html[data-view="mobile"] .compare tbody td{display:block;padding:10px 16px;border-bottom:1px solid var(--border);}
+html[data-view="mobile"] .compare tbody td:last-child{border-bottom:0;}
+html[data-view="mobile"] .compare td::before{content:attr(data-label);display:block;font-size:.8rem;font-weight:800;color:var(--accent,var(--primary));}
+html[data-view="mobile"] .data-table tbody{gap:10px;}
+html[data-view="mobile"] .data-table tbody tr:not(.hidden){padding:12px 16px;}
+html[data-view="mobile"] .data-table tbody td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;align-items:baseline;padding:3px 0;border:0;white-space:normal;}
+html[data-view="mobile"] .data-table td::before{content:attr(data-label);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);}
+
+/* ---------- Family trees: top to bottom, indented by generation ---------- */
+html[data-view="mobile"] .ftree-wrap{overflow:visible;padding:10px 12px 14px;}
+html[data-view="mobile"] .ftree{padding:0;}
+html[data-view="mobile"] .ftree li{display:block;}
+html[data-view="mobile"] .ft-node{width:auto;font-size:.88rem;padding:9px 12px 10px;}
+html[data-view="mobile"] .ft-with,html[data-view="mobile"] .ft-note{font-size:.82rem;}
+html[data-view="mobile"] .ftree li>ul{display:block;margin-left:8px;padding-left:0;}
+html[data-view="mobile"] .ftree li>ul::before{display:none;}
+html[data-view="mobile"] .ftree li>ul>li{padding-left:14px;}
+html[data-view="mobile"] .ftree li>ul>li::before{top:24px;width:14px;}
+html[data-view="mobile"] .ftree li>ul>li::after,
+html[data-view="mobile"] .ftree li>ul>li:first-child::after{top:0;bottom:0;}
+html[data-view="mobile"] .ftree li>ul>li:last-child::after{bottom:auto;height:25px;}
+html[data-view="mobile"] .ftree li>ul>li:only-child::after{display:block;}
+
+/* ---------- Lifespans: full name and years above each bar ---------- */
+html[data-view="mobile"] .lifespans{padding:14px 16px 16px;}
+html[data-view="mobile"] .ls-axis{margin-left:0;}
+html[data-view="mobile"] .ls-axis span:nth-child(even){display:none;}
+html[data-view="mobile"] .ls-axis span:first-child{transform:none;}
+html[data-view="mobile"] .ls-axis span:last-child{transform:translateX(-100%);}
+html[data-view="mobile"] .ls-row:not(.hidden){display:block;padding:7px 0;}
+html[data-view="mobile"] .ls-name{display:block;text-align:left;font-size:.88rem;white-space:normal;overflow:visible;padding-right:104px;}
+html[data-view="mobile"] .ls-track{display:block;margin-top:3px;}
+html[data-view="mobile"] .ls-years{display:block;left:auto !important;right:0;top:auto;bottom:calc(100% + 4px);margin:0;font-size:.76rem;}
+
+/* ---------- Timelines, spectrum, lineage, melakarta ---------- */
+html[data-view="mobile"] .life-timeline::before{left:9px;}
+html[data-view="mobile"] .timeline-item{padding-left:32px;margin-bottom:22px;}
+html[data-view="mobile"] .timeline-dot{left:2px;width:16px;height:16px;top:22px;}
+html[data-view="mobile"] .stage-header{margin:34px auto 20px;}
+html[data-view="mobile"] .stage-header span{font-size:.88rem;padding:8px 18px;}
+html[data-view="mobile"] .chrono::before{left:9px;top:76px;}
+html[data-view="mobile"] .tl-item{width:100%;left:0;text-align:left;padding:8px 0 8px 32px;}
+html[data-view="mobile"] .tl-item::after{left:1px !important;right:auto !important;}   /* outranks the !important in site.css */
+html[data-view="mobile"] .tl-box{display:block;}
+html[data-view="mobile"] .spectrum{flex-direction:column;align-items:stretch;gap:14px;overflow:visible;}
+html[data-view="mobile"] .spectrum-point{display:grid;grid-template-columns:20px minmax(0,1fr);column-gap:14px;text-align:left;padding:0;min-width:0;}
+html[data-view="mobile"] .spectrum-point::before{display:none;}
+html[data-view="mobile"] .spectrum-dot{grid-row:1 / 3;margin:2px 0 0;}
+html[data-view="mobile"] .branch-row{gap:10px;}
+html[data-view="mobile"] .branch{flex:1 1 140px;min-width:0;padding:12px;}
+html[data-view="mobile"] .mela-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+html[data-view="mobile"] .mela-corner,html[data-view="mobile"] .mela-head{display:none;}
+html[data-view="mobile"] .mela-chakra{grid-column:1 / -1;flex-direction:row;justify-content:flex-start;gap:10px;align-items:baseline;font-size:.88rem;padding:8px 10px;margin-top:6px;}
+html[data-view="mobile"] .mela-cell{font-size:.92rem;padding:9px 11px;}
+html[data-view="mobile"] .mela-cell .name.long{font-size:.85rem;}
+html[data-view="mobile"] .mela-cell .sig,html[data-view="mobile"] .mela-cell .num{font-size:.75rem;}
+html[data-view="mobile"] .mela-cell .note{display:block;font-size:.76rem;color:var(--muted);margin-top:3px;}
+html[data-view="mobile"] .mela-cell .play{font-size:.78rem;padding:5px 12px;}
+
+/* ---------- Maps ---------- */
+html[data-view="mobile"] #map,html[data-view="mobile"] #map.tall{height:58vh;min-height:320px;max-height:520px;border-radius:16px;}
+html[data-view="mobile"] .legend-bar{gap:8px 14px;padding:10px 14px;}
+html[data-view="mobile"] .legend-bar .hint{margin-left:0;flex-basis:100%;}
+html[data-view="mobile"] .leaflet-control-zoom a{width:40px !important;height:40px !important;line-height:40px !important;}
+
+/* ---------- Drawings: larger lettering, and a full-screen view ---------- */
+html[data-view="mobile"] .fwheel-wrap:not(.zoomed){padding:6px 2px;}
+html[data-view="mobile"] .fig-grid{grid-template-columns:minmax(0,1fr);}
+html[data-view="mobile"] .zoom-open{display:block;margin:10px auto 6px;min-height:44px;padding:9px 20px;border-radius:40px;background:var(--chip-bg);color:var(--text);border:1px solid var(--border-strong);font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;}
+html[data-view="mobile"].zoom-lock,html[data-view="mobile"].zoom-lock body{overflow:hidden;}
+html[data-view="mobile"] .zoomed{position:fixed;inset:0;z-index:2000;margin:0;padding:0;border:0;border-radius:0;background:var(--bg);display:flex;flex-direction:column;}
+html[data-view="mobile"] .zoomed>*:not(.zoom-pane):not(.zoom-bar){display:none;}
+html[data-view="mobile"] .zoomed .zoom-bar{display:flex;gap:8px;padding:8px 12px;border-bottom:1px solid var(--border-strong);}
+html[data-view="mobile"] .zoom-bar button{min-width:48px;min-height:44px;padding:0 16px;border-radius:40px;background:var(--card);color:var(--text);border:1px solid var(--border-strong);font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer;}
+html[data-view="mobile"] .zoom-bar button:last-child{margin-left:auto;}
+html[data-view="mobile"] .zoom-bar button:disabled{opacity:.4;}
+html[data-view="mobile"] .zoomed .zoom-pane{flex:1;min-height:0;overflow:auto;}
+html[data-view="mobile"] .fw-month{font-size:14px;}
+html[data-view="mobile"] .fw-greg{font-size:11px;}
+html[data-view="mobile"] .fw-ritu-l{font-size:15px;}
+html[data-view="mobile"] .fw-ritu-s{font-size:12px;}
+html[data-view="mobile"] .fw-hub-k{font-size:12.5px;letter-spacing:.03em;}
+html[data-view="mobile"] .fw-hub-b{font-size:27px;}
+html[data-view="mobile"] .fw-dot text{font-size:13px;}
+
+/* ---------- Raga geometry ---------- */
+html[data-view="mobile"] .rg-main{grid-template-columns:minmax(0,1fr);}
+html[data-view="mobile"] .rg-panel{padding:16px 12px;}
+html[data-view="mobile"] .rg-picker{flex-direction:column;gap:6px;}
+html[data-view="mobile"] .rg-picker select{width:100%;min-width:0;}
+html[data-view="mobile"] .rg-play{width:100%;min-height:48px;}
+html[data-view="mobile"] .rg .lbl{font-size:23px;}
+html[data-view="mobile"] .rg .nd text{font-size:16px;}
+html[data-view="mobile"] .rg .ctr-k{font-size:18px;letter-spacing:.02em;}
+
+/* ---------- Home ---------- */
+html[data-view="mobile"] body.home{padding:76px 16px 48px;}
+html[data-view="mobile"] .view-switch{left:16px;top:14px;transform:none;}
+html[data-view="mobile"] .view-switch button{min-height:38px;padding:5px 9px;gap:5px;font-size:.78rem;}
+html[data-view="mobile"] .home-theme{top:14px;right:16px;min-height:48px;padding:6px 8px;}
+html[data-view="mobile"] .home-theme #toggleLabel{display:none;}
+html[data-view="mobile"] body.home header{margin:8px auto 24px;}
+html[data-view="mobile"] body.home header .om{margin-bottom:6px;font-size:2.4rem;background:none;color:inherit;}
+html[data-view="mobile"] body.home header h1{font-size:2rem;margin-bottom:8px;}
+html[data-view="mobile"] body.home header p{font-size:1rem;}
+html[data-view="mobile"] .topic-menu{margin:0 auto 30px;padding:8px 14px;border-radius:16px;}
+html[data-view="mobile"] .tm-row{grid-template-columns:minmax(0,1fr);gap:6px;padding:9px 0;}
+html[data-view="mobile"] .tm-label{padding-top:0;}
+html[data-view="mobile"] .tm-pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-14px;padding-right:14px;}
+html[data-view="mobile"] .tm-pills::-webkit-scrollbar{display:none;}
+html[data-view="mobile"] .tm-pills a{padding:8px 13px;}
+html[data-view="mobile"] .home-group+.home-group{margin-top:34px;}
+html[data-view="mobile"] .home-group>h2{font-size:1.3rem;}
+html[data-view="mobile"] .hg-intro{margin-bottom:14px;font-size:.95rem;}
+html[data-view="mobile"] .home-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;}
+html[data-view="mobile"] .map-card{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;padding:17px 16px 15px;border-radius:16px;}
+html[data-view="mobile"] .map-card::before{height:auto;right:auto;bottom:0;width:4px;}
+html[data-view="mobile"] .map-card>*{grid-column:2;}
+html[data-view="mobile"] .map-card .emoji{grid-column:1;grid-row:1 / 4;font-size:1.9rem;line-height:1.2;margin:0;}
+html[data-view="mobile"] .map-card h2,html[data-view="mobile"] .map-card h3{font-size:1.12rem;line-height:1.3;margin-bottom:4px;}
+html[data-view="mobile"] .map-card p{font-size:.92rem;line-height:1.5;margin-bottom:9px;}
+html[data-view="mobile"] .map-card .meta{gap:5px;margin:0;}
+html[data-view="mobile"] .map-card .meta span{padding:2px 9px;}
+html[data-view="mobile"] .map-card .cta{display:none;}   /* the whole card is the link */
+
+/* ---------- Footer ---------- */
+html[data-view="mobile"] footer{margin-top:40px;}
+html[data-view="mobile"] .site-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+html[data-view="mobile"] .site-nav a{min-height:44px;border-radius:12px;padding:6px 10px;gap:8px;text-align:left;line-height:1.25;}
+
+/* Touch screens have no hover: a tap should not leave a card lifted */
+@media (hover:none){
+  html[data-view="mobile"] .card:hover,html[data-view="mobile"] .map-card:hover,html[data-view="tablet"] .card:hover,html[data-view="tablet"] .map-card:hover{transform:none;box-shadow:none;}
+}

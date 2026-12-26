@@ -53,7 +53,7 @@ blocks:
 - type: compare
   title: ⚖️ Side-by-Side Comparison
   color: shakta
-  intro: Scroll horizontally to see all six columns. The filter chips above can narrow the table to a single tradition.
+  intro: <span class="v-wide">Scroll horizontally to see all six columns.</span><span class="v-mobile">Each box below compares one point.</span> The filter chips above can narrow the table to a single tradition.
   corner: Criterion
   columns:
   - {key: shaiva, label: Shaiva, color: shaiva}

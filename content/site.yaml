@@ -1,6 +1,8 @@
 # Site-wide settings. Add a page here once and it appears in every footer.
 name: Sanatana
 tagline: visual maps of Hindu literature, philosophy and saints
+# Last line of the footer on every page.
+copyright: © 2026 | Mohan Krishnamurthy
 leaflet_version: 1.9.4
 # --- Search and sharing ---
 # The live address. Canonical links, the sitemap, robots.txt and llms.txt are built from it;

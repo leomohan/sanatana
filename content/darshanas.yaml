@@ -42,7 +42,7 @@ blocks:
 - type: compare
   title: ⚖️ Side-by-Side Comparison
   color: astika
-  intro: Scroll horizontally to see all six columns. Filter chips above can hide columns you don't need. Every row
+  intro: <span class="v-wide">Scroll horizontally to see all six columns.</span><span class="v-mobile">Each box below compares one point.</span> Filter chips above can hide columns you don't need. Every row
     uses the same criteria across all schools.
   corner: Criterion
   columns:
